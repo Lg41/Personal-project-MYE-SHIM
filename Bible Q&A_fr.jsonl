@@ -1,0 +1,1288 @@
+{"instruction": "Vrai ou Faux : La Bible est le livre le plus populaire jamais écrit (en nombre d’exemplaires vendus) ?","context": "","response": "Vrai"}
+{"instruction": "Quel est le premier livre de la Bible ?","context": "","response": "Genèse"}
+{"instruction": "Quel est le dernier livre de la Bible ?","context": "","response": "Apocalypse"}
+{"instruction": "Quels sont les quatre livres qui racontent la vie de Jésus sur Terre ?","context": "","response": "Matthieu, Marc, Luc, Jean"}
+{"instruction": "Quel livre Jésus a-t-il écrit directement ?","context": "","response": "Aucun"}
+{"instruction": "Quel est le livre le plus long de la Bible ?","context": "","response": "Psaumes"}
+{"instruction": "Quel est le livre le plus court de la Bible ?","context": "","response": "3 Jean"}
+{"instruction": "Combien y a-t-il de livres dans la Bible ?","context": "","response": "66"}
+{"instruction": "Combien y a-t-il de livres dans l’Ancien Testament ?","context": "","response": "39 livres dans l’AT"}
+{"instruction": "Combien y a-t-il de livres dans le Nouveau Testament ?","context": "","response": "27 livres dans le NT"}
+{"instruction": "Quel livre du NT contient le Sermon sur la Montagne de Jésus ?","context": "","response": "Matthieu"}
+{"instruction": "Vrai ou Faux : La Bible a d’abord été écrite en anglais ?","context": "","response": "Faux"}
+{"instruction": "Dans quelle langue la majeure partie de l’Ancien Testament a-t-elle été écrite ?","context": "","response": "Hébreu"}
+{"instruction": "Dans quelle langue la majeure partie du Nouveau Testament a-t-elle été écrite ?","context": "","response": "Grec"}
+{"instruction": "Quel auteur humain a écrit le plus de livres ?","context": "","response": "Paul a écrit 13 livres."}
+{"instruction": "Quel auteur humain a écrit le plus de mots dans la Bible ?","context": "","response": "Moïse a écrit 125 139 mots. (source)"}
+{"instruction": "Quel est très probablement le premier Évangile écrit ?","context": "","response": "Marc"}
+{"instruction": "Quel est très probablement le dernier Évangile écrit ?","context": "","response": "Jean"}
+{"instruction": "Quelle est très probablement la première lettre de Paul écrite ?","context": "","response": "1 Thessaloniciens"}
+{"instruction": "Quel est très probablement le dernier livre du Nouveau Testament écrit ?","context": "","response": "Apocalypse"}
+{"instruction": "Combien de jours Dieu a-t-il pris pour créer le monde ?","context": "","response": "6"}
+{"instruction": "Quel jour Dieu a-t-il créé l’homme ?","context": "","response": "Le 6e jour"}
+{"instruction": "Qui était le premier homme ?","context": "","response": "Adam"}
+{"instruction": "Qui était la première femme ?","context": "","response": "Ève"}
+{"instruction": "Où vivaient-ils au commencement du monde ?","context": "","response": "Le jardin d’Éden"}
+{"instruction": "Quels sont les trois fils mentionnés dans la Bible ?","context": "","response": "Caïn, Abel, Seth"}
+{"instruction": "À qui Dieu a-t-il demandé de construire une arche ?","context": "","response": "Noé"}
+{"instruction": "Quels étaient les trois fils de Noé ?","context": "","response": "Sem, Cham, Japhet"}
+{"instruction": "Combien de jours et de nuits a-t-il plu lorsque Noé était dans l’arche ?","context": "","response": "40"}
+{"instruction": "Combien de personnes ont été sauvées dans l’arche ?","context": "","response": "8"}
+{"instruction": "Quel signe Dieu a-t-il donné à Noé qu’il ne détruirait plus jamais la terre ?","context": "","response": "Un arc-en-ciel"}
+{"instruction": "Que cherchaient à faire les hommes à la tour de Babel ?","context": "","response": "Construire une tour pour atteindre le ciel."}
+{"instruction": "Comment Dieu les a-t-il dispersés sur toute la terre ?","context": "","response": "Il a confondu leurs langues."}
+{"instruction": "Qui Dieu a-t-il appelé hors d’Ur pour aller en Canaan ?","context": "","response": "Abram"}
+{"instruction": "Qui était la femme d’Abram ?","context": "","response": "Saraï"}
+{"instruction": "Même si Abram et Sara étaient âgés, que leur a promis Dieu ?","context": "","response": "Un fils"}
+{"instruction": "Quand Dieu montra les étoiles à Abram, que lui promit-il ?","context": "","response": "Qu’il aurait plus de descendants que le nombre d’étoiles."}
+{"instruction": "Qui était la servante d’Abram ?","context": "","response": "Agar"}
+{"instruction": "Quelle idée Sara a-t-elle eue pour qu’Abram ait un enfant ?","context": "","response": "Qu’Abram ait un enfant avec Agar."}
+{"instruction": "Quel fut son premier fils ?","context": "","response": "Ismaël"}
+{"instruction": "En quoi le nom d’Abram a-t-il été changé ?","context": "","response": "Abraham"}
+{"instruction": "En quoi le nom de Saraï a-t-il été changé ?","context": "","response": "Sarah"}
+{"instruction": "Quel fut le second fils d’Abraham ?","context": "","response": "Isaac"}
+{"instruction": "Avec qui Abraham eut-il son second fils ?","context": "","response": "Sarah"}
+{"instruction": "Où Agar et son fils sont-ils partis ?","context": "","response": "Dans le désert"}
+{"instruction": "Qui Abraham envoya-t-il pour trouver une femme à Isaac ?","context": "","response": "Son plus ancien serviteur"}
+{"instruction": "Qui le serviteur choisit-il ?","context": "","response": "Rébecca"}
+{"instruction": "Comment s’appelaient les fils d’Isaac ?","context": "","response": "Jacob et Ésaü"}
+{"instruction": "Qui est né en premier ?","context": "","response": "Ésaü est né le premier, Jacob tenant son talon."}
+{"instruction": "Comment Ésaü procurait-il de la nourriture à la famille ?","context": "","response": "Il chassait."}
+{"instruction": "Lequel de ses deux fils Isaac favorisait-il ?","context": "","response": "Ésaü"}
+{"instruction": "Que faisait Jacob la plupart du temps ?","context": "","response": "Il restait à la maison avec sa mère."}
+{"instruction": "Qu’a reçu Ésaü en échange de son droit d’aînesse ?","context": "","response": "Un plat de lentilles."}
+{"instruction": "Alors qu'Isaac était mourant et aveugle, qui a suggéré que Jacob devrait voler la bénédiction ?", "context": "", "response": "Rebecca."}
+{"instruction": "Comment Ésaü a-t-il réagi quand son droit d'aînesse lui a été pris ?", "context": "", "response": "Il a menacé de tuer Jacob."}
+{"instruction": "Quand Jacob a rencontré Laban, laquelle de ses filles voulait-il épouser ?", "context": "", "response": "Rachel."}
+{"instruction": "Avec qui Laban a-t-il dupé Jacob pour le marier ?", "context": "", "response": "Léa."}
+{"instruction": "Qu'est-ce que Laban a obligé Jacob à faire pour enfin épouser Rachel ?", "context": "", "response": "Travailler sept années supplémentaires."}
+{"instruction": "Quel fut le premier fils que Jacob eut avec Rachel ?", "context": "", "response": "Joseph"}
+{"instruction": "En quel nom Dieu a-t-il changé le nom de Jacob avant sa rencontre avec Ésaü ?", "context": "", "response": "Israël"}
+{"instruction": "Combien de frères Joseph avait-il ?", "context": "", "response": "12"}
+{"instruction": "Qu'est-ce que Jacob a donné à Joseph qui a provoqué la jalousie de ses frères ?", "context": "", "response": "Un manteau de plusieurs couleurs."}
+{"instruction": "Qu'a dit Joseph à ses frères au sujet de ses rêves qui les a contrariés ?", "context": "", "response": "Les rêves annonçaient qu'il deviendrait plus grand et régnerait sur eux."}
+{"instruction": "Comment les frères se sont-ils débarrassés de Joseph ?", "context": "", "response": "Ils l'ont vendu à des marchands d'esclaves."}
+{"instruction": "Qu'ont raconté les frères de Joseph à leur père à propos de ce qui lui serait arrivé ?", "context": "", "response": "Ils ont dit que Joseph avait été tué par un animal sauvage."}
+{"instruction": "Où les marchands d'esclaves ont-ils emmené Joseph ?", "context": "", "response": "En Égypte"}
+{"instruction": "Qui a acheté Joseph ?", "context": "", "response": "Potiphar, chef de la garde du Pharaon"}
+{"instruction": "Qui a fait jeter Joseph en prison en mentant à son sujet ?", "context": "", "response": "La femme de Potiphar"}
+{"instruction": "Qui d'autre était en prison avec Joseph ?", "context": "", "response": "L'échanson et le chef des boulangers du Pharaon."}
+{"instruction": "Qu'a fait Joseph pour eux ?", "context": "", "response": "Il a interprété leurs rêves."}
+{"instruction": "Pourquoi Joseph fut-il appelé à sortir de prison par le Pharaon ?", "context": "", "response": "Pour interpréter son rêve."}
+{"instruction": "À quel poste d'autorité le Pharaon a-t-il élevé Joseph ?", "context": "", "response": "Second après le Pharaon en Égypte."}
+{"instruction": "Quelle catastrophe Joseph a-t-il prédite en interprétant le rêve du Pharaon ?", "context": "", "response": "Une grave famine de sept ans."}
+{"instruction": "Qui est venu en Égypte que Joseph a reconnu à cause de la famine ?", "context": "", "response": "Ses frères."}
+{"instruction": "Quel était le deuxième fils de Jacob avec Rachel ?", "context": "", "response": "Benjamin"}
+{"instruction": "Qu'a dit Joseph à ses frères de faire la prochaine fois qu'ils reviendraient en Égypte ?", "context": "", "response": "De ramener Benjamin avec eux."}
+{"instruction": "Quel frère s'est proposé pour rester en Égypte à la place de Benjamin ?", "context": "", "response": "Juda"}
+{"instruction": "Qu'a dit Joseph à ses frères de faire lorsqu'ils retournèrent en Canaan ?", "context": "", "response": "D'emmener leurs familles et leur père en Égypte."}
+{"instruction": "Comment la mère de Moïse l'a-t-elle sauvé des soldats égyptiens ?", "context": "", "response": "Elle l'a mis dans un panier sur le fleuve."}
+{"instruction": "Qu'a fait Moïse après avoir tué un Égyptien ?", "context": "", "response": "Il s'est enfui dans le désert."}
+{"instruction": "Par quoi Dieu a-t-il parlé à Moïse dans le désert ?", "context": "", "response": "Un buisson ardent"}
+{"instruction": "Quand Moïse s'est présenté devant le Pharaon, en quoi son bâton s'est-il transformé lorsqu'il l'a jeté par terre ?", "context": "", "response": "En serpent"}
+{"instruction": "Qu'a dit Moïse que Dieu ordonnait au Pharaon de faire ?", "context": "", "response": "Laisser partir libres les esclaves israélites."}
+{"instruction": "Combien de plaies Dieu a-t-il envoyées sur l'Égypte ?", "context": "", "response": "10"}
+{"instruction": "Quelle fut la dernière plaie qui convainquit le Pharaon de laisser partir les esclaves ?", "context": "", "response": "La mort du premier-né de toutes les familles égyptiennes."}
+{"instruction": "Quand le Pharaon a changé d'avis et a envoyé son armée après les esclaves, où les ont-ils rejoints ?", "context": "", "response": "Près de la mer Rouge"}
+{"instruction": "Qu'a fait Dieu par Moïse pour sauver les esclaves ?", "context": "", "response": "Il a ouvert la mer Rouge."}
+{"instruction": "Que s'est-il passé lorsque les Égyptiens ont essayé de suivre les Israélites à travers la mer Rouge ?", "context": "", "response": "L'eau est retombée sur eux et les a tous tués."}
+{"instruction": "Qu'est-ce que Dieu a envoyé pour nourrir les Israélites dans le désert ?", "context": "", "response": "Des cailles et de la manne"}
+{"instruction": "Où Dieu a-t-il donné les Dix Commandements à Moïse ?", "context": "", "response": "Au mont Sinaï"}
+{"instruction": "Quelle image en or les Israélites ont-ils fabriquée au mont Sinaï ?", "context": "", "response": "Un veau d'or"}
+{"instruction": "Qu'ont vu les espions envoyés en Canaan qui les a effrayés ?", "context": "", "response": "Des géants dans le pays"}
+{"instruction": "Quels furent les deux seuls Israélites autorisés à entrer dans la Terre promise après de nombreuses années ?", "context": "", "response": "Josué et Caleb"}
+{"instruction": "Quelle ville Dieu fit-il tomber les murs pour que Josué et les Israélites puissent la conquérir ?", "context": "", "response": "Jéricho"}
+{"instruction": "Après qu'ils eurent pris possession de la Terre promise et que Josué fut mort, qui dirigea Israël ?", "context": "", "response": "Les juges"}
+{"instruction": "Qui était la juge, une femme, qui conduisit Israël à la victoire ?", "context": "", "response": "Déborah"}
+{"instruction": "Qui était le juge qui vainquit les Madianites avec seulement 300 hommes, utilisant des torches et des trompettes ?", "context": "", "response": "Gédéon"}
+{"instruction": "Qui était le juge qui prit un vœu de naziréen dès la naissance et combattit les Philistins ?", "context": "", "response": "Samson"}
+{"instruction": "Avec quoi Samson a-t-il tué 1 000 Philistins ?", "context": "", "response": "Avec une mâchoire d'âne"}
+{"instruction": "Quelle femme philistine demanda à Samson d'où venait sa force ?", "context": "", "response": "Dalila"}
+{"instruction": "Comment Samson est-il mort ?", "context": "", "response": "En renversant les colonnes du temple, se tuant lui-même et de nombreux Philistins."}
+{"instruction": "Qui fut le premier roi d'Israël ?", "context": "", "response": "Saül"}
+{"instruction": "Qui l'oignit comme roi ?", "context": "", "response": "Samuel"}
+{"instruction": "Qui était l'ennemi qui s'empara de l'arche de l'Alliance ?", "context": "", "response": "Les Philistins"}
+{"instruction": "Qu'arriva-t-il à l'idole qui se trouvait à côté de l'arche dans le temple de l'ennemi ?", "context": "", "response": "L'idole tomba et se brisa"}
+{"instruction": "Quand le peuple exigea que Saül offre un sacrifice à Dieu que seuls les prêtres devaient faire, qu'a-t-il fait ?", "context": "", "response": "Il offrit tout de même le sacrifice"}
+{"instruction": "Quand Saül vainquit les Amalécites, quelle personne garda-t-il prisonnière au lieu de la tuer comme Dieu l'avait ordonné ?", "context": "", "response": "Le roi, Agag"}
+{"instruction": "Quelle fut la punition de Saül pour sa désobéissance ?", "context": "", "response": "Dieu lui retira la royauté"}
+{"instruction": "Qui fut le roi d'Israël oint par Samuel après Saül ?", "context": "", "response": "David"}
+{"instruction": "Quel travail David faisait-il pour son père ?", "context": "", "response": "Berger"}
+{"instruction": "Quand les Philistins vinrent attaquer les Israélites, qui se moqua de Dieu et les défia ?", "context": "", "response": "Goliath le géant."}
+{"instruction": "Quand David voulut combattre Goliath, qu'est-ce que Saül essaya de lui donner ?", "context": "", "response": "Son armure"}
+{"instruction": "Qu'est-ce que David prit dans le ruisseau pour combattre Goliath ?", "context": "", "response": "Cinq pierres"}
+{"instruction": "De combien de jets de fronde David eut-il besoin pour atteindre Goliath ?", "context": "", "response": "Un seul"}
+{"instruction": "Quel était le nom du fils de Saül que David se lia d'amitié avec lui ?", "context": "", "response": "Jonathan"}
+{"instruction": "Qu'est-ce que Saül a lancé pour essayer de tuer David ?", "context": "", "response": "Un javelot / une lance"}
+{"instruction": "Qu'a fait Jonathan pour sauver la vie de David de Saül ?", "context": "", "response": "Il l'a averti que Saül essaierait de le tuer"}
+{"instruction": "Dans quel pays étranger David s'est-il enfui ?", "context": "", "response": "Au pays des Philistins (Philistie)"}
+{"instruction": "Saül a-t-il renoncé à poursuivre David quand celui-ci est allé dans le désert ?", "context": "", "response": "Non"}
+{"instruction": "Combien de fois David a-t-il épargné la vie de Saül ?", "context": "", "response": "Deux fois"}
+{"instruction": "Où David a-t-il épargné la vie de Saül la première fois ?", "context": "", "response": "Dans une grotte"}
+{"instruction": "Où David a-t-il épargné la vie de Saül la deuxième fois ?", "context": "", "response": "Dans le camp où Saül dormait"}
+{"instruction": "Quel dernier juge d'Israël est mort après que Saül a fait une paix temporaire avec David ?", "context": "", "response": "Samuel"}
+{"instruction": "Où David est-il allé après que Saül a continué à le poursuivre ?", "context": "", "response": "Au pays des Philistins (Philistie)"}
+{"instruction": "Vers qui Saül s'est-il tourné pour demander conseil lorsqu'il ne percevait plus la volonté de Dieu ?", "context": "", "response": "Une magicienne (une sorcière)"}
+{"instruction": "Quel prophète a-t-il demandé à consulter ?", "context": "", "response": "Samuel"}
+{"instruction": "Comment Saül est-il mort ?", "context": "", "response": "Il se laissa tomber sur son propre épée"}
+{"instruction": "Combien de ses fils sont morts dans la même bataille ?", "context": "", "response": "Tous"}
+{"instruction": "Tout Israël a-t-il immédiatement reconnu David comme roi ?", "context": "", "response": "Non"}
+{"instruction": "Qui était le chef de l'armée de David ?", "context": "", "response": "Joab"}
+{"instruction": "Quand David resta à Jérusalem, avec quelle femme l'a-t-on vu et avec qui a-t-il commis l'adultère ?", "context": "", "response": "Bath-Shéba"}
+{"instruction": "Qui était le mari de Bath-Shéba ?", "context": "", "response": "Urie"}
+{"instruction": "Quand Bath-Shéba fut enceinte, qu'est-ce que David fit arriver à Urie ?", "context": "", "response": "Il fut tué au combat"}
+{"instruction": "Quel prophète est venu reprendre David ?", "context": "", "response": "Nathan"}
+{"instruction": "Qu'est-il arrivé à l'enfant de Bath-Shéba ?", "context": "", "response": "L'enfant mourut"}
+{"instruction": "Quand Bath-Shéba eut un autre fils, comment l'ont-ils appelé ?", "context": "", "response": "Salomon"}
+{"instruction": "Quel fils de David a déclenché une révolte contre lui ?", "context": "", "response": "Absalom"}
+{"instruction": "Quelle ville capitale David abandonna-t-il lorsque Absalom s'en approcha ?", "context": "", "response": "Jérusalem"}
+{"instruction": "Lorsque les deux armées se sont affrontées, qu'est-il arrivé aux cheveux d'Absalom ?", "context": "", "response": "Ils se sont pris dans un arbre"}
+{"instruction": "Qui a tué Absalom ?", "context": "", "response": "Joab"}
+{"instruction": "Parce qu'il avait tué Absalom, quelle fut la punition de Joab ?", "context": "", "response": "Il ne fut plus le chef de l'armée"}
+{"instruction": "Quel fut le second péché de David rapporté dans la Bible ?", "context": "", "response": "Il fit le recensement du peuple de son pays"}
+{"instruction": "Pendant qu'il était roi, qui était le principal ennemi de David ?", "context": "", "response": "Les Philistins"}
+{"instruction": "Quels livres de la Bible racontent le règne de David comme roi ?", "context": "", "response": "1 Samuel et 2 Samuel"}
+{"instruction": "De quel livre David a-t-il écrit la plus grande partie ?", "context": "", "response": "Les Psaumes"}
+{"instruction": "Quel fils de David devint roi après lui ?", "context": "", "response": "Salomon"}
+{"instruction": "Quelle qualité Salomon a-t-il demandée à Dieu dans sa prière ?", "context": "", "response": "La sagesse"}
+{"instruction": "Qu'est-ce que Salomon a construit pour le Seigneur ?", "context": "", "response": "Un temple"}
+{"instruction": "Quelle reine célèbre vint rendre visite à Salomon ?", "context": "", "response": "La reine de Saba"}
+{"instruction": "Combien de femmes Salomon avait-il pour épouse ?", "context": "", "response": "700"}
+{"instruction": "Salomon a-t-il toujours suivi le Seigneur ?", "context": "", "response": "Non. Il s'est détourné de Dieu."}
+{"instruction": "Qui a poussé Salomon à se détourner de Dieu ?", "context": "", "response": "Ses femmes"}
+{"instruction": "Qu'est-il arrivé au royaume après le règne de Salomon ?", "context": "", "response": "Il fut divisé en deux"}
+{"instruction": "Quels livres de la Bible relatent tous les rois ?", "context": "", "response": "1 Rois, 2 Rois, 1 Chroniques et 2 Chroniques"}
+{"instruction": "Quels livres de la Bible Salomon a-t-il écrits ?", "context": "", "response": "Le Cantique des cantiques, les Proverbes et quelques Psaumes"}
+{"instruction": "Combien y a-t-il eu de rois de Juda ?", "context": "", "response": "20"}
+{"instruction": "Combien y a-t-il eu de rois d'Israël ?", "context": "", "response": "19"}
+{"instruction": "Qui a conquis Juda et emmené Daniel dans son pays ?", "context": "", "response": "Les Babyloniens"}
+{"instruction": "De qui Daniel a-t-il interprété le songe à Babylone ?", "context": "", "response": "Le roi Nebucadnetsar"}
+{"instruction": "Quel fut le dernier roi sous lequel Daniel servit dans la Bible ?", "context": "", "response": "Darius"}
+{"instruction": "Quand Daniel pria Dieu alors que cela était interdit, où fut-il jeté ?", "context": "", "response": "Dans la fosse aux lions"}
+{"instruction": "Quels sont les trois amis de Daniel (leurs noms babyloniens) ?", "context": "", "response": "Schadrac, Méshac et Abed-Nego"}
+{"instruction": "Comme ils refusaient de se prosterner devant une idole, où furent-ils jetés ?", "context": "", "response": "Dans une fournaise ardente"}
+{"instruction": "Qui revint en Israël pour reconstruire les murailles de Jérusalem ?", "context": "", "response": "Néhémie"}
+{"instruction": "Quelle Israélite a sauvé son peuple d'un massacre et était l'épouse du roi ?", "context": "", "response": "Esther"}
+{"instruction": "Quel acte courageux Esther a-t-elle fait pour parler au roi ?", "context": "", "response": "Elle est entrée lui parler sans avoir été appelée"}
+{"instruction": "Qui a permis aux Israélites de retourner dans leur pays ?", "context": "", "response": "Cyrus"}
+{"instruction": "Qui est finalement issu de la lignée de David ?", "context": "", "response": "Jésus"}
+{"instruction": "Qui était la mère humaine de Jésus ?", "context": "", "response": "Marie"}
+{"instruction": "Qui était le père adoptif de Jésus sur la terre ?", "context": "", "response": "Joseph"}
+{"instruction": "Qui était le père de Jésus à sa naissance ?", "context": "", "response": "Dieu, le Saint-Esprit (voir Matthieu 1:20)"}
+{"instruction": "Donne le nom de la ville où Jésus est né.", "context": "", "response": "Bethléem"}
+{"instruction": "Où la famille de Jésus est-elle allée lorsque Hérode voulut lui faire du mal alors qu'il était bébé ?", "context": "", "response": "En Égypte"}
+{"instruction": "Vrai ou faux : Parce que Jésus était Dieu, il n'obéissait pas aux règles de ses parents.", "context": "", "response": "Faux. Jésus obéissait à ses parents (voir Luc 2:51)"}
+{"instruction": "Vrai ou faux : Jésus était enfant unique.", "context": "", "response": "Faux – Jésus avait des frères et des sœurs – voir Marc 6:3"}
+{"instruction": "Combien de frères de Jésus sont nommés dans la Bible ?", "context": "", "response": "Quatre"}
+{"instruction": "Combien de sœurs de Jésus sont nommées dans la Bible ?", "context": "", "response": "Aucune"}
+{"instruction": "Donne le nom d'un des frères de Jésus.", "context": "", "response": "Jacques, Joseph, Simon ou Jude"}
+{"instruction": "Qui était le cousin le plus célèbre de Jésus ?", "context": "", "response": "Jean-Baptiste"}
+{"instruction": "Vrai ou faux : Jean-Baptiste portait des vêtements en poil de chèvre ?", "context": "", "response": "Faux, c'était du poil de chameau"}
+{"instruction": "Qui a baptisé Jésus ?", "context": "", "response": "Jean-Baptiste"}
+{"instruction": "Qui a parlé depuis le ciel lorsque Jésus fut baptisé ?", "context": "", "response": "Dieu"}
+{"instruction": "Qu'a dit Dieu ?", "context": "", "response": "Qu'il était satisfait de son Fils bien-aimé."}
+{"instruction": "Que s'est-il passé quand Jésus est allé dans le désert ?", "context": "", "response": "Il fut tenté par Satan"}
+{"instruction": "Avant de commencer à prêcher, quel était le métier habituel de Jésus ?", "context": "", "response": "Charpentier (ouvrier du bâtiment), voir Marc 6:3"}
+{"instruction": "Quel était le village natal de Jésus ?", "context": "", "response": "Nazareth"}
+{"instruction": "Vrai ou faux : Jésus a changé l'eau en Coca-Cola ?", "context": "", "response": "Faux, Jésus a changé l'eau en vin."}
+{"instruction": "En plus de prêcher, donne une activité que Jésus faisait en voyageant en Galilée.", "context": "", "response": "Il guérissait les malades et chassait les démons."}
+{"instruction": "Vrai ou faux : Jésus évitait les personnes qui avaient une mauvaise réputation.", "context": "", "response": "Faux, il mangeait souvent avec les pécheurs."}
+{"instruction": "Donne le nom de l'endroit où Jésus a marché sur l'eau.", "context": "", "response": "La mer de Galilée"}
+{"instruction": "Vrai ou faux : Au début, la famille de Jésus a essayé d'arrêter son ministère et a dit qu'il était fou.", "context": "", "response": "Vrai – voir Marc 3:11"}
+{"instruction": "Vrai ou faux : Jésus a dit que sa véritable famille était toute personne qui obéit à Dieu.", "context": "", "response": "Vrai – voir Marc 3:34-35"}
+{"instruction": "Vrai ou faux : Partout où il allait, les gens aimaient Jésus et croyaient son message.", "context": "", "response": "Faux, Jésus fut souvent rejeté."}
+{"instruction": "Quel membre du conseil dirigeant juif est venu poser des questions à Jésus de nuit ?", "context": "", "response": "Nicodème"}
+{"instruction": "Vrai ou faux : Jésus n'aimait pas les gens parce qu'ils adoraient Dieu de la mauvaise manière.", "context": "", "response": "Faux, Jésus invitait tous à le suivre"}
+{"instruction": "Combien de disciples Jésus a-t-il choisis ?", "context": "", "response": "12"}
+{"instruction": "Quel était le métier de Matthieu avant de suivre Jésus ?", "context": "", "response": "Collecteur d'impôts"}
+{"instruction": "Vrai ou faux : Jésus crachait parfois dans le cadre de ses miracles de guérison.", "context": "", "response": "Vrai – La Bible mentionne trois fois qu'il a craché (voir Marc 7:33, Marc 8:23, Jean 9:6)"}
+{"instruction": "Quel est le verset le plus court de la Bible ?", "context": "", "response": "Jean 11:35 « Jésus pleura. »"}
+{"instruction": "Pourquoi Jésus a-t-il pleuré dans ce verset ?", "context": "", "response": "Parce que son ami Lazare était mort."}
+{"instruction": "Combien de jours Lazare était-il mort avant que Jésus ne vienne le voir ?", "context": "", "response": "Quatre jours"}
+{"instruction": "Quelles sont les deux choses que Jésus a faites pour rendre la vie à Lazare ?", "context": "", "response": "Il a prié puis a ordonné à Lazare de sortir."}
+{"instruction": "Qui aidait à subvenir aux besoins financiers du ministère de Jésus et des disciples ?", "context": "", "response": "Plusieurs femmes qu’il avait guéries (voir Luc 8:1-3)"}
+{"instruction": "Donne le nom du démon que Jésus a chassé dans la région des Géraséniens.", "context": "", "response": "Légion"}
+{"instruction": "Vrai ou faux : Sur la terre, Jésus avait le pouvoir de ressusciter les morts.", "context": "", "response": "Vrai, à plusieurs reprises"}
+{"instruction": "Avec combien de pains et de poissons Jésus a-t-il nourri plus de 5 000 personnes ?", "context": "", "response": "Cinq pains et deux poissons"}
+{"instruction": "Vrai ou faux : Jésus a dit que se laver les mains n’est jamais important.", "context": "", "response": "Faux : il a dit que des mains sales ne rendent pas une personne spirituellement impure. On peut quand même attraper des microbes !"}
+{"instruction": "Que faisaient Pierre et André quand Jésus les a appelés à le suivre ?", "context": "", "response": "Ils pêchaient"}
+{"instruction": "Nomme les deux personnages de l’Ancien Testament qui sont apparus lors de la Transfiguration de Jésus.", "context": "", "response": "Élie et Moïse"}
+{"instruction": "Vrai ou faux : Jésus demandait aux enfants de rester à l’écart pendant qu’il enseignait des choses importantes aux adultes.", "context": "", "response": "Faux, Jésus accueillait les enfants"}
+{"instruction": "Quel problème Bartimée avait-il et que Jésus a guéri ?", "context": "", "response": "Il était aveugle"}
+{"instruction": "Vrai ou faux : Quand Jésus allait au Temple, il parlait toujours à voix basse.", "context": "", "response": "Faux, Jésus chassa les changeurs d’argent"}
+{"instruction": "Combien de personnes Jésus a-t-il nourries avec du pain et du poisson ?", "context": "", "response": "5 000 personnes"}
+{"instruction": "Combien de lépreux Jésus a-t-il guéris lorsque seulement un seul est revenu le remercier ?", "context": "", "response": "10"}
+{"instruction": "Qu’a fait Jésus pour ses disciples lors du dernier repas (la Cène) ?", "context": "", "response": "Il leur a lavé les pieds"}
+{"instruction": "Qu’a versé la femme sur les pieds de Jésus dans la maison de Simon le lépreux ?", "context": "", "response": "Un flacon de parfum très coûteux"}
+{"instruction": "Nomme le disciple qui a trahi Jésus.", "context": "", "response": "Judas Iscariote"}
+{"instruction": "Dans quel jardin Jésus est-il allé prier après le dernier repas ?", "context": "", "response": "Le jardin de Gethsémané"}
+{"instruction": "Vrai ou faux : Les chefs juifs ont essayé de libérer Jésus.", "context": "", "response": "Faux – ils ont insisté pour qu’il soit crucifié"}
+{"instruction": "Qui a mis une couronne d’épines sur la tête de Jésus ?", "context": "", "response": "Les soldats romains"}
+{"instruction": "Nomme le gouverneur romain qui a présidé au procès de Jésus.", "context": "",, "response": "Pilate"}
+{"instruction": "Qu’a fait Pilate pour se « laver les mains » de la crucifixion ?", "context": "", "response": "Il s’est lavé les mains"}
+{"instruction": "Qui a coupé l’oreille d’un soldat quand Jésus a été arrêté ?", "context": "", "response": "Pierre"}
+{"instruction": "Vrai ou faux : Jésus ne savait pas qu’il allait être arrêté et mis à mort à Jérusalem.", "context": "", "response": "Faux – il le savait et l’avait annoncé à ses disciples."}
+{"instruction": "Quel disciple a renié Jésus trois fois ?", "context": "", "response": "Pierre"}
+{"instruction": "Qu’est-il arrivé au rideau du Temple quand Jésus est mort ?", "context": "", "response": "Il s’est déchiré"}
+{"instruction": "Qu’est-il arrivé après que Jésus a été déposé dans le tombeau ?", "context": "", "response": "Il est ressuscité"}
+{"instruction": "Qu’est-ce qui a été roulé loin de l’entrée du tombeau ?", "context": "", "response": "Une grosse pierre"}
+{"instruction": "Quel jour de la semaine Jésus est-il revenu à la vie ?", "context": "", "response": "Le dimanche, le premier jour de la semaine"}
+{"instruction": "Combien de jours se sont écoulés avant que Jésus ne retourne au ciel ?", "context": "", "response": "40 jours"}
+{"instruction": "Comment Jésus a-t-il quitté la terre pour aller au ciel ?", "context": "", "response": "Il s’est élevé dans les nuages"}
+{"instruction": "Combien de personnes ont vu Jésus après sa résurrection ?", "context": "", "response": "Plus de 500 – voir 1 Corinthiens 15:38"}
+{"instruction": "Quel autre nom portait l’apôtre Paul ?", "context": "", "response": "Saul de Tarse"}
+{"instruction": "Qui fut le premier chrétien à mourir pour sa foi ?", "context": "", "response": "Étienne"}
+{"instruction": "Combien de livres de la Bible ont « Jean » dans leur titre ?", "context": "", "response": "Quatre (Jean, 1 Jean, 2 Jean, 3 Jean)"}
+{"instruction": "Qui a prêché le jour de la Pentecôte ?", "context": "", "response": "Pierre"}
+{"instruction": "Quel miracle étonnant s’est produit concernant les langues ?", "context": "", "response": "Chacun entendit le message dans sa propre langue."}
+{"instruction": "Qui était Saul ?", "context": "", "response": "Il persécutait les chrétiens"}
+{"instruction": "Que s’est-il passé sur la route de Damas ?", "context": "", "response": "Il a fait une rencontre qui a changé sa vie avec Jésus"}
+{"instruction": "En quel nom son nom a-t-il été changé ?", "context": "", "response": "Paul"}
+{"instruction": "Qui a été exilé sur une île ?", "context": "", "response": "Jean"}
+{"instruction": "Qui a été crucifié la tête en bas ?", "context": "", "response": "Pierre"}
+{"instruction": "Qui fut le premier martyr lapidé ?", "context": "", "response": "Étienne"}
+{"instruction": "Vrai ou faux : Ananias et Saphira sont morts après avoir menti aux apôtres au sujet de leur offrande.", "context": "", "response": "Vrai"}
+{"instruction": "Combien de diacres ont été choisis pour aider les apôtres à distribuer la nourriture aux veuves ?", "context": "", "response": "Sept"}
+{"instruction": "Quel apôtre a apporté l’Évangile dans la ville de Samarie ?", "context": "", "response": "Philippe"}
+{"instruction": "Quel apôtre a annoncé l’Évangile à un officier éthiopien sur la route de Gaza ?", "context": "", "response": "Philippe"}
+{"instruction": "Vrai ou faux : Pierre a ressuscité une femme appelée Dorcas.", "context": "", "response": "Vrai – voir Actes 9"}
+{"instruction": "Où Pierre logeait-il pendant son ministère à Joppé ?", "context": "", "response": "Dans la maison de Simon le corroyeur"}
+{"instruction": "Que signifiait la vision de Pierre au sujet des animaux impurs ?", "context": "", "response": "Que toutes les personnes peuvent être rendues pures par Jésus – même les non-Juifs peuvent être sauvés."}
+{"instruction": "Dans quelle ville les disciples de Jésus furent-ils d’abord appelés « chrétiens » ?", "context": "", "response": "Antioche"}
+{"instruction": "Vrai ou faux : Pierre a été libéré de prison par un ange.", "context": "", "response": "Vrai"}
+{"instruction": "Qui accompagnait Paul lors de ses premiers voyages missionnaires ?", "context": "", "response": "Barnabas"}
+{"instruction": "Que dit le geôlier de Philippes à Paul après avoir entendu l’Évangile ?", "context": "", "response": "« Que dois-je faire pour être sauvé ? »"}
+{"instruction": "Comment Paul et Silas lui ont-ils répondu ?", "context": "", "response": "« Crois au Seigneur Jésus, et tu seras sauvé. »"}
+{"instruction": "Quel était l’objectif de Paul dans ses voyages missionnaires ?", "context": "", "response": "Porter l’Évangile partout et finalement prêcher à la capitale, Rome"}
+{"instruction": "Où trouve-t-on les dix commandements dans la Bible ?", "context": "", "response": "Exode 20 et Deutéronome 5"}
+{"instruction": "Qui a reçu les dix commandements de la part de Dieu ?", "context": "", "response": "Moïse"}
+{"instruction": "Quel est le préambule ou l’introduction aux commandements ?", "context": "", "response": "« Je suis l’Éternel, ton Dieu, qui t’ai fait sortir d’Égypte, de la maison de servitude. »"}
+{"instruction": "Quel est le 1er commandement ?", "context": "", "response": "Tu n’auras pas d’autres dieux devant ma face."}
+{"instruction": "Quel est le 2e commandement ?", "context": "", "response": "Tu ne te feras pas d’idoles."}
+{"instruction": "Quel est le 3e commandement ?", "context": "", "response": "Tu ne prendras pas le nom de l’Éternel, ton Dieu, en vain."}
+{"instruction": "Quel est le 4e commandement ?", "context": "", "response": "Souviens-toi du jour du sabbat pour le sanctifier."}
+{"instruction": "Quel est le 5e commandement ?", "context": "", "response": "Honore ton père et ta mère."}
+{"instruction": "Quel est le 6e commandement ?", "context": "", "response": "Tu ne tueras point."}
+{"instruction": "Quel est le 7e commandement ?", "context": "", "response": "Tu ne commettras point d’adultère."}
+{"instruction": "Quel est le 8e commandement ?", "context": "", "response": "Tu ne voleras point."}
+{"instruction": "Quel est le 9e commandement ?", "context": "", "response": "Tu ne porteras point de faux témoignage."}
+{"instruction": "Quel est le 10e commandement ?", "context": "", "response": "Tu ne convoiteras point."}
+{"instruction": "Vrai ou faux : Jésus a dit que les règles de l’Ancien Testament ne comptent plus.", "context": "", "response": "Faux – voir Matthieu 5:17"}
+{"instruction": "Combien de commandements Jésus utilise-t-il pour résumer toutes les règles de l’Ancien Testament ?", "context": "", "response": "Deux"}
+{"instruction": "Que dit Jésus être le premier et le plus grand commandement ?", "context": "", "response": "Aimer Dieu de tout ton cœur, de toute ton âme, de toute ta pensée et de toute ta force."}
+{"instruction": "Quel est le deuxième commandement selon Jésus ?", "context": "", "response": "Aimer ton prochain comme toi-même."}
+{"instruction": "Où trouve-t-on le fruit de l’Esprit dans la Bible ?", "context": "", "response": "Galates 5"}
+{"instruction": "Quel auteur humain a écrit l’épître aux Galates ?", "context": "", "response": "Paul"}
+{"instruction": "Vrai ou faux : Les bananes sont un fruit de l’Esprit.", "context": "", "response": "Faux – les bananes sont un don de Dieu, mais ne font pas partie du fruit de l’Esprit dans Galates 5."}
+{"instruction": "Donne un des neuf aspects du fruit de l’Esprit.", "context": "", "response": "L’amour, la joie, la paix, la patience, la bonté, la bienveillance, la fidélité, la douceur ou la maîtrise de soi."}
+{"instruction": "Vrai ou faux : L’opposé du fruit de l’Esprit s’appelle les œuvres de la chair.", "context": "", "response": "Vrai – voir Galates 5:19-21"}
+{"instruction": "Où dans la Bible trouve-t-on la prière du Notre Père ?", "context": "", "response": "Matthieu 6"}
+{"instruction": "Qui a enseigné la prière du Notre Père ?", "context": "", "response": "Jésus"}
+{"instruction": "Combien de demandes se trouvent dans la prière du Notre Père ?", "context": "", "response": "Sept"}
+{"instruction": "Quelle est la 1re demande ?", "context": "", "response": "Que ton nom soit sanctifié"}
+{"instruction": "Quelle est la 2e demande ?", "context": "", "response": "Que ton règne vienne"}
+{"instruction": "Quelle est la 3e demande ?", "context": "", "response": "Que ta volonté soit faite sur la terre"}
+{"instruction": "Quelle est la 4e demande ?", "context": "", "response": "Donne-nous aujourd’hui notre pain quotidien"}
+{"instruction": "Quelle est la 5e demande ?", "context": "", "response": "Pardonne-nous nos dettes"}
+{"instruction": "Quelle est la 6e demande ?", "context": "", "response": "Ne nous conduis pas dans la tentation"}
+{"instruction": "Quelle est la 7e demande ?", "context": "", "response": "Délivre-nous du mal"}
+{"instruction": "Vrai ou faux : Plus on dit de mots, meilleures sont nos prières.", "context": "", "response": "Faux, Jésus a dit que Dieu sait déjà de quoi nous avons besoin"}
+{"instruction": "Quel est le nom de la mère de Jésus ?", "context": "", "response": "Marie (Matthieu 1:18)"}
+{"instruction": "Quel est le nom du jardin où vivaient Adam et Ève ?", "context": "", "response": "Le jardin d’Éden (Genèse 2:8)"}
+{"instruction": "Avec quel aliment Jésus a-t-il nourri 5 000 personnes ?", "context": "", "response": "Des pains et des poissons (Matthieu 14:19)"}
+{"instruction": "Quel moyen les Romains ont-ils utilisé pour mettre Jésus à mort ?", "context": "", "response": "La crucifixion (Marc 15:25)"}
+{"instruction": "À partir de quelle partie du corps d’Adam Dieu a-t-il créé Ève ?", "context": "", "response": "Une côte (Genèse 2:21)"}
+{"instruction": "Qui, accusé d’avoir été avec Jésus, a menti en disant qu’il ne le connaissait pas, et cela trois fois ?", "context": "", "response": "Simon Pierre (Matthieu 26:69-74)"}
+{"instruction": "Quelle créature a trompé Ève pour qu’elle mange du fruit défendu ?", "context": "", "response": "Le serpent (Genèse 3:1-6)"}
+{"instruction": "À la crucifixion de Christ, qu’ont placé les soldats sur sa tête ?", "context": "", "response": "Une couronne d’épines (Matthieu 27:29)"}
+{"instruction": "Quelle est la première ligne du Notre Père ?", "context": "", "response": "Notre Père qui es aux cieux (Matthieu 6:9)"}
+{"instruction": "Quel lien de parenté unissait Ruth à Noémi ?", "context": "", "response": "Belle-fille (Ruth 1:4)"}
+{"instruction": "Qui a menti à Dieu quand il lui a été demandé où était son frère ?", "context": "", "response": "Caïn (Genèse 4:9)"}
+{"instruction": "Quel personnage de l’Ancien Testament a montré sa foi en étant prêt à offrir son fils en sacrifice à Dieu ?", "context": "", "response": "Abraham (Jacques 2:21-22)"}
+{"instruction": "Quel événement important est relaté dans les chapitres 1 et 2 de la Genèse ?", "context": "", "response": "La création (Genèse 1–2)"}
+{"instruction": "Qu’était inscrit au-dessus de la croix de Jésus ?", "context": "", "response": "« Roi des Juifs » / « Voici Jésus, le roi des Juifs » (Marc 15:26 ; Matthieu 27:27)"}
+{"instruction": "La mère de qui l’a placé dans une arche de jonc ?", "context": "", "response": "Moïse (Exode 2:3)"}
+{"instruction": "Combien de jours et de nuits a-t-il plu dans l’histoire du déluge ?", "context": "", "response": "Quarante (Genèse 7:12)"}
+{"instruction": "Qu’y avait-il de particulier à propos de la mère de Jésus ?", "context": "", "response": "Elle était vierge (Matthieu 1:23)"}
+{"instruction": "Qui a apporté des cadeaux à Jésus quand il était petit enfant ?", "context": "", "response": "Les mages (les sages) (Matthieu 2:7-10)"}
+{"instruction": "Que s’est-il passé pour Jonas après qu’il a été jeté à la mer ?", "context": "", "response": "Il a été avalé par un grand poisson (Jonas 1:17)"}
+{"instruction": "À l’image de qui l’homme a-t-il été créé ?", "context": "", "response": "À l’image de Dieu (Genèse 1:27)"}
+{"instruction": "Combien d’apôtres Jésus a-t-il choisis ?", "context": "", "response": "Douze (Luc 6:13)"}
+{"instruction": "Quel est le salaire du péché ?", "context": "", "response": "La mort (Romains 6:23)"}
+{"instruction": "Qui est la première mère mentionnée dans la Bible ?", "context": "", "response": "Ève (Genèse 4:1)"}
+{"instruction": "Qui, en plus des mages, est venu voir Jésus lorsqu’il était petit enfant ?", "context": "", "response": "Les bergers (Luc 2:16)"}
+{"instruction": "Qui a menti quand on lui a demandé de révéler la source de sa grande force ?", "context": "", "response": "Samson (Juges 16:15)"}
+{"instruction": "Quel est le nom de l’homme auquel la mère de Jésus était fiancée au moment où elle est devenue enceinte ?", "context": "", "response": "Joseph (Matthieu 1:19)"}
+{"instruction": "Quel livre de la Bible contient beaucoup des cantiques écrits par David ?", "context": "", "response": "Les Psaumes (Psaumes 1:1–150:6)"}
+{"instruction": "De quel désastre l’arche a-t-elle sauvé Noé ?", "context": "", "response": "Du déluge (Genèse 7:7)"}
+{"instruction": "Qu’est-il arrivé à Jésus quarante jours après sa résurrection ?", "context": "", "response": "Il est monté au ciel (Actes 1:3-11)"}
+{"instruction": "Quels animaux Jésus a-t-il fait se précipiter dans la mer et se noyer ?", "context": "", "response": "Des porcs (Matthieu 8:32)"}
+{"instruction": "Sur quoi les dix commandements ont-ils été écrits ?", "context": "", "response": "Sur deux tables de pierre (Deutéronome 5:22)"}
+{"instruction": "Dans quoi Jésus a-t-il dormi après sa naissance ?", "context": "", "response": "Dans une crèche (Luc 2:7)"}
+{"instruction": "À partir de quoi l’homme a-t-il été créé ?", "context": "", "response": "La poussière de la terre (Genèse 2:7)"}
+{"instruction": "Qu’a fait Jésus à chacun des disciples lors de la Cène ?", "context": "", "response": "Il leur a lavé les pieds (Jean 13:1-5)"}
+{"instruction": "Dans quelle ville Dieu a-t-il demandé à Jonas d’annoncer son message ?", "context": "", "response": "Ninive (Jonas 1:2)"}
+{"instruction": "Qui était le père de David ?", "context": "", "response": "Isaï (Jessé) (Ruth 4:22)"}
+{"instruction": "Quel évangile apparaît en dernier dans la Bible ?", "context": "", "response": "Jean (Matthieu 1:1 – Jean 21:25)"}
+{"instruction": "Quel est le seul péché qui ne peut pas être pardonné ?", "context": "", "response": "Le blasphème contre le Saint-Esprit (Marc 3:29)"}
+{"instruction": "Comment David a-t-il vaincu Goliath ?", "context": "", "response": "Il l’a atteint avec une pierre lancée de sa fronde (1 Samuel 17:49-50)"}
+{"instruction": "Que firent les frères de Joseph pour se débarrasser de lui ?", "context": "", "response": "Ils le jetèrent dans une fosse puis le vendirent à des étrangers (Genèse 37:24-27)"}
+{"instruction": "Qui a écrit la lettre à Philémon ?", "context": "", "response": "Paul (Philémon 1:1)"}
+{"instruction": "Dans quoi Jésus fut-il enveloppé avant d’être enterré ?", "context": "", "response": "Des linges de lin (Jean 19:40)"}
+{"instruction": "Quel était le nom du frère de Moïse ?", "context": "", "response": "Aaron (Exode 7:1)"}
+{"instruction": "Pour quel péché Caïn est-il resté célèbre ?", "context": "", "response": "Pour un meurtre (Genèse 4:8)"}
+{"instruction": "« L’Éternel est mon berger », est le premier verset de quel psaume ?", "context": "", "response": "Du Psaume 23 (Psaume 23:1)"}
+{"instruction": "Quel est le dernier livre du Nouveau Testament ?", "context": "", "response": "L’Apocalypse (Révélation) (Apocalypse 1:1–22:21)"}
+{"instruction": "Qui a écrit la majorité des lettres du Nouveau Testament ?", "context": "", "response": "Paul (Romains 1:1 – Jude 1:25)"}
+{"instruction": "Quel métier David exerçait-il avant de devenir roi ?", "context": "", "response": "Berger (1 Samuel 17:15)"}
+{"instruction": "Qui a caché deux espions mais a prétendu ne pas savoir où ils étaient ?", "context": "", "response": "Rahab (Josué 2:1-5)"}
+{"instruction": "La prière de qui a conduit à ce qu’il soit jeté dans la fosse aux lions ?", "context": "", "response": "Daniel (Daniel 6:7)"}
+{"instruction": "Quelle semblait être la source de la force de Samson ?", "context": "", "response": "Ses longs cheveux (Juges 16:17)"}
+{"instruction": "De quel pays Moïse a-t-il aidé les Israélites à s’échapper ?", "context": "", "response": "D’Égypte (Exode 13:3)"}
+{"instruction": "Qui était la quatrième personne dans la fournaise ardente avec les amis de Daniel ?", "context": "", "response": "Un ange (Daniel 3:28)"}
+{"instruction": "Comment les frères de Joseph ont-ils trompé leur père pour cacher qu’ils l’avaient vendu comme esclave ?", "context": "", "response": "Ils ont trempé son manteau dans le sang d’un bouc (Genèse 37:31)"}
+{"instruction": "Avec quel type de feuilles Adam et Ève se sont-ils fait des vêtements ?", "context": "", "response": "Des feuilles de figuier (Genèse 3:7)"}
+{"instruction": "De qui Jésus a-t-il dit qu’il est le « père du mensonge » ?", "context": "", "response": "Le diable (Jean 8:44)"}
+{"instruction": "Quel est le nom de la tour que les hommes construisaient quand Dieu a confondu leur langage ?", "context": "", "response": "La tour de Babel (Genèse 11:4,9)"}
+{"instruction": "Quel est le nom courant de la prière que Jésus a enseignée à ses disciples ?", "context": "", "response": "Le Notre Père (Matthieu 6:9)"}
+{"instruction": "Quel nom signifie « père d’une grande multitude » ?", "context": "", "response": "Abraham (Genèse 17:5)"}
+{"instruction": "De quoi la femme de Potiphar a-t-elle accusé faussement Joseph, le faisant jeter en prison ?", "context": "", "response": "De tentative de viol (Genèse 39:12-20)"}
+{"instruction": "Quelle mer les Israélites ont-ils traversée pour échapper aux Égyptiens ?", "context": "", "response": "La mer Rouge (Exode 13:18)"}
+{"instruction": "Qu’est-ce qui est plus difficile qu’un chameau passant par le trou d’une aiguille ?", "context": "", "response": "Qu’un riche entre dans le royaume de Dieu (Matthieu 19:24)"}
+{"instruction": "Combien d’années les Israélites ont-ils erré dans le désert ?", "context": "", "response": "Quarante (Josué 5:6)"}
+{"instruction": "Qu’apporte un « bon arbre » ?", "context": "", "response": "De bons fruits (Matthieu 7:17)"}
+{"instruction": "Quelle petite partie du corps « se vante de grandes choses » ?", "context": "", "response": "La langue (Jacques 3:5)"}
+{"instruction": "Quel est le nom de la première épouse d’Abraham ?", "context": "", "response": "Sara (Genèse 17:15)"}
+{"instruction": "Qu’a fait Dieu le septième jour après avoir terminé la création ?", "context": "", "response": "Il s’est reposé (Genèse 2:1-3)"}
+{"instruction": "Quel jour les apôtres ont-ils reçu le Saint-Esprit ?", "context": "", "response": "Le jour de la Pentecôte (Actes 2:1-4)"}
+{"instruction": "Lors de la Cène, pour quels aliments et boisson Jésus a-t-il rendu grâce ?", "context": "", "response": "Le pain et le vin (Matthieu 26:26-27)"}
+{"instruction": "Dans le désert, que le diable a-t-il demandé à Jésus de changer en pains ?", "context": "", "response": "Des pierres (Matthieu 4:3)"}
+{"instruction": "Comment s’appelaient les chefs religieux qui cherchaient sans cesse à piéger Jésus par leurs questions ?", "context": "", "response": "Les pharisiens et les sadducéens (Marc 10:2)"}
+{"instruction": "Quel miracle Jésus a-t-il accompli pour Lazare ?", "context": "", "response": "Il l’a ressuscité d’entre les morts (Jean 11:43-44)"}
+{"instruction": "Sur quelle montagne les Israélites ont-ils reçu les dix commandements ?", "context": "", "response": "Le mont Sinaï (Exode 34:32)"}
+{"instruction": "Qui était le père de Salomon ?", "context": "", "response": "David (1 Rois 2:12)"}
+{"instruction": "Quel métier exerçait le père terrestre de Jésus, Joseph ?", "context": "", "response": "Charpentier (Matthieu 13:55)"}
+{"instruction": "Comment Judas a-t-il trahi le Christ ?", "context": "", "response": "Par un baiser (Luc 22:48)"}
+{"instruction": "Comment Salomon a-t-il découvert la vraie mère du bébé qu’on lui présenta ?", "context": "", "response": "En menaçant de couper l’enfant en deux (1 Rois 3:25)"}
+{"instruction": "Le père de qui était prêt à le sacrifier sur un autel ?", "context": "", "response": "Isaac (Genèse 22:9)"}
+{"instruction": "À l’âge de douze ans, Jésus fut laissé à Jérusalem. Où ses parents l’ont-ils retrouvé ?", "context": "", "response": "Dans le Temple (Luc 2:42-46)"}
+{"instruction": "Quand les disciples ont vu Jésus marcher sur l’eau, qu’ont-ils pensé qu’il était ?", "context": "", "response": "Un fantôme (Matthieu 14:26)"}
+{"instruction": "Quel cadeau Salomé, la fille d’Hérodiade, a-t-elle demandé après avoir dansé devant Hérode ?", "context": "", "response": "La tête de Jean-Baptiste (Matthieu 14:6-8)"}
+{"instruction": "Comment Samson a-t-il tué tous les gens qui étaient dans le temple ?", "context": "", "response": "Il a poussé les colonnes, et le temple s’est effondré (Juges 16:30)"}
+{"instruction": "Quel instrument de musique David jouait-il pour Saül ?", "context": "", "response": "La harpe (ou la lyre) (1 Samuel 16:23)"}
+{"instruction": "Que faisait Ésaü pendant que Jacob lui volait sa bénédiction ?", "context": "", "response": "Il chassait (Genèse 27:1-3,23)"}
+{"instruction": "Pourquoi Jacob a-t-il envoyé ses frères en Égypte au début ?", "context": "", "response": "Pour acheter du blé (Genèse 42:2-3)"}
+{"instruction": "Qui était le grand ami de David ?", "context": "", "response": "Jonathan (1 Samuel 18:1)"}
+{"instruction": "Qui a dit : « Ton Dieu sera mon Dieu » ?", "context": "", "response": "Ruth (Ruth 1:16)"}
+{"instruction": "Pour quel vêtement appartenant au Christ les soldats ont-ils tiré au sort après l’avoir crucifié ?", "context": "", "response": "Pour son manteau sans couture (Matthieu 27:35)"}
+{"instruction": "Que signifie le nom Emmanuel ?", "context": "", "response": "Dieu avec nous (Matthieu 1:23)"}
+{"instruction": "Que dit Jacques que nous devons faire si nous manquons de sagesse ?", "context": "", "response": "Demander à Dieu, avec foi (Jacques 1:5)"}
+{"instruction": "Où Jésus a-t-il rencontré la femme samaritaine ?", "context": "", "response": "Près d’un puits (Jean 4:7)"}
+{"instruction": "Quel disciple a essayé de marcher sur l’eau comme Jésus ?", "context": "", "response": "Simon Pierre (Matthieu 14:29)"}
+{"instruction": "Pourquoi Élimélec est-il allé vivre à Moab avec sa famille ?", "context": "", "response": "À cause d’une famine dans son pays (Ruth 1:1-2)"}
+{"instruction": "Qui a menti sur le prix d’un champ qu’ils avaient vendu et sont morts à cause de cela ?", "context": "", "response": "Ananias et Saphira (Actes 5:1-11)"}
+{"instruction": "Avec qui David a-t-il commis l’adultère ?", "context": "", "response": "Bath-Shéba (2 Samuel 11:4)"}
+{"instruction": "Quand le fils prodigue est revenu, son père lui a donné une robe, des sandales et quel autre objet ?", "context": "", "response": "Un anneau (Luc 15:22)"}
+{"instruction": "Combien de livres y a-t-il dans la Bible ?", "context": "", "response": "Soixante-six (Genèse 1:1 – Apocalypse 22:21)"}
+{"instruction": "Comment s’appelaient les sœurs de Lazare ?", "context": "", "response": "Marie et Marthe (Jean 11:1-3)"}
+{"instruction": "Où Jonas est-il allé après avoir été rejeté sur la terre ferme ?", "context": "", "response": "À Ninive (Jonas 3:3)"}
+{"instruction": "Pour quoi Ésaü a-t-il vendu son droit d’aînesse à Jacob ?", "context": "", "response": "Un repas (Genèse 25:30-34)"}
+{"instruction": "Qu’est-il arrivé à Élimélec à Moab ?", "context": "", "response": "Il est mort (Ruth 1:3)"}
+{"instruction": "Que fait le berger dans la parabole de la brebis perdue lorsqu’il se rend compte qu’il en manque une ?", "context": "", "response": "Il part la chercher (Matthieu 18:12)"}
+{"instruction": "Quel est le nom du disciple qui a trahi Jésus ?", "context": "", "response": "Judas Iscariote (Marc 14:10)"}
+{"instruction": "Quel animal en or les Israélites ont-ils fabriqué comme idole ?", "context": "", "response": "Un veau (Exode 32:4)"}
+{"instruction": "À qui Jésus est-il apparu en premier après sa résurrection ?", "context": "", "response": "À Marie de Magdala (Marc 16:9)"}
+{"instruction": "Quel était le métier de Pierre et André ?", "context": "", "response": "Pêcheurs (Matthieu 4:18)"}
+{"instruction": "Quel prophète a essayé de fuir Dieu quand il a été envoyé à Ninive ?", "context": "", "response": "Jonas (Jonas 1:2-3)"}
+{"instruction": "Comment appelle-t-on collectivement les histoires que Jésus racontait pour transmettre son message ?", "context": "", "response": "Des paraboles (Matthieu 13:10-13)"}
+{"instruction": "Qu’y avait-il de remarquable chez le frère jumeau de Jacob, Ésaü, à sa naissance ?", "context": "", "response": "Il était roux et couvert de poils (Genèse 25:25)"}
+{"instruction": "Qui voulait tuer Jésus quand il était bébé ?", "context": "", "response": "Hérode le Grand (Matthieu 2:13)"}
+{"instruction": "À quoi ressemblait la terre au commencement ?", "context": "", "response": "Informe et vide (Genèse 1:2)"}
+{"instruction": "Comment le père a-t-il réagi en premier en voyant le fils prodigue revenir à la maison ?", "context": "", "response": "Il courut à sa rencontre et l’embrassa (Luc 15:20)"}
+{"instruction": "Quel psaume célèbre de David contient la phrase « il me fait reposer dans de verts pâturages » ?", "context": "", "response": "Psaume 23 (Ps 23:2)"}
+{"instruction": "L’épouse d’Abraham, Sara, donna naissance à un fils spécial. Quel était son nom ?", "context": "", "response": "Isaac (Gen 17:19)"}
+{"instruction": "Quel fils Jacob aimait-il plus que tous les autres ?", "context": "", "response": "Joseph (Gen 37:3)"}
+{"instruction": "Qui était le grand-père de Jacob ?", "context": "", "response": "Abraham (Mat 1:2)"}
+{"instruction": "Dans quelle ville toutes les nations iront-elles un jour adorer Dieu ?", "context": "", "response": "Jérusalem (Zach 14:16)"}
+{"instruction": "Qui a dit : « Je suis la vraie vigne » ?", "context": "", "response": "Jésus (Jean 15:1)"}
+{"instruction": "Quand il n’y avait plus d’eau à boire dans le désert, comment Moïse en a-t-il fourni ?", "context": "", "response": "Dieu lui dit de frapper un rocher (Ex 17:6)"}
+{"instruction": "À quelle tribu Jésus appartenait-il ?", "context": "", "response": "Juda (Héb 7:14)"}
+{"instruction": "Quelle tragédie Jacob pensait-il qu’était arrivée à Joseph ?", "context": "", "response": "Une bête sauvage l’avait dévoré (Gen 37:33)"}
+{"instruction": "De quelle affliction souffrait Hannah, ce qui permettait à Peninna de la provoquer ?", "context": "", "response": "Elle était stérile (1 Sam 1:6)"}
+{"instruction": "Quelle est la porte qui « mène à la vie » ?", "context": "", "response": "La porte étroite (Mat 7:14)"}
+{"instruction": "Que s’est-il passé pour l’homme qui avait construit sa maison sur le sable ?", "context": "", "response": "Sa maison s’est effondrée (Mat 7:27)"}
+{"instruction": "Quel était le lien de parenté entre Marie (mère de Jésus) et Élisabeth ?", "context": "", "response": "Cousines (Luc 1:36)"}
+{"instruction": "Comment devons-nous traiter nos ennemis selon Jésus ?", "context": "", "response": "Aimez vos ennemis, bénissez ceux qui vous maudissent (Mat 5:44)"}
+{"instruction": "Qui a dit : « Tu es mon Fils bien-aimé, en toi j’ai mis toute mon affection » ?", "context": "", "response": "Dieu (Marc 1:11)"}
+{"instruction": "Quel fils Jacob n’a-t-il pas envoyé en Égypte chercher du blé pendant la famine ?", "context": "", "response": "Benjamin (Gen 42:4)"}
+{"instruction": "Que signifie le mot « Évangile » ?", "context": "", "response": "Bonne nouvelle (Marc 1:1)"}
+{"instruction": "Qui a suggéré que Jonas soit jeté par-dessus bord ?", "context": "", "response": "Jonas lui-même (Jon 1:12)"}
+{"instruction": "Que fit Ruth à Boaz pendant qu’il dormait ?", "context": "", "response": "Elle découvrit ses pieds et s’allongea près de lui (Ruth 3:7)"}
+{"instruction": "Quand Ésaü grandit, on le décrivait comme quoi ?", "context": "", "response": "Habile chasseur (Gen 25:27)"}
+{"instruction": "Quand Jésus alla dîner chez Simon le pharisien, que fit une femme pour lui ?", "context": "", "response": "Elle lava et oignit ses pieds avec un parfum précieux (Luc 7:36-46)"}
+{"instruction": "Que faisait Bath-Shéba quand David la vit pour la première fois ?", "context": "", "response": "Elle se lavait (2 Sam 11:2)"}
+{"instruction": "Quand la loi fut donnée aux enfants d’Israël, qu’étaient-ils avertis de ne pas adorer ?", "context": "", "response": "D’autres dieux (Ex 34:14 ; Deut 8:19)"}
+{"instruction": "Qui courut du mont Carmel à Samarie plus vite qu’Achab ne put conduire son char ?", "context": "", "response": "Élie (1 Rois 18:44-46)"}
+{"instruction": "Combien de fils Jacob (Israël) avait-il ?", "context": "", "response": "Douze (Gen 35:22)"}
+{"instruction": "Quel disciple voulait voir les marques des clous avant de croire ?", "context": "", "response": "Thomas (Jean 20:24-25)"}
+{"instruction": "Quel roi rêva d’une grande statue d’homme faite de métaux différents ?", "context": "", "response": "Nebucadnetsar (Dan 2)"}
+{"instruction": "Sous quelle forme le Saint-Esprit descendit-il au baptême de Jésus ?", "context": "", "response": "Une colombe (Luc 3:22)"}
+{"instruction": "Complète la parole de Jésus : « car l’arbre se reconnaît à son ____ »", "context": "", "response": "Fruit (Mat 12:33)"}
+{"instruction": "Quel miracle Jésus accomplit-il aux noces de Cana ?", "context": "", "response": "Changement d’eau en vin (Jean 2:1-11)"}
+{"instruction": "Quelle fut la première chose que Noé construisit quand il sortit de l’arche ?", "context": "", "response": "Un autel (Gen 8:20)"}
+{"instruction": "Qui prétendit que le veau d’or était simplement sorti du feu ?", "context": "", "response": "Aaron (Ex 32:24)"}
+{"instruction": "Vers quelle ville Saul se dirigeait-il quand il vit une lumière du ciel ?", "context": "", "response": "Damas (Actes 9:3)"}
+{"instruction": "Que firent les marins du bateau de Jonas pour augmenter leurs chances de survie ?", "context": "", "response": "Ils jetèrent la cargaison par-dessus bord (Jon 1:5)"}
+{"instruction": "Qui était la mère de Jacob ?", "context": "", "response": "Rebecca (Gen 27:11)"}
+{"instruction": "Combien de temps le Royaume de Dieu durera-t-il ?", "context": "", "response": "Éternellement (2 Pi 1:11)"}
+{"instruction": "Quel est le psaume le plus long ?", "context": "", "response": "Psaume 119 (Ps 119)"}
+{"instruction": "Dans quelle ville Jésus est-il né ?", "context": "", "response": "Bethléem (Mat 2:1)"}
+{"instruction": "Comment les péchés étaient-ils pardonnés dans l’Ancien Testament ?", "context": "", "response": "Sacrifices d’animaux (Lév 4)"}
+{"instruction": "Comment les Thessaloniciens devaient-ils prier ?", "context": "", "response": "Sans cesse (1 Thess 5:17)"}
+{"instruction": "Que se passa-t-il pour Jéricho après que les prêtres eurent sonné des trompettes ?", "context": "", "response": "Les murailles tombèrent (Jos 6:20)"}
+{"instruction": "Dans quel jardin Jésus alla-t-il prier avant son arrestation ?", "context": "", "response": "Gethsémané (Mat 26:36)"}
+{"instruction": "Qui Dieu instruisit-il de quitter sa maison et sa famille pour aller dans un pays inconnu ?", "context": "", "response": "Abraham (Abram) (Gen 12:1)"}
+{"instruction": "À propos de quoi Jésus enseignait-il quand il dit : « Ce que Dieu a uni, que l’homme ne le sépare pas » ?", "context": "", "response": "Le mariage (et le divorce) (Mat 19:6)"}
+{"instruction": "Dans le Notre Père, que vient après la phrase « Que ton nom soit sanctifié » ?", "context": "", "response": "Que ton règne vienne (Mat 6:10)"}
+{"instruction": "Que faisait Jonas sur le bateau pendant la tempête ?", "context": "", "response": "Il dormait (Jon 1:5)"}
+{"instruction": "Parmi les dix vierges, cinq n’avaient pas pris assez de quoi ?", "context": "", "response": "D’huile (Mat 25:3)"}
+{"instruction": "Quel était le nom du maître de Joseph en Égypte ?", "context": "", "response": "Potiphar (Gen 37:36)"}
+{"instruction": "Aaron changea sa verge en serpent devant Pharaon, et les magiciens firent de même, mais que devint leur serpent ?", "context": "", "response": "La verge d’Aaron les avala (Ex 7:12)"}
+{"instruction": "Dans quel pays Marie et Joseph s’enfuirent-ils quand Hérode tua tous les bébés de Bethléem ?", "context": "", "response": "Égypte (Mat 2:13-14)"}
+{"instruction": "Quel est le nom de l’ange qui apparut à Marie ?", "context": "", "response": "Gabriel (Luc 1:26)"}
+{"instruction": "Quelle terre le Seigneur promit-il à Abram ?", "context": "", "response": "Canaan (Gen 17:8)"}
+{"instruction": "Que devons-nous « chercher premièrement » ?", "context": "", "response": "Le Royaume de Dieu et sa justice (Mat 6:33)"}
+{"instruction": "Quel psaume contient la phrase « Il me conduit près des eaux paisibles » ?", "context": "", "response": "Psaume 23 (Ps 23:2)"}
+{"instruction": "Dans la parabole des dix vierges, qu’attendaient-elles ?", "context": "", "response": "L’époux (Mat 25:1)"}
+{"instruction": "Quel événement libéra Paul et Silas de prison ?", "context": "", "response": "Un tremblement de terre (Actes 16:26)"}
+{"instruction": "Quel prisonnier la foule demanda-t-elle de libérer quand Pilate les interrogea ?", "context": "", "response": "Barabbas (Mat 27:21)"}
+{"instruction": "Comment Jacques dit-il que nous devrions traiter riches et pauvres ?", "context": "", "response": "Ne pas les juger, mais les traiter impartialement (Jac 2:1-4)"}
+{"instruction": "Combien de plaies Dieu envoya-t-il sur l’Égypte ?", "context": "", "response": "Dix (Ex 7:14-12:30)"}
+{"instruction": "Quand Jésus demanda : « Qui dites-vous que je suis ? », que répondit Pierre ?", "context": "", "response": "Tu es le Christ, le Fils du Dieu vivant (Mat 16:16)"}
+{"instruction": "Que demanda le roi Salomon quand Dieu lui apparut en rêve ?", "context": "", "response": "La sagesse (pour juger entre le bien et le mal) (1 Rois 3:9)"}
+{"instruction": "Qui dit : « Quiconque n’accueille pas le royaume de Dieu comme un petit enfant n’y entrera point » ?", "context": "", "response": "Jésus (Luc 18:16-17)"}
+{"instruction": "Comment l’ange de l’Éternel apparut-il à Moïse quand il était berger ?", "context": "", "response": "Dans un buisson ardent (Ex 3:2)"}
+{"instruction": "Quel descendant de David régnera éternellement ?", "context": "", "response": "Jésus (Luc 1:32-33)"}
+{"instruction": "Sur quelle montagne Moïse reçut-il la loi de Dieu ?", "context": "", "response": "Mont Sinaï (Lév 26:46)"}
+{"instruction": "Laquelle de ses épouses Jacob aimait-il le plus ?", "context": "", "response": "Rachel (Gen 29:30)"}
+{"instruction": "Quel était le nom de l’arche où devaient être conservés les commandements donnés à Moïse ?", "context": "", "response": "Arche de l’Alliance (Deut 10:2,8)"}
+{"instruction": "Que dit Jésus à ceux qui accusaient l’adultère ?", "context": "", "response": "Que celui qui est sans péché lui jette la première pierre (Jean 8:7)"}
+{"instruction": "Où est « le meilleur endroit pour prier » ?", "context": "", "response": "Dans ta chambre, porte fermée (Mat 6:6)"}
+{"instruction": "Que dit Jacques qui arrive si nous « nous approchons de Dieu » ?", "context": "", "response": "Il s’approchera de nous (Jac 4:8)"}
+{"instruction": "Où Jésus fut-il baptisé ?", "context": "", "response": "Fleuve Jourdain (Marc 1:9)"}
+{"instruction": "Quelle plante est « la plus petite de toutes les semences, mais quand elle a poussé, elle est la plus grande des plantes potagères » ?", "context": "", "response": "Moutarde (Mat 13:31-32)"}
+{"instruction": "Quelle ville « descendit du ciel préparée comme une fiancée » ?", "context": "", "response": "Nouvelle Jérusalem (Apoc 21:2)"}
+{"instruction": "À Capernaüm, comment l’homme paralytique put-il accéder à la maison où était Jésus ?", "context": "", "response": "Par le toit (Marc 2:4)"}
+{"instruction": "Que Dieu souffla-t-il dans les narines d’Adam ?", "context": "", "response": "Un souffle de vie (Gen 2:7)"}
+{"instruction": "De quoi le rêve de Pharaon sur les bonnes et mauvaises épis de blé était-il symbole ?", "context": "", "response": "Sept années d’abondance suivies de sept années de famine (Gen 41:29)"}
+{"instruction": "À qui la révélation de Jésus-Christ fut-elle donnée ?", "context": "", "response": "Jean (Apoc 1:1)"}
+{"instruction": "Combien de temps Jonas resta-t-il dans le grand poisson ?", "context": "", "response": "Trois jours (Jon 1:17)"}
+{"instruction": "Quand Jésus marcha sur l’eau, sur quelle mer était-ce ?", "context": "", "response": "Mer de Galilée (Jean 6:1-19)"}
+{"instruction": "Qui dit à Joseph que Jésus sauverait son peuple de ses péchés ?", "context": "", "response": "L’ange du Seigneur (Mat 1:21)"}
+{"instruction": "Où l’homme qui reçut un talent de son maître le cacha-t-il ?", "context": "", "response": "Dans la terre (Mat 25:25)"}
+{"instruction": "À qui Jésus dit-il : « Pourquoi avez-vous peur, hommes de peu de foi » ?", "context": "", "response": "Aux disciples (Mat 8:26)"}
+{"instruction": "Quel était le nom du fils d’Agar ?", "context": "", "response": "Ismaël (Gen 16:15)"}
+{"instruction": "Qui fut la première épouse de Jacob ?", "context": "", "response": "Léa (Gen 29)"}
+{"instruction": "Dans quoi Jésus fut-il enveloppé à sa naissance ?", "context": "", "response": "Des langes (Luc 2:7)"}
+{"instruction": "Que firent les Israélites pendant que Moïse recevait les dix commandements de Dieu ?", "context": "", "response": "Ils firent un veau d’or (Deut 9:15-16)"}
+{"instruction": "Qu’est-ce qui guidait les Israélites dans le désert ?", "context": "", "response": "Une colonne de nuée et de feu (Ex 13:21)"}
+{"instruction": "À quel âge Jésus commença-t-il son ministère ?", "context": "", "response": "Trente ans (Luc 3:23)"}
+{"instruction": "Quel animal parla à Balaam ?", "context": "", "response": "Une ânesse (Nomb 22:28)"}
+{"instruction": "Quel est le dernier livre de l’Ancien Testament ?", "context": "", "response": "Malachie (Mal 4:6 – Mat 1:1)"}
+{"instruction": "Que se passa-t-il pour Daniel après qu’il eut rendu grâces à Dieu à sa fenêtre ouverte ?", "context": "", "response": "Il fut jeté dans la fosse aux lions (Dan 6:10,16)"}
+{"instruction": "Quelle fut la réaction de Jonas à la réponse des habitants de Ninive au message de Dieu ?", "context": "", "response": "Il fut en colère (Jon 4:1)"}
+{"instruction": "Zacharie et Élisabeth furent avertis par un ange qu’ils auraient un fils. Comment devait-il s’appeler ?", "context": "", "response": "Jean (Luc 1:13)"}
+{"instruction": "Comment Jésus dit-il que nous devons recevoir le Royaume de Dieu ?", "context": "", "response": "Comme un petit enfant (Luc 18:17)"}
+{"instruction": "Que se passa-t-il pour ceux qui n’étaient pas inscrits dans le livre de vie ?", "context": "", "response": "Ils furent jetés dans l’étang de feu (Apoc 20:15)"}
+{"instruction": "Dans son Sermon sur la montagne, que dit Jésus à propos de demain ?", "context": "", "response": "N’en soyez pas inquiets (Mat 6:34)"}
+{"instruction": "Que Joseph ordonna-t-il de mettre dans le sac de Benjamin ?", "context": "", "response": "Son argent pour le blé et une coupe d’argent (Gen 44:2)"}
+{"instruction": "Que fit Paul à la devineresse qui rendit ses maîtres mécontents ?", "context": "", "response": "Il commanda à l’esprit de divination de la quitter (Actes 16:18-19)"}
+{"instruction": "Quel était le nom du lieu où Jésus-Christ fut crucifié ?", "context": "", "response": "Golgotha / Calvaire (Jean 19:17)"}
+{"instruction": "Quel objet apparaissait dans le rêve de Jacob à Béthel ?", "context": "", "response": "Une échelle (Gen 28:12)"}
+{"instruction": "Quels étaient les noms des parents de Joseph ?", "context": "", "response": "Jacob et Rachel (Gen 46:19)"}
+{"instruction": "Quel animal Samson tua-t-il en allant à Timna ?", "context": "", "response": "Un lion (Juges 14:6)"}
+{"instruction": "Quel était le nom du second mari de Ruth ?", "context": "", "response": "Boaz (Ruth 4:13)"}
+{"instruction": "Complète cette expression de louange courante dans la Bible : « Rendez grâces à l’Éternel, car il est bon : car sa _____ dure à toujours. »", "context": "", "response": "Miséricorde (Ps 106:1)"}
+{"instruction": "Qui écrivit la majorité des Psaumes ?", "context": "", "response": "David (Ps 1–150)"}
+{"instruction": "Quel prophète oignit David comme roi ?", "context": "", "response": "Samuel (1 Sam 16:13)"}
+{"instruction": "Une « réponse douce détourne » quoi ?", "context": "", "response": "La fureur (Prov 15:1)"}
+{"instruction": "Quel travail le fils prodigue finit-il par accepter après avoir dépensé son héritage ?", "context": "", "response": "Gardien de porcs (Luc 15:15)"}
+{"instruction": "Pourquoi ne devrions-nous pas appeler quelqu’un « Père » ?", "context": "", "response": "Nous avons un seul Père, qui est aux cieux (Mat 23:9)"}
+{"instruction": "Quel genre d’eau Jésus discute-t-il avec la femme samaritaine au puits ?", "context": "", "response": "L’eau vive (Jean 4:10)"}
+{"instruction": "Comment Jésus guérit-il l’aveugle ?", "context": "", "response": "Il mit de la boue sur ses yeux et lui dit de se laver (Jean 9:6-7)"}
+{"instruction": "Où Jésus trouva-t-il Zachée, le collecteur d’impôts ?", "context": "", "response": "Dans un arbre (Luc 19:4-5)"}
+{"instruction": "Quel est le nom du cousin de Jésus, né six mois avant lui ?", "context": "", "response": "Jean (Luc 1:36)"}
+{"instruction": "Qui fut le premier enfant né ?", "context": "", "response": "Caïn (Gen 4:1)"}
+{"instruction": "Quel apôtre, décrit comme « rempli de grâce et de puissance, faisant de grands prodiges et miracles parmi le peuple », fut lapidé à mort ?", "context": "", "response": "Étienne (Actes 7:59)"}
+{"instruction": "Qui trompa Jacob en lui donnant Léa comme épouse au lieu de Rachel ?", "context": "", "response": "Laban (Gen 29:25)"}
+{"instruction": "Que Jésus envoya-t-il chercher ses disciples pour son entrée triomphale à Jérusalem ?", "context": "", "response": "Un ânon et son petit (Mat 21:1-2)"}
+{"instruction": "Dans la parabole de la brebis perdue, combien de brebis le berger compta-t-il saines et sauves dans l’enclos ?", "context": "", "response": "Quatre-vingt-dix-neuf (Mat 18:12)"}
+{"instruction": "Que dit Jacques que nous devrions dire quand nous faisons nos projets d’avenir ?", "context": "", "response": "Si le Seigneur le veut, je ferai ceci ou cela (Jac 4:15)"}
+{"instruction": "Quel type de monnaie Judas accepta-t-il comme paiement pour trahir Jésus ?", "context": "", "response": "De l’argent (Mat 26:15)"}
+{"instruction": "Que demandait l’auteur de la lettre à Philémon ?", "context": "", "response": "D’accueillir son esclave comme un frère en Christ (Phil 1:17)"}
+{"instruction": "Quelle était l’alliance entre Dieu et Noé ?", "context": "", "response": "Ne plus jamais inonder la terre (Gen 9:11)"}
+{"instruction": "Quel prophète dit : « Voici, la vierge concevra et enfantera un fils » ?", "context": "", "response": "Ésaïe (És 7:14)"}
+{"instruction": "À quoi Jacques compare-t-il la langue ?", "context": "", "response": "La barre d’un navire (Jac 3:4)"}
+{"instruction": "Quel fils de David se révolta contre lui ?", "context": "", "response": "Absalom (2 Sam 15)"}
+{"instruction": "Que dit Paul au sujet des longs cheveux des femmes ?", "context": "", "response": "C’est sa gloire (donnée comme voile) (1 Cor 11:15)"}
+{"instruction": "Que Naomi demanda-t-elle aux gens de Bethléem de l’appeler ?", "context": "", "response": "Mara (Ruth 1:20)"}
+{"instruction": "Quand Jésus avertit ses disciples de se méfier du « levain des pharisiens et sadducéens », de quoi parlait-il ?", "context": "", "response": "De la doctrine des pharisiens et sadducéens (Mat 16:12)"}
+{"instruction": "Comment Daniel fut-il protégé des lions dans la fosse ?", "context": "", "response": "Un ange ferma leurs gueules (Dan 6:22)"}
+{"instruction": "« Tout homme orgueilleux de cœur » est une quoi pour l’Éternel ?", "context": "", "response": "Abomination (Prov 16:5)"}
+{"instruction": "Que dit Jean-Baptiste en voyant Jésus ?", "context": "", "response": "Voici l’Agneau de Dieu ! (Jean 1:29)"}
+{"instruction": "Comment la ville où Jonas fut envoyé réagit-elle au message de destruction de Dieu ?", "context": "", "response": "Ils se repentirent (Jon 3:8)"}
+{"instruction": "Qui demanda à Jésus de se souvenir de lui quand il entrerait dans son royaume ?", "context": "", "response": "Le malfaiteur sur la croix (Luc 23:42)"}
+{"instruction": "De quoi, spécifiquement, l’homme n’avait-il pas le droit de manger dans le jardin d’Éden ?", "context": "", "response": "De l’arbre de la connaissance du bien et du mal (Gen 2:17)"}
+{"instruction": "Pour quoi Salomon était-il célèbre d’avoir construit ?", "context": "", "response": "Le Temple (1 Rois 7:51)"}
+{"instruction": "Jésus demanda : « Un aveugle peut-il conduire un... ? »", "context": "", "response": "Aveugle (Luc 6:39)"}
+{"instruction": "Qui dit à Pierre de « veiller et prier pour ne pas entrer en tentation » ?", "context": "", "response": "Jésus (Mat 26:40-41)"}
+{"instruction": "Quel est le commandement de Paul aux maris dans sa lettre aux Colossiens ?", "context": "", "response": "Aimez vos femmes et ne soyez pas aigres envers elles (Col 3:19)"}
+{"instruction": "Dans quel fleuve Naaman fut-il invité à se laver pour guérir de sa lèpre ?", "context": "", "response": "Jourdain (2 Rois 5:10)"}
+{"instruction": "Quel miracle Jésus avait-il accompli quand il dit : « C’est moi, n’ayez pas peur » ?", "context": "", "response": "Marcher sur l’eau (Jean 6:19-20)"}
+{"instruction": "Pourquoi Salomon se détourna-t-il de Dieu quand il fut vieux ?", "context": "", "response": "Ses femmes étrangères détournèrent son cœur vers d’autres dieux (1 Rois 11:4)"}
+{"instruction": "Quel est le « refrain » du Psaume 136 répété dans chaque verset ?", "context": "", "response": "Car sa miséricorde dure à toujours (Ps 136)"}
+{"instruction": "Dans quelle ville Jésus grandit-il enfant ?", "context": "", "response": "Nazareth (Mat 2:23)"}
+{"instruction": "Quelle juge femme se décrit-elle comme « une mère en Israël » ?", "context": "", "response": "Déborah (Juges 5:7)"}
+{"instruction": "Après que les anges eurent annoncé la naissance du Christ et furent partis, que firent les bergers ?", "context": "", "response": "Ils allèrent vite à Bethléem (Luc 2:15-16)"}
+{"instruction": "Selon Pierre, quoi « couvre une multitude de péchés » ?", "context": "", "response": "L’amour (1 Pi 4:8)"}
+{"instruction": "En prison, pour qui Joseph interpréta-t-il des songes ?", "context": "", "response": "L’échanson et le panetier (Gen 40:5)"}
+{"instruction": "À quoi le Seigneur compare-t-il ses disciples ?", "context": "", "response": "Du sel (Mat 5:13)"}
+{"instruction": "Quel fut le premier miracle de Jésus ?", "context": "", "response": "Changer l’eau en vin (Jean 2:11)"}
+{"instruction": "Qui vit Moïse dans le Nil placé dans une arche de jonc ?", "context": "", "response": "La fille de Pharaon (Ex 2:5)"}
+{"instruction": "Qui fut le premier mari de Bath-Shéba ?", "context": "", "response": "Urie (2 Sam 11:3)"}
+{"instruction": "Pourquoi les trois amis de Daniel furent-ils jetés dans la fournaise ardente ?", "context": "", "response": "Ils refusèrent de se prosterner devant l’image d’or de Nebucadnetsar (Dan 3:11-12)"}
+{"instruction": "Parmi les dix lépreux que Jésus guérit, combien revinrent dire merci ?", "context": "", "response": "Un seul (Luc 17:15)"}
+{"instruction": "Que dit Jésus que les vendeurs avaient fait de sa maison de prière ?", "context": "", "response": "Une caverne de voleurs (Luc 19:46)"}
+{"instruction": "Dans la Nouvelle Jérusalem, où les noms des douze tribus sont-ils écrits ?", "context": "", "response": "Sur les douze portes (Apoc 21:12)"}
+{"instruction": "À quelle fréquence avait lieu l’année de relâche du Seigneur ?", "context": "", "response": "Tous les sept ans (Deut 15:1-2)"}
+{"instruction": "Quelle tribu d’Israël s’occupait des aspects religieux de la vie ?", "context": "", "response": "Lévi (Nomb 18:20-24)"}
+{"instruction": "Où Paul se trouvait-il quand il écrivit la lettre à Philémon ?", "context": "", "response": "En prison (Phil 1:23)"}
+{"instruction": "Qui prêcha : « Repentez-vous, car le royaume des cieux est proche » ?", "context": "", "response": "Jean-Baptiste (Mat 3:1-2)"}
+{"instruction": "Quel était le nom du père de Jacques et Jean ?", "context": "", "response": "Zébédée (Marc 10:35)"}
+{"instruction": "Quel oiseau Dieu fournit-il aux Israélites comme viande dans le désert ?", "context": "", "response": "Des cailles (Ex 16:13)"}
+{"instruction": "Qui ferma la porte de l’arche de Noé ?", "context": "", "response": "Dieu (Gen 7:16)"}
+{"instruction": "« La haine excite des querelles », mais que couvre l’amour ?", "context": "", "response": "Tous les péchés (Prov 10:12)"}
+{"instruction": "Qui écrivit : « L’Éternel est mon berger, je ne manquerai de rien » ?", "context": "", "response": "David (Ps 23:1)"}
+{"instruction": "Quels prisonniers connurent un tremblement de terre après leur prière ?", "context": "", "response": "Paul et Silas (Actes 16:26)"}
+{"instruction": "Quel était le nom du plus jeune frère de Joseph ?", "context": "", "response": "Benjamin (Gen 44:12)"}
+{"instruction": "Pour qui Jésus pria-t-il que sa foi ne défaille pas ?", "context": "", "response": "Simon Pierre (Luc 22:32)"}
+{"instruction": "Quel fut le nouveau nom donné à Daniel pendant la captivité ?", "context": "", "response": "Belteshatsar (Dan 1:7)"}
+{"instruction": "Quel sage écrivit la majorité des Proverbes ?", "context": "", "response": "Salomon (Prov 1:1)"}
+{"instruction": "Quel roi demanda les prépuces de 100 Philistins ?", "context": "", "response": "Saül (1 Sam 18:25)"}
+{"instruction": "Qui fit rouler la pierre du tombeau ?", "context": "", "response": "Un ange (Mat 28:2)"}
+{"instruction": "Que trouva Samson dans la carcasse de l’animal qu’il avait tué plus tard ?", "context": "", "response": "Des abeilles et du miel (Juges 14:8)"}
+{"instruction": "Qu’est-ce que l’« amitié avec le monde », selon Jacques ?", "context": "", "response": "Inimitié avec Dieu (Jac 4:4)"}
+{"instruction": "Qui dit « gloire à Dieu aux plus hautes cieux, et paix sur la terre aux hommes qu’il aime » ?", "context": "", "response": "Les anges (Luc 2:13-14)"}
+{"instruction": "Dans quel livre de la Bible apparaît l’histoire de l’arche de Noé ?", "context": "", "response": "Genèse (Gen 6–8)"}
+{"instruction": "Quand Samuel fut appelé par l’Éternel enfant, qui pensait-il qui l’appelait ?", "context": "", "response": "Éli, le sacrificateur (1 Sam 3:2-6)"}
+{"instruction": "À qui Jésus dit-il : « En vérité, en vérité, je te le dis, à moins de naître de nouveau, on ne peut voir le royaume de Dieu » ?", "context": "", "response": "Nicodème (Jean 3:3)"}
+{"instruction": "Qui Paul dit-il être la tête de la femme ?", "context": "", "response": "L’homme (1 Cor 11:3)"}
+{"instruction": "Qui chanta un cantique célébrant la chute de Sissera ?", "context": "", "response": "Déborah et Barak (Juges 5:1)"}
+{"instruction": "Que deviennent les « trésors amassés sur la terre » ?", "context": "", "response": "Ils se corrompent et les voleurs les dérobent (Mat 6:19)"}
+{"instruction": "La mère de qui fut instruite de ne pas boire de vin ni de boisson forte pendant sa grossesse ?", "context": "", "response": "Samson (Juges 13:7)"}
+{"instruction": "Qui fut le successeur de Moïse ?", "context": "", "response": "Josué (Jos 1:1-6)"}
+{"instruction": "Que ne faut-il pas « jeter devant les pourceaux » ?", "context": "", "response": "Les perles (Mat 7:6)"}
+{"instruction": "Quelle fut la femme qui cacha les espions à Jéricho ?", "context": "", "response": "Rahab (Jos 2:3-4)"}
+{"instruction": "Dans la lettre aux Corinthiens, qui Paul dit-il être une « nouvelle créature » ?", "context": "", "response": "Tout homme en Christ (2 Cor 5:17)"}
+{"instruction": "Quel prophète est mentionné comme ayant une prière fervente pour qu’il ne pleuve pas, qui fut exaucée ?", "context": "", "response": "Élie (Jac 5:17)"}
+{"instruction": "Selon les Thessaloniciens, que se passera-t-il pour les croyants vivants au retour du Christ ?", "context": "", "response": "Ils seront enlevés ensemble dans les nuées (1 Thess 4:17)"}
+{"instruction": "Comment les Philistins découvrirent-ils la réponse à l’énigme de Samson ?", "context": "", "response": "Ils menacèrent l’épouse de Samson, qui la leur dit (Juges 14:15)"}
+{"instruction": "Quand il fut abordé par Jésus, qui dit : « Qu’y a-t-il entre toi et moi, Jésus, Fils du Dieu Très-Haut ? Je t’adjure par Dieu, ne me tourmente pas » ?", "context": "", "response": "Légion (Marc 5:7)"}
+{"instruction": "Quelle fut la raison pour laquelle Jacob et sa famille commencèrent une nouvelle vie en Égypte ?", "context": "", "response": "Famine à Canaan (Gen 47:4)"}
+{"instruction": "Comment la femme d’Isaac fut-elle choisie ?", "context": "", "response": "Son père envoya un serviteur en Mésopotamie choisir une épouse de sa famille (Gen 24)"}
+{"instruction": "Le père de qui fut si heureux de le revoir qu’il lui donna la plus belle robe et tua le veau gras ?", "context": "", "response": "Le fils prodigue (Luc 15:23-24)"}
+{"instruction": "Quel était le nom du fils de Salomon qui lui succéda comme roi ?", "context": "", "response": "Roboam (1 Rois 11:43)"}
+{"instruction": "Comment les gens qui écoutaient le Sermon sur la montagne voyaient-ils les enseignements de Jésus ?", "context": "", "response": "Il enseignait avec autorité (Mat 7:29)"}
+{"instruction": "Que faut-il à la foi pour qu’elle soit vivante ?", "context": "", "response": "Des œuvres (Jac 2:17)"}
+{"instruction": "Que dit Jésus faire si quelqu’un vous demande de l’accompagner pendant un mille ?", "context": "", "response": "L’accompagner pendant deux milles (Mat 5:41)"}
+{"instruction": "Dans la parabole du grain de moutarde, quand il devient arbre, les oiseaux viennent et font quoi ?", "context": "", "response": "Ils y nichent (Mat 13:32)"}
+{"instruction": "Le champ que Judas Iscariote acheta avec l’argent de sa trahison s’appelait Aceldama, mais comment était-il aussi connu ?", "context": "", "response": "Champ du sang (Actes 1:19)"}
+{"instruction": "Qui Jésus ressuscita-t-il d’entre les morts par une prière d’actions de grâces à Dieu ?", "context": "", "response": "Lazare (Jean 11:41)"}
+{"instruction": "La colère du roi est comme le « rugissement » de quoi ?", "context": "", "response": "Un lion (Prov 19:12)"}
+{"instruction": "Quel était le nom du fils de Ruth ?", "context": "", "response": "Obed (Ruth 4:17)"}
+{"instruction": "Selon Jacques, que se passe-t-il si tu transgresses un commandement de la loi ?", "context": "", "response": "Tu es coupable d’avoir violé toute la loi (Jac 2:10)"}
+{"instruction": "« Va vers la ____, paresseux ; considère ses voies et deviens sage. » De quel animal devons-nous prendre exemple ?", "context": "", "response": "La fourmi (Prov 6:6)"}
+{"instruction": "Comment les mages surent-ils que le roi des Juifs était né ?", "context": "", "response": "Ils virent une étoile à l’est (Mat 2:2)"}
+{"instruction": "Quelle épreuve Élie posa-t-il aux prophètes de Baal, qui échoua et prouva que leur dieu était faux ?", "context": "", "response": "Faire descendre le feu sur l’holocauste (1 Rois 18:24)"}
+{"instruction": "Quel collecteur d’impôts grimpa à un arbre pour voir Jésus ?", "context": "", "response": "Zachée (Luc 19:5)"}
+{"instruction": "Quelle est la dernière commission de Jésus à ses disciples ?", "context": "", "response": "Allez, faites de toutes les nations des disciples, les baptisant (Mat 28:19)"}
+{"instruction": "L’Éternel dit que Jacob et Ésaü étaient deux quoi dans le sein maternel ?", "context": "", "response": "Nations (Gen 25:23)"}
+{"instruction": "Quand un homme demanda à Jésus : « Qui est mon prochain ? », quelle parabole Jésus raconta-t-il ?", "context": "", "response": "Le bon Samaritain (Luc 10:29)"}
+{"instruction": "Que se passe-t-il pour l’homme qui « met la main à la charrue et regarde en arrière » ?", "context": "", "response": "Il n’est pas propre pour le royaume de Dieu (Luc 9:62)"}
+{"instruction": "Que fit Samson aux récoltes des Philistins après avoir découvert que sa fiancée avait été donnée à un autre ?", "context": "", "response": "Il les incendia (Juges 15:5)"}
+{"instruction": "À qui Jésus parlait-il quand il enseigna le Notre Père ?", "context": "", "response": "Ses disciples (Mat 5:1)"}
+{"instruction": "Ananias et Saphira vendirent une propriété et gardèrent secrètement une partie du prix. Que leur arriva-t-il ?", "context": "", "response": "Ils moururent (Actes 5:1-11)"}
+{"instruction": "À la beauté de quelle plante Jésus a-t-il comparé le roi Salomon ?", "context": "", "response": "Lys (du champ) (Luc 12:27)"}
+{"instruction": "Qu’y avait-il sur l’arche de l’Alliance ?", "context": "", "response": "Le propitiatoire et deux chérubins (Ex 25:22)"}
+{"instruction": "Qui vint voir Jésus de nuit ?", "context": "", "response": "Nicodème (Jean 19:39)"}
+{"instruction": "Combien de temps le dragon fut-il enchaîné dans l’abîme ?", "context": "", "response": "1 000 ans (Apoc 20:1-3)"}
+{"instruction": "Complète la béatitude : « Heureux ceux qui ont le cœur pur... »", "context": "", "response": "Car ils verront Dieu (Mat 5:8)"}
+{"instruction": "Pour combien de pièces d’argent Judas trahit-il Christ ?", "context": "", "response": "Trente (Mat 26:15)"}
+{"instruction": "Qui Abram épousa-t-il ?", "context": "", "response": "Sáraï (Gen 11:29)"}
+{"instruction": "Que dit Jésus qu’il laisserait aux disciples ?", "context": "", "response": "La paix (Jean 14:27)"}
+{"instruction": "Que Paul demanda-t-il à Philémon de préparer pour lui ?", "context": "", "response": "Une chambre (Phil 1:22)"}
+{"instruction": "En Égypte, de quoi Joseph accusa-t-il ses frères lors de leur première rencontre ?", "context": "", "response": "D’être des espions (Gen 42:9)"}
+{"instruction": "Où Jésus vit-il Nathanaël pour la première fois ?", "context": "", "response": "Sous le figuier (Jean 1:48)"}
+{"instruction": "Quel disciple était collecteur d’impôts ?", "context": "", "response": "Matthieu (Lévi) (Luc 5:27)"}
+{"instruction": "De quelle ville la lettre à Philémon fut-elle écrite ?", "context": "", "response": "Rome (sous arrestation à domicile) (Phil 1:23)"}
+{"instruction": "Quel acte horrible les femmes firent-elles à leurs enfants pendant le siège babylonien de Jérusalem ?", "context": "", "response": "Elles les firent bouillir et les mangèrent (Lam 4:10)"}
+{"instruction": "Que signifie le nom Abraham ?", "context": "", "response": "Père d’une multitude (Gen 17:5)"}
+{"instruction": "Quand les pharisiens demandèrent à Jésus s’il était légal de payer l’impôt à César, quel objet utilisa-t-il pour répondre ?", "context": "", "response": "Un denier (Mat 22:19)"}
+{"instruction": "Quand Philippe et l’eunuque éthiopien arrivèrent à l’eau, que dit l’eunuque ?", "context": "", "response": "« Qu’est-ce qui m’empêche d’être baptisé ? » (Actes 8:36)"}
+{"instruction": "Qui dit à Marie : « Tu es bénie entre les femmes, et le fruit de ton sein est béni » ?", "context": "", "response": "Élisabeth (Luc 1:41-42)"}
+{"instruction": "Sept vaches grasses et sept maigres de quel type d’animal apparurent à Pharaon en rêve ?", "context": "", "response": "Des bovins (Gen 41:1-4)"}
+{"instruction": "Quel âge avait Sara quand son fils Isaac naquit ?", "context": "", "response": "Quatre-vingt-dix ans (Gen 17:17 ; 21:5)"}
+{"instruction": "Quel âge approximatif avait Jésus quand il fut baptisé ?", "context": "", "response": "Trente ans (Luc 3:23)"}
+{"instruction": "Quel livre suit le livre de Job ?", "context": "", "response": "Psaumes (Job 42:17 – Ps 1:1)"}
+{"instruction": "Combien de cavaliers y a-t-il dans l’Apocalypse chapitre 6 ?", "context": "", "response": "Quatre (Apoc 6:2-8)"}
+{"instruction": "Quelle fut la première tentation du Christ ?", "context": "", "response": "Changer une pierre en pain (Mat 4:3)"}
+{"instruction": "Après que le premier roi d’Israël eut manqué à Dieu, quel fut le nom du second oint roi ?", "context": "", "response": "David (1 Sam 16:1,13)"}
+{"instruction": "Quel type d’arbre grimpa Zachée pour voir Jésus ?", "context": "", "response": "Sycomore (Luc 19:4)"}
+{"instruction": "Quand Jésus pardonna les péchés de l’homme malade descendu par le toit, à quoi les pharisiens objectèrent-ils ?", "context": "", "response": "Ils pensaient que seul Dieu pouvait pardonner les péchés (Marc 2:7)"}
+{"instruction": "Quel était le nom du neveu d’Abraham ?", "context": "", "response": "Lot (Gen 12:5)"}
+{"instruction": "Israël se divisa en deux royaumes après Salomon, Israël au nord, mais quel était le nom du royaume du sud ?", "context": "", "response": "Juda (1 Rois 11:31-36 ; 12:20-21)"}
+{"instruction": "Que demanda la mère de Jacques et Jean à Jésus ?", "context": "", "response": "Que ses fils soient assis à la droite et à la gauche de Jésus dans le royaume (Mat 20:21)"}
+{"instruction": "Que la colombe rapporta-t-elle à Noé ?", "context": "", "response": "Feuille d’olivier (Gen 8:11)"}
+{"instruction": "Combien de livres y a-t-il dans le Nouveau Testament ?", "context": "", "response": "Vingt-sept (Mat 1:1 – Apoc 22:21)"}
+{"instruction": "Qui fut désigné pour remplacer Judas Iscariote comme disciple ?", "context": "", "response": "Mathias (Actes 1:26)"}
+{"instruction": "Que le fils d’Abraham porta-t-il pour son sacrifice ?", "context": "", "response": "Le bois (Gen 22:6)"}
+{"instruction": "Dans quel livre de la Bible trouve-t-on Haman, fils de Hammadatha ?", "context": "", "response": "Esther (Est 3:1)"}
+{"instruction": "Que fit Élisée pour le fils de la Sunamite ?", "context": "", "response": "Il le ressuscita (2 Rois 4:32-37)"}
+{"instruction": "Quels étaient les noms des deux fils d'Élimélek ?", "context": "", "response": "Mahlon et Chilion (Ruth 1:2)"}
+{"instruction": "Jusqu'à quand Jésus est-il resté en Égypte avec ses parents quand il était bébé ?", "context": "", "response": "Jusqu'à la mort d'Hérode le Grand (Matt 2:15)"}
+{"instruction": "Dans la parabole du semeur, que représente la semence ?", "context": "", "response": "La parole de Dieu (Luc 8:11)"}
+{"instruction": "Quelle fut la première plaie que le Seigneur envoya sur l'Égypte ?", "context": "", "response": "L'eau changée en sang (Ex 7:21)"}
+{"instruction": "Que firent les disciples quand les gens amenèrent leurs jeunes enfants à Jésus ?", "context": "", "response": "Ils les reprirent (Matt 19:13)"}
+{"instruction": "Qui Jésus dit-il être les deux personnes les plus importantes à aimer ?", "context": "", "response": "Dieu et ton prochain (Luc 10:27)"}
+{"instruction": "Que se passa-t-il pour Jésus le 8e jour de sa vie ?", "context": "", "response": "Il fut circoncis (Luc 2:21)"}
+{"instruction": "Qui garda les manteaux des hommes qui lapidèrent Étienne ?", "context": "", "response": "Saul (Act 7:58)"}
+{"instruction": "Quelle était la profession de Zébédée, père de Jacques et Jean ?", "context": "", "response": "Pêcheur (Matt 4:21)"}
+{"instruction": "Quelles deux sœurs épousa Jacob ?", "context": "", "response": "Rachel et Léa (Gen 29:28)"}
+{"instruction": "Dans quelle terre Dieu envoya-t-il Abraham sacrifier son fils spécial, Isaac ?", "context": "", "response": "Moriah (Gen 22:2)"}
+{"instruction": "Dans l'Apocalypse, de quoi l'épouse de l'Agneau était-elle vêtue ?", "context": "", "response": "Fin lin blanc (Apoc 19:8)"}
+{"instruction": "Quelle femme israélite avait deux belles-filles moabites ?", "context": "", "response": "Naomi (Ruth 1:4)"}
+{"instruction": "Quand Pierre fut interrogé si Jésus payait la dîme du temple, quel animal dissimulait une pièce pour payer les impôts ?", "context": "", "response": "Poisson (Matt 17:27)"}
+{"instruction": "Dans le rêve de Nabuchodonosor, que représentaient les différents métaux de la statue ?", "context": "", "response": "Les royaumes du monde (Dan 2:37-44)"}
+{"instruction": "Que Dieu donna-t-il initialement à l'homme à manger ?", "context": "", "response": "Plantes et fruits (Gen 2:9,16)"}
+{"instruction": "Quelle ville David pria-t-il pour la paix ?", "context": "", "response": "Jérusalem (Ps 122:6)"}
+{"instruction": "Que fit l'équipage du navire sur lequel était Jonas une fois la tempête apaisée ?", "context": "", "response": "Ils offrirent des sacrifices à Dieu (Jon 1:16)"}
+{"instruction": "Combien de personnes furent sauvées dans l'arche ?", "context": "", "response": "Huit (1 Pi 3:20)"}
+{"instruction": "Quelle maladie le Seigneur envoya-t-il sur Miriam ?", "context": "", "response": "Lèpre (Nb 12:10)"}
+{"instruction": "Le nom du Seigneur est comme quel lieu de sécurité ?", "context": "", "response": "Une forte tour (Prov 18:10)"}
+{"instruction": "Avec quoi perça-t-on le côté de Jésus ?", "context": "", "response": "Lance (Jean 19:34)"}
+{"instruction": "Qui écrivit le livre des Actes ?", "context": "", "response": "Luc (Act 1:1 (cf Luc 1:3))"}
+{"instruction": "Que dit Jésus quand les pharisiens demandèrent pourquoi il mangeait avec des publicains et des pécheurs ?", "context": "", "response": "Ce ne sont pas ceux qui se portent bien qui ont besoin de médecin, mais les malades. (Matt 9:11-12)"}
+{"instruction": "Comment Moïse ordonna-t-il à la mer Rouge de se diviser pour que les Israélites passent ?", "context": "", "response": "Il éleva sa verge et étendit sa main sur la mer (Ex 14:16,21)"}
+{"instruction": "Où était Jonas quand il pria Dieu avec une voix d'actions de grâces ?", "context": "", "response": "Dans le ventre du poisson (Jon 2:9)"}
+{"instruction": "De quoi l'arche de Noé fut-elle faite ?", "context": "", "response": "Bois de gopher (cyprès) (Gen 6:14)"}
+{"instruction": "Qui apporta à Élie du pain et de la viande à manger pendant la sécheresse ?", "context": "", "response": "Les corbeaux (1 R 17:4)"}
+{"instruction": "De qui Jésus guérit-il la belle-mère ?", "context": "", "response": "De (Simon) Pierre (Matt 8:14-15)"}
+{"instruction": "Quel oiseau Jésus dit-il que nous valons plus que ?", "context": "", "response": "Moineau (Matt 10:31)"}
+{"instruction": "Dans quelle ville était le trône de David sur Israël ?", "context": "", "response": "Jérusalem (2 Sam 5:5)"}
+{"instruction": "Quel âge avait Moïse quand il mourut ?", "context": "", "response": "120 ans (Deut 34:7)"}
+{"instruction": "Quel événement Pierre, Jacques et Jean virent-ils sur une montagne avec Jésus ?", "context": "", "response": "Transfiguration (Matt 17:1)"}
+{"instruction": "Quel apôtre était pharisien ?", "context": "", "response": "Paul (Act 23:6)"}
+{"instruction": "La désolation de quelle ville est décrite dans l'Apocalypse chapitre 18 ?", "context": "", "response": "Babylone (Apoc 18:2)"}
+{"instruction": "Quel roi de l'Ancien Testament construisit le premier temple à Jérusalem ?", "context": "", "response": "Salomon (2 Chr 3:1)"}
+{"instruction": "Pourquoi Jésus dit-il que nous ne devrions pas « juger les gens » ?", "context": "", "response": "Afin de ne pas être jugés (Matt 7:1)"}
+{"instruction": "Que se passa-t-il pour le geôlier et sa famille après avoir trouvé Paul et Silas libérés de leurs chaînes ?", "context": "", "response": "Ils crurent et furent baptisés (Act 16:33)"}
+{"instruction": "Comment l'homme est-il « tenté » ?", "context": "", "response": "Il est attiré par sa propre convoitise (Jac 1:14)"}
+{"instruction": "Quelle catastrophe naturelle se produisit quand Abram et Sara arrivèrent au pays de Canaan ?", "context": "", "response": "Une famine (Gen 12:10)"}
+{"instruction": "Quel disciple Paul loua-t-il pour avoir « la même foi que sa mère » ?", "context": "", "response": "Timothée (2 Tim 1:5)"}
+{"instruction": "Que firent les bergers après avoir visité Jésus ?", "context": "", "response": "Ils répandirent la nouvelle sur la naissance de Jésus (Luc 2:17)"}
+{"instruction": "Qui retourna à Jérusalem après la captivité pour encourager le peuple à rebâtir les murailles de la ville ?", "context": "", "response": "Néhémie (Néh 2:17)"}
+{"instruction": "Qui fut le premier des apôtres à accomplir un miracle au nom de Jésus ?", "context": "", "response": "Pierre (Act 3:6)"}
+{"instruction": "Comment Coré et sa famille moururent-ils après avoir cherché des devoirs sacerdotaux au-delà de ceux qu'ils avaient ?", "context": "", "response": "Ils furent engloutis par la terre (Nb 16:1-35)"}
+{"instruction": "Quelle était le nom de la femme d'Isaac ?", "context": "", "response": "Rebecca (Gen 24:67)"}
+{"instruction": "Comment la Bible décrit-elle l'emplacement du jardin d'Éden ?", "context": "", "response": "À l'est (Gen 2:8)"}
+{"instruction": "Dans la vision de Jésus en Apocalypse, que sortit-il de la bouche de Jésus ?", "context": "", "response": "Une épée aiguë (Apoc 19:15)"}
+{"instruction": "Quelle était la ville natale de Paul ?", "context": "", "response": "Tarse (Act 21:39)"}
+{"instruction": "Quel juge fut trahi aux Philistins par une femme ?", "context": "", "response": "Samson (Jg 16:5-6)"}
+{"instruction": "Que se passa-t-il pour quarante-deux des enfants qui se moquèrent de la calvitie d'Élisée ?", "context": "", "response": "Deux ours sortirent des bois et les tuèrent (2 R 2:24)"}
+{"instruction": "Que sortit-il du feu que Paul fit sur Malte et l'attaqua ?", "context": "", "response": "Viperre (Act 28:3)"}
+{"instruction": "Qui refusa d'adorer l'image d'or de Nabuchodonosor ?", "context": "", "response": "Shadrach, Méshach et Abed-Nego (Dan 3:12)"}
+{"instruction": "Dans le Sermon sur la montagne, que dit Jésus qui arriverait aux méek ?", "context": "", "response": "Ils hériteront de la terre (Matt 5:5)"}
+{"instruction": "Où Moïse rencontra-t-il pour la première fois sa future femme ?", "context": "", "response": "Près d'un puits au pays de Madian (Ex 2:16-21)"}
+{"instruction": "Parmi les dix lépreux que Jésus guérit, de quelle nationalité était celui qui revint le remercier ?", "context": "", "response": "Samaritain (Luc 17:16)"}
+{"instruction": "Qui les hommes d'Athènes adoraient-ils par ignorance ?", "context": "", "response": "L'Inconnu Dieu (Act 17:22-23)"}
+{"instruction": "Que vit Saül sur la route approchant Damas ?", "context": "", "response": "Une lumière éclatante du ciel (Act 9:3)"}
+{"instruction": "Combien de temps Jonas dit-il qu'il faudrait avant que Ninive ne soit renversée ?", "context": "", "response": "Quarante jours (Jon 3:4)"}
+{"instruction": "Quelle était le nom du père de Samson ?", "context": "", "response": "Manoah (Jg 13:24)"}
+{"instruction": "Qui Amnon aima-t-il, puis haït-il encore plus qu'il ne l'avait aimé ?", "context": "", "response": "Tamar (2 Sam 13:15)"}
+{"instruction": "Où les Juifs furent-ils emmenés captifs quand Jérusalem fut détruite ?", "context": "", "response": "Babylone (Jér 29:4)"}
+{"instruction": "Quand la fête de la Pâque fut-elle instituée ?", "context": "", "response": "Quand la plaie de la mort des premiers-nés fut apportée sur le pays d'Égypte (Ex 12:27)"}
+{"instruction": "Quel péché Noé commit-il après être devenu un « homme de la terre » ?", "context": "", "response": "L'ivrognerie (Gen 9:20-21)"}
+{"instruction": "Pourquoi les Israélites eurent-ils peur d'entrer dans la Terre promise ?", "context": "", "response": "Les habitants étaient grands et forts (Nb 13:33-14:4)"}
+{"instruction": "Que fit l'orfèvre avec l'argent de Michée ?", "context": "", "response": "En fit une idole (Jg 17:4)"}
+{"instruction": "Quelle était la profession de Paul ?", "context": "", "response": "Fabricant de tentes (Act 18:3)"}
+{"instruction": "Quelle était le nom de la nouvelle reine d'Assuérus ?", "context": "", "response": "Esther (Est 2:17)"}
+{"instruction": "Selon les paroles de Jésus dans le Sermon sur la montagne, « une ville située sur une montagne ne peut pas être... » quoi ?", "context": "", "response": "Cachée (Matt 5:14)"}
+{"instruction": "Quel fut le sort de Sichem, le prince qui tomba amoureux de Dina, fille de Jacob ?", "context": "", "response": "Lui, son père et les hommes de sa ville furent tués par les frères de Dina (Gen 34)"}
+{"instruction": "Quel livre de la Bible suit Philémon ?", "context": "", "response": "Hébreux (Phil 1:25 - Hé 1:1)"}
+{"instruction": "Pendant la lutte de Jacob avec l'ange, la cavité de quelle partie du corps de Jacob fut touchée et disloquée ?", "context": "", "response": "La cavité de la cuisse / Hanche (Gen 32:25)"}
+{"instruction": "Quelle doctrine chrétienne les sadducéens rejetaient-ils ?", "context": "", "response": "Résurrection (Matt 22:23)"}
+{"instruction": "Pendant combien d'années la femme atteinte d'un flux de sang souffrit-elle avant d'être guérie par Jésus ?", "context": "", "response": "Douze ans (Matt 9:20)"}
+{"instruction": "Quelle était l'affliction de Bartimée ?", "context": "", "response": "Aveugle (Marc 10:46)"}
+{"instruction": "Quelle était la couleur de la robe mise sur Jésus par les soldats ?", "context": "", "response": "Écarlate / Pourpre (Matt 27:28 ; Jean 19:2)"}
+{"instruction": "Comment Paul dit-il que nous devrions faire connaître nos requêtes à Dieu ?", "context": "", "response": "Par prières et supplications avec actions de grâces (Phil 4:6)"}
+{"instruction": "Dans le Sermon sur la montagne, que dit Jésus que la terre est ?", "context": "", "response": "Le marchepied de Dieu (Matt 5:35)"}
+{"instruction": "Dans quel livre de la Bible trouve-t-on « l'image de Nabuchodonosor » ?", "context": "", "response": "Daniel (Dan 2:31-36)"}
+{"instruction": "Où Abraham naquit-il ?", "context": "", "response": "Our (Gen 11:31)"}
+{"instruction": "Qui fut donnée un fils après sa prière à Dieu au temple, pendant laquelle le prêtre l'accusa d'être ivre ?", "context": "", "response": "Hanna (1 Sam 1:13)"}
+{"instruction": "Qui demanda un cœur intelligent pour juger le peuple de Dieu ?", "context": "", "response": "Salomon (1 R 3:9)"}
+{"instruction": "Qu'est-ce que le « péché » ?", "context": "", "response": "La transgression de la loi (1 Jn 3:4)"}
+{"instruction": "Pendant combien d'années David régna-t-il ?", "context": "", "response": "Quarante ans (2 Sam 5:4)"}
+{"instruction": "Combien de Psaumes y a-t-il dans la Bible ?", "context": "", "response": "150 (Ps 1:1-150:6)"}
+{"instruction": "Jésus utilisa un petit enfant pour montrer la futilité d'une dispute parmi les disciples. À propos de quoi discutaient-ils ?", "context": "", "response": "Qui est le plus grand au ciel (Matt 18:1-4)"}
+{"instruction": "La fille de qui, âgée de douze ans, Jésus ressuscita-t-il d'entre les morts ?", "context": "", "response": "De Jaïrus (Luc 8:41)"}
+{"instruction": "Quel était le nom de l'arrière-petit-fils de Ruth ?", "context": "", "response": "David (Ruth 4:22)"}
+{"instruction": "Sur quelle île Jean fut-il quand il reçut la vision de l'Apocalypse ?", "context": "", "response": "Patmos (Apoc 1:9)"}
+{"instruction": "Que se passa-t-il pour le roi Nabuchodonosor avant d'être restauré comme roi ?", "context": "", "response": "Il devint fou et vécut comme une bête (Dan 4:33-36)"}
+{"instruction": "Où Jonas essaya-t-il de fuir au lieu d'aller à Ninive comme Dieu l'avait commandé ?", "context": "", "response": "Tarsis (Jon 1:3)"}
+{"instruction": "Qui Paul envoya-t-il à Rome, demandant qu'on lui donne un accueil digne des saints ?", "context": "", "response": "Phoebe (Rom 16:1-2)"}
+{"instruction": "De qui la mère lui apportait-elle une petite robe une fois par an ?", "context": "", "response": "Samuel (1 Sam 2:19)"}
+{"instruction": "Quel juge tua Églon, roi de Moab ?", "context": "", "response": "Éhoud (Jg 3:15-25)"}
+{"instruction": "Dans une parabole contée par Jésus, que fit l'homme riche avec le surplus de récoltes qu'il avait ?", "context": "", "response": "Construit de plus grandes granges pour les stocker (Luc 12:18)"}
+{"instruction": "Dans la parabole du levain, que le levain est-il plus communément connu ?", "context": "", "response": "Levure (Matt 13:33)"}
+{"instruction": "Quel oiseau les pauvres pouvaient-ils utiliser pour les sacrifices s'ils ne pouvaient pas s'offrir des agneaux ?", "context": "", "response": "Tourterelles ou pigeons (Lév 5:7)"}
+{"instruction": "Quel livre de prophétie l'eunuque éthiopien lisait-il ?", "context": "", "response": "Ésaïe (Act 8:30)"}
+{"instruction": "Qui dit : « Quand j'étais enfant, je parlais comme un enfant, je comprenais comme un enfant, je pensais comme un enfant ; mais quand je suis devenu homme, j'ai mis de côté les choses d'enfant » ?", "context": "", "response": "Paul (1 Cor 13:11)"}
+{"instruction": "Quelle est la première ligne du Psaume 1 ?", "context": "", "response": "Bienheureux l'homme qui ne marche pas selon le conseil des méchants (Ps 1:1)"}
+{"instruction": "De quoi la belle-mère de Pierre était-elle malade ?", "context": "", "response": "Fièvre (Matt 8:14)"}
+{"instruction": "Qui instruisit sa fille à demander la tête de Jean-Baptiste ?", "context": "", "response": "Hérodiade (Matt 14:8)"}
+{"instruction": "Qui décréta qu'un recensement de tout l'empire romain devait être pris au moment de la naissance de Jésus ?", "context": "", "response": "Auguste César (Luc 2:1)"}
+{"instruction": "Quelle femme, « pleine de bonnes œuvres et d'aumônes », fut ressuscitée d'entre les morts par Pierre à Lydda ?", "context": "", "response": "Tabitha (Dorcas) (Act 9:40)"}
+{"instruction": "Que fit Daniel pour Nabuchodonosor que personne d'autre ne put faire ?", "context": "", "response": "Interpréter ses rêves (Dan 2)"}
+{"instruction": "Que la femme « vêtue du soleil » avait-elle sur la tête ?", "context": "", "response": "Une couronne de douze étoiles (Apoc 12:1)"}
+{"instruction": "Comment Urias, mari de Bath-Shéba, mourut-il ?", "context": "", "response": "Abattu après que David eut instruit ses hommes d'abandonner Urias au combat (2 Sam 11:15)"}
+{"instruction": "Quand Paul fit naufrage sur Malte, combien de personnes sur le navire se noyèrent ?", "context": "", "response": "Aucune (Act 27:22,44)"}
+{"instruction": "Comment Jésus dit-il que les vrais adorateurs devraient adorer Dieu quand il parlait à la femme au puits ?", "context": "", "response": "En esprit et en vérité (Jean 4:23-24)"}
+{"instruction": "Quelle profession Jésus compare-t-il spirituellement à lui-même ?", "context": "", "response": "Berger (Jean 10:14)"}
+{"instruction": "Selon la loi mosaïque, quelle était la punition pour quelqu'un qui frappait son père ?", "context": "", "response": "Mort (Ex 21:15)"}
+{"instruction": "Quels présents Pharaon donna-t-il à Joseph quand il lui donna charge de l'Égypte ?", "context": "", "response": "Sa bague, du fin lin et une chaîne d'or (Gen 41:42)"}
+{"instruction": "Qu'est-ce qui fut enlevé et remis pour signifier l'accord entre Boaz et le parent ?", "context": "", "response": "Sandale (Ruth 4:8)"}
+{"instruction": "Les paons furent importés par quel roi d'Israël ?", "context": "", "response": "Salomon (1 R 10:22)"}
+{"instruction": "Pourquoi Boaz permit-il à Ruth de glaner dans son champ ?", "context": "", "response": "Elle avait pris soin de Naomi (Ruth 2:11)"}
+{"instruction": "Quelle punition Zacharie reçut-il pour ne pas avoir cru l'ange ?", "context": "", "response": "Il fut rendu muet (Luc 1:20)"}
+{"instruction": "De quelle direction venait le vent brûlant sur Jonas ?", "context": "", "response": "Est (Jon 4:8)"}
+{"instruction": "Pourquoi le parent ne voulait-il pas épouser Ruth ?", "context": "", "response": "Ne voulait pas gâcher son héritage (Ruth 4:6)"}
+{"instruction": "Combien de fois Samson mentit-il à Dalila sur la source de sa force ?", "context": "", "response": "Trois (Jg 16:15)"}
+{"instruction": "Quel livre de la Bible commence par « Livre de la généalogie de Jésus Christ, fils de David, fils d'Abraham. » ?", "context": "", "response": "Matthieu (Matt 1:1)"}
+{"instruction": "Jephthé fit un vœu à Dieu, avec quel effet sur sa fille ?", "context": "", "response": "Sa vie fut sacrifiée à Dieu (Jg 11:30-40)"}
+{"instruction": "Qui Marie supposa-t-elle que Jésus était au début après la résurrection ?", "context": "", "response": "Jardinier (Jean 20:15)"}
+{"instruction": "Comment Jésus révéla-t-il celui qui le trahirait ?", "context": "", "response": "Trempa un morceau de pain et le lui passa (Jean 13:26)"}
+{"instruction": "Quels deux personnages de l'Ancien Testament apparurent avec Jésus à la transfiguration ?", "context": "", "response": "Élie et Moïse (Matt 17:3)"}
+{"instruction": "Qui pria pour que les serpents ardents soient ôtés d'Israël ?", "context": "", "response": "Moïse (Nb 21:7)"}
+{"instruction": "Quel couple marié Paul fréquenta-t-il à Corinthe ?", "context": "", "response": "Aquila et Priscille (Act 18:2)"}
+{"instruction": "Qui persuada Dalila de trahir Samson ?", "context": "", "response": "Les seigneurs des Philistins (Jg 16:5)"}
+{"instruction": "Quand Jésus mourut, pendant combien de temps y eut-il des ténèbres sur la terre ?", "context": "", "response": "Trois heures (Luc 23:44)"}
+{"instruction": "Quel service Néhémie rendit-il au roi Artaxerxès ?", "context": "", "response": "Échanson (Néh 1:11)"}
+{"instruction": "Quelle est la ligne suivante de la prière du Seigneur après « Donne-nous aujourd'hui notre pain de ce jour... » ?", "context": "", "response": "Et remets-nous nos dettes/péchés (Matt 6:11-12 ; Luc 11:4)"}
+{"instruction": "Que prévint Abigail David de faire à Nabal ?", "context": "", "response": "De le tuer (1 Sam 25:34-35)"}
+{"instruction": "Qui devint nourrice du fils de Ruth ?", "context": "", "response": "Naomi (Ruth 4:16)"}
+{"instruction": "Selon la loi, pourquoi les Israélites ne pouvaient-ils pas manger de sang ?", "context": "", "response": "Dieu dit : « le sang est la vie ». (Deut 12:23)"}
+{"instruction": "Quelle parenté Jacob avait-il avec Abraham ?", "context": "", "response": "Petit-fils (Matt 1:2)"}
+{"instruction": "Qu'est-ce qui tua la plante que Dieu avait fournie à Jonas pour l'ombre ?", "context": "", "response": "Un ver (Jon 4:7)"}
+{"instruction": "Que dit le prophète Michée sur la naissance de Jésus ?", "context": "", "response": "Il naîtrait à Bethléem (Mich 5:2)"}
+{"instruction": "Que fit Jean avec le petit livre qu'il prit de l'ange ?", "context": "", "response": "Il le mangea (Apoc 10:10)"}
+{"instruction": "Qui montait chaque année adorer Dieu à Silo, et un an pria Dieu pour un bébé ?", "context": "", "response": "Hanna (1 Sam 1:3-11)"}
+{"instruction": "Dans quelle tribu se trouvait la ville de Bethléem ?", "context": "", "response": "Judas (Mich 5:2)"}
+{"instruction": "Que faisait Pierre quand il nia Jésus pour la deuxième fois ?", "context": "", "response": "Se chauffait au feu (Jean 18:25)"}
+{"instruction": "Que fit Jonas pendant qu'il attendait de voir le sort de Ninive ?", "context": "", "response": "Il s'assit à l'est de la ville et fit un abri (Jon 4:5)"}
+{"instruction": "Qui porta la croix pour Christ ?", "context": "", "response": "Simon de Cyrène (Matt 27:32)"}
+{"instruction": "Sur quelle chaîne de montagnes l'arche de Noé s'arrêta-t-elle ?", "context": "", "response": "Ararat (Gen 8:4)"}
+{"instruction": "Quelles deux tribus d'Israël ne furent pas nommées d'après des fils de Jacob ?", "context": "", "response": "Éphraïm et Manassé (Jos 14:4)"}
+{"instruction": "Que donna la reine de Saba à Salomon ?", "context": "", "response": "(120 talents de) or, épices et pierres précieuses (1 R 10:10)"}
+{"instruction": "Que Philemon devrait-il faire si son esclave lui devait quelque chose ?", "context": "", "response": "Le mettre sur le compte de Paul (Phil 1:18)"}
+{"instruction": "Combien de livres y a-t-il dans l'Ancien Testament ?", "context": "", "response": "Trente-neuf (Gen 1:1 - Mal 4:6)"}
+{"instruction": "Selon la loi de l'Ancien Testament, dans quoi ne devriez-vous pas faire cuire un chevreau jeune ?", "context": "", "response": "Le lait de sa mère (Ex 23:19)"}
+{"instruction": "Que Joseph voulait-il faire quand il découvrit que Marie était enceinte ?", "context": "", "response": "(Secrètement) la répudier (Matt 1:19)"}
+{"instruction": "Que dit Boaz que Naomi vendait ?", "context": "", "response": "Une parcelle de terre (Ruth 4:3)"}
+{"instruction": "Abram était riche en or, argent et quoi d'autre ?", "context": "", "response": "Bétail (Gen 13:2)"}
+{"instruction": "Combien de l'esprit d'Élie Élisée reçut-il ?", "context": "", "response": "Double (portion) (2 R 2:9)"}
+{"instruction": "Qu'avait-il d'inhabituel chez les 700 soldats benjamites qui pouvaient lancer une pierre et toucher leur cible à chaque fois ?", "context": "", "response": "Ils étaient tous gauchers (Jg 20:16)"}
+{"instruction": "Quelle parenté Anne avait-il avec Caïphe ?", "context": "", "response": "Beau-père (Jean 18:13)"}
+{"instruction": "Selon Jacques, qu'est-ce que la « religion pure et sans tache » ?", "context": "", "response": "Visiter les orphelins et les veuves, et se garder pur de la souillure du monde (Jac 1:27)"}
+{"instruction": "En prison, à quel moment Paul et Silas prièrent-ils et chantèrent-ils à Dieu ?", "context": "", "response": "Minuit (Act 16:25)"}
+{"instruction": "Que Daniel et ses trois amis mangèrent-ils au lieu de la viande et du vin du roi ?", "context": "", "response": "Légumes et eau (Dan 1:12)"}
+{"instruction": "Que dit Jésus être le « plus grand commandement de la loi » ?", "context": "", "response": "Aimer Dieu de tout ton cœur, de toute ton âme et de toute ta pensée (Marc 12:29-30)"}
+{"instruction": "Qui fut atteinte de lèpre pour avoir parlé contre Moïse ?", "context": "", "response": "Miriam (Nb 12:10)"}
+{"instruction": "Après l'exil babylonien, les Juifs cherchèrent richesse et possessions pour eux-mêmes. Que devaient-ils faire ?", "context": "", "response": "Reconstruire le temple (Agg 1:2-6)"}
+{"instruction": "Que Dieu compta-t-il la foi d'Abram comme ?", "context": "", "response": "Justice (Gen 15:6)"}
+{"instruction": "Quel péché empêcha Moïse de mener les enfants d'Israël en Terre promise ?", "context": "", "response": "Frapper un rocher deux fois (au lieu de lui parler) (Nb 20:11)"}
+{"instruction": "De qui les cheveux, coupés annuellement, pesaient deux cents sicles au poids du roi ?", "context": "", "response": "Absalom (2 Sam 14:26)"}
+{"instruction": "Pendant quel événement traumatique l'apôtre Paul prit-il du pain et rendit-il grâces ?", "context": "", "response": "Voyage en mer (Act 27:35)"}
+{"instruction": "Quel homme tua un lion à mains nues ?", "context": "", "response": "Samson (Jg 14:5-6)"}
+{"instruction": "Quel fut le signe que les anges donnèrent aux bergers pour reconnaître Jésus ?", "context": "", "response": "Enveloppé de langes, couché dans une crèche (Luc 2:12)"}
+{"instruction": "Qui devait être nommé Zacharie, du nom de son père, jusqu'à ce que sa mère intervienne ?", "context": "", "response": "Jean (Luc 1:60)"}
+{"instruction": "Dans quelle ville Jésus changea-t-il l'eau en vin ?", "context": "", "response": "Cana (Jean 2:1-11)"}
+{"instruction": "Combien de temps l'infirme avait-il été couché à l'étang de Bethesda ?", "context": "", "response": "Trente-huit ans (Jean 5:5)"}
+{"instruction": "Qu'est-ce qui « fait du bien comme un médicament » ?", "context": "", "response": "Un cœur joyeux (Prov 17:22)"}
+{"instruction": "Que Dieu devait-il donner à Abraham comme possession éternelle ?", "context": "", "response": "La terre de Canaan (Gen 17:8)"}
+{"instruction": "Quel mensonge fut dit sur Naboth qui le mena à être lapidé et Achab à prendre possession de sa vigne ?", "context": "", "response": "Il avait blasphémé contre Dieu et le roi (1 R 21:10)"}
+{"instruction": "Quel être surnaturel ou êtres la Bible dit-elle que les sadducéens ne croyaient pas ?", "context": "", "response": "Anges (Act 23:8)"}
+{"instruction": "Qui gagna la main de la fille de Caleb, Achsa ?", "context": "", "response": "Otniel (Jos 15:16-17)"}
+{"instruction": "Qu'est-ce que la « lumière du corps » ?", "context": "", "response": "L'œil (Matt 6:22)"}
+{"instruction": "Le royaume du sud d'Israël divisé tomba finalement, mais au profit de quelle grande puissance ?", "context": "", "response": "Babylone (2 R 25)"}
+{"instruction": "Tu seras guéri si tu « priez les uns pour les autres » et quoi d'autre ?", "context": "", "response": "Confessez vos fautes (Jac 5:16)"}
+{"instruction": "Qu'y a-t-il dans l'œil de l'hypocrite ?", "context": "", "response": "Une poutre (Matt 7:5)"}
+{"instruction": "Quel livre de la Bible suit Jonas ?", "context": "", "response": "Michée (Jon 4:11 - Mich 1:1)"}
+{"instruction": "Quelle inscription y avait-il sur l'autel à Athènes ?", "context": "", "response": "À un Dieu inconnu (Act 17:23)"}
+{"instruction": "Dans quel livre de prophétie lit-on sur la vallée d'ossements secs ?", "context": "", "response": "Ézéchiel (Éz 37:1)"}
+{"instruction": "Quel bébé fut nommé d'après le rire de sa mère ?", "context": "", "response": "Isaac (Gen 21:6)"}
+{"instruction": "Démétrius d'Éphèse était un... ?", "context": "", "response": "Orfèvre (Act 19:24)"}
+{"instruction": "Quel jour de l'année le grand prêtre pouvait-il entrer dans le Saint des Saints, la partie la plus intérieure du temple où se trouvait l'arche de l'alliance ?", "context": "", "response": "Jour des Expiations (Lév 16)"}
+{"instruction": "Quel était le nom de la porte du temple où l'on déposait quotidiennement l'aveugle ?", "context": "", "response": "Porte Belle (Act 3:2)"}
+{"instruction": "À quelle secte juive Nicodème appartenait-il ?", "context": "", "response": "Pharisiens (Jean 3:1)"}
+{"instruction": "Quel fut le premier rêve enregistré de Joseph, fils de Jacob ?", "context": "", "response": "Des gerbes de blé s'inclinant devant d'autres gerbes (Gen 37:5-7)"}
+{"instruction": "À quelle tribu appartenait l'apôtre Paul ?", "context": "", "response": "Benjamin (Rom 11:1)"}
+{"instruction": "Comment Jacques dit-il que nous devrions « attendre la venue du Seigneur » ?", "context": "", "response": "Avec patience (Jac 5:7)"}
+{"instruction": "« L'homme béni sera comme un arbre planté par »... quoi ?", "context": "", "response": "Des rivières d'eau (Ps 1:1-3)"}
+{"instruction": "Quel âge avait Abraham quand son fils Isaac naquit ?", "context": "", "response": "100 ans (Gen 21:5)"}
+{"instruction": "Dans la parabole du pharisien et du publicain, de quoi le pharisien remercia-t-il Dieu ?", "context": "", "response": "De ne pas être pécheur comme les autres hommes (Luc 18:11)"}
+{"instruction": "Combien de fois Jésus dit-il que tu devrais pardonner à ton frère quand il pèche contre toi ?", "context": "", "response": "Soixante-dix fois sept (Matt 18:22)"}
+{"instruction": "Quelle question sur le mariage les pharisiens utilisèrent-ils pour tenter Jésus ?", "context": "", "response": "Un homme a-t-il le droit de répudier sa femme ? (Divorce) (Matt 19:3)"}
+{"instruction": "Comment Paul nous dit-il de « travailler à notre propre salut » ?", "context": "", "response": "Avec crainte et tremblement (Phil 2:12)"}
+{"instruction": "Dans la parabole du tissu et du vin, pourquoi aucun homme ne met-il du vin nouveau dans de vieilles outres ?", "context": "", "response": "Cela ferait éclater les outres (Luc 5:37)"}
+{"instruction": "Dans quelle ville le roi Hérode vivait-il au moment de la naissance de Jésus ?", "context": "", "response": "Jérusalem (Matt 2:3)"}
+{"instruction": "Qu'est-ce que la « racine de tous les maux » ?", "context": "", "response": "L'amour de l'argent (1 Tim 6:10)"}
+{"instruction": "Que dit la loi de faire quand tu vois un oiseau dans son nid ?", "context": "", "response": "Laisser la mère oiseau partir libre (Deut 22:6-7)"}
+{"instruction": "Quelle tribu d'Israël ne reçut pas d'héritage territorial ?", "context": "", "response": "Lévi (Deut 10:9)"}
+{"instruction": "Dans le rêve de Nabuchodonosor, que se passa-t-il pour détruire la statue faite de différents métaux ?", "context": "", "response": "Une pierre frappa les pieds et les brisa en morceaux (Dan 2:34)"}
+{"instruction": "Quel roi prit possession de la vigne de Naboth ?", "context": "", "response": "Achab (1 R 21:16)"}
+{"instruction": "Pendant combien de jours Jésus apparut-il à ses disciples après sa résurrection ?", "context": "", "response": "Quarante (Act 1:3)"}
+{"instruction": "À qui Paul écrivit-il une lettre concernant son esclave Onésime ?", "context": "", "response": "Philémon (Phil 1:1-25)"}
+{"instruction": "Combien d'églises d'Asie Mineure furent listées en Apocalypse ?", "context": "", "response": "Sept (Apoc 1:11)"}
+{"instruction": "Quel objet Gédéon posa-t-il par terre pour recevoir un signe de Dieu ?", "context": "", "response": "Toison (Jg 6:37)"}
+{"instruction": "Pourquoi la main de Moïse devint-elle lépreuse ?", "context": "", "response": "Comme signe (Ex 4:6-8)"}
+{"instruction": "Dans quelle ville en Juda Cyrus dit-il aux Israélites de construire le temple ?", "context": "", "response": "Jérusalem (Esd 6:3)"}
+{"instruction": "Quel missionnaire fut décrit comme ayant « connu les saintes Écritures dès son enfance » ?", "context": "", "response": "Timothée (2 Tim 3:15)"}
+{"instruction": "Quelle affliction Paul infligea-t-il à Élymas le sorcier ?", "context": "", "response": "Cécité (Act 13:8,11)"}
+{"instruction": "De qui Boaz était-il parent ?", "context": "", "response": "Élimélek (Ruth 2:1)"}
+{"instruction": "Quels animaux étaient sculptés sur le trône de Salomon ?", "context": "", "response": "Lions (1 R 10:19)"}
+{"instruction": "Que Jésus et les disciples prirent-ils comme petit-déjeuner quand Jésus leur apparut après la résurrection près de la mer de Tibériade ?", "context": "", "response": "Pain et poisson (Jean 21:13)"}
+{"instruction": "Quelle femme était vendeuse de pourpre ?", "context": "", "response": "Lydie (Act 16:14)"}
+{"instruction": "Quelles étaient les restrictions au mariage pour les filles de Tselophchad ?", "context": "", "response": "Elles devaient épouser au sein de leur tribu (Nb 36:6)"}
+{"instruction": "Qui dit : « Lumière pour éclairer les nations, et gloire de ton peuple Israël », en voyant Jésus ?", "context": "", "response": "Siméon (Luc 2:25,32)"}
+{"instruction": "Comment Moïse assura-t-il la victoire contre les Amalécites ?", "context": "", "response": "Garda les mains levées (Ex 17:11-12)"}
+{"instruction": "Quelle était l'occupation de la femme d'Osée ?", "context": "", "response": "Prostituée (Os 1:2)"}
+{"instruction": "Dans le Sermon sur la montagne, que dit Jésus que tu devrais faire quand tu jeûnes ?", "context": "", "response": "Oins ta tête et lave ton visage (Matt 6:18)"}
+{"instruction": "Quelle église Jésus accusa-t-il d'être tiède ?", "context": "", "response": "Laodicée (Apoc 3:16)"}
+{"instruction": "Pourquoi les Thessaloniciens ne devaient-ils pas s'inquiéter des chrétiens morts ?", "context": "", "response": "Ils seront ressuscités (1 Th 4:13-15)"}
+{"instruction": "Dans la parabole du semeur, que se passa-t-il pour la semence tombée sur le chemin ?", "context": "", "response": "Mangée par les oiseaux (Matt 13:4)"}
+{"instruction": "Quel était le nom de l'homme qui demanda le corps de Jésus pour l'ensevelir ?", "context": "", "response": "Joseph (d'Arimathie) (Matt 27:57-58)"}
+{"instruction": "Combien de Philistins Samson dit-il avoir tués avec la mâchoire d'un âne ?", "context": "", "response": "1 000 (Jg 15:16)"}
+{"instruction": "Quel livre de la Bible précède Jonas ?", "context": "", "response": "Abdias (Abd 1:21 - Jon 1:1)"}
+{"instruction": "Qui Samuel oignit-il comme premier roi d'Israël ?", "context": "", "response": "Saül (1 Sam 10:1,19-24)"}
+{"instruction": "Quel fut le premier péché de l'humanité dans la Bible ?", "context": "", "response": "Manger un fruit (Gen 3:6)"}
+{"instruction": "Quel fut le premier oiseau relâché de l'arche ?", "context": "", "response": "Corbeau (Gen 8:7)"}
+{"instruction": "Quelle était la nationalité du père de Timothée ?", "context": "", "response": "Grec (Act 16:1)"}
+{"instruction": "En Apocalypse, quel est le « nombre d'un homme » ?", "context": "", "response": "666 (Apoc 13:18)"}
+{"instruction": "Combien d'anciens étaient assis autour du trône de Dieu ?", "context": "", "response": "Vingt-quatre (Apoc 4:4)"}
+{"instruction": "Quel ordre Josué donna-t-il à Dieu pendant qu'il combattait les Amorites ?", "context": "", "response": "Faire arrêter le soleil et la lune (Jos 10:12-14)"}
+{"instruction": "Combien d'années le Seigneur ajouta-t-il à la vie d'Ézéchias après sa guérison ?", "context": "", "response": "Quinze (2 R 20:6)"}
+{"instruction": "Quelle fut la deuxième plaie sur l'Égypte ?", "context": "", "response": "Grenouilles (Ex 8:6)"}
+{"instruction": "Quel disciple prit-il soin de Marie après la mort de Jésus ?", "context": "", "response": "Jean (Jean 19:26-27)"}
+{"instruction": "Jésus fut un grand prêtre selon l'ordre de quel ancien roi mentionné en Psaume 110 ?", "context": "", "response": "Melchisédech (Ps 110:4)"}
+{"instruction": "Quelles deux provinces regardaient Thessalonique comme exemple ?", "context": "", "response": "Macédoine et Achaïe (1 Th 1:7)"}
+{"instruction": "Qui fut le père de Noé ?", "context": "", "response": "Lamech (Gen 5:28-29)"}
+{"instruction": "À qui Pilate envoya-t-il Jésus après l'avoir interrogé ?", "context": "", "response": "Hérode (Luc 23:7)"}
+{"instruction": "Daniel eut un rêve sur quatre choses. Quel genre de choses ?", "context": "", "response": "Bêtes (Dan 7:3)"}
+{"instruction": "Dans la parabole du semeur, que représentait la semence tombée parmi les épines ?", "context": "", "response": "Ceux qui entendent la parole de Dieu mais elle est étouffée par les soucis du monde (Matt 13:22)"}
+{"instruction": "Qui fut le père de Jonas ?", "context": "", "response": "Amittaï (Jon 1:1)"}
+{"instruction": "Quelle parenté Lot avait-il avec Abram ?", "context": "", "response": "Son neveu (Gen 14:12)"}
+{"instruction": "Qui le « moindre dans le royaume de Dieu » sera-t-il plus grand que ?", "context": "", "response": "Jean-Baptiste (Luc 7:28)"}
+{"instruction": "Dans quel mois de grossesse d'Élisabeth l'ange apparut-il à Marie ?", "context": "", "response": "Sixième (Luc 1:26)"}
+{"instruction": "Quel était le contenu du rêve de l'échanson interprété par Joseph ?", "context": "", "response": "Une vigne produisant des raisins pressés dans une coupe (Gen 40:9-12)"}
+{"instruction": "« L'espérance différée » rend quoi malade ?", "context": "", "response": "Le cœur (Prov 13:12)"}
+{"instruction": "Qui posa les mains sur Saül de Tarse, le guérissant de la cécité reçue sur la route de Damas ?", "context": "", "response": "Ananias (Act 9:17)"}
+{"instruction": "Avec qui Paul était-il quand il écrivit la lettre à Philémon ?", "context": "", "response": "Timothée (Phil 1:1)"}
+{"instruction": "Que Joseph envoya-t-il à son père depuis l'Égypte ?", "context": "", "response": "Dix ânons mâles et dix ânesses chargés de biens d'Égypte (Gen 45:23)"}
+{"instruction": "Dans quelle ville Marthe et Marie vivaient-elles ?", "context": "", "response": "Bethanie (Jean 11:1)"}
+{"instruction": "Qui vola les dieux domestiques de son père ?", "context": "", "response": "Rachel (Gen 31:32)"}
+{"instruction": "Quel fut le sort de l'homme qui n'avait pas de robe nuptiale à la parabole du festin de mariage ?", "context": "", "response": "Jeté dans les ténèbres (Matt 22:13)"}
+{"instruction": "Pendant combien de temps Salomon régna-t-il sur Israël ?", "context": "", "response": "Quarante ans (1 R 11:42)"}
+{"instruction": "En Psaume 52, le psalmiste se décrit comme quel genre d'arbre dans la maison de Dieu ?", "context": "", "response": "Olivier (Ps 52:8)"}
+{"instruction": "Qui fut comparé défavorablement aux lys des champs ?", "context": "", "response": "Le roi Salomon (Matt 6:28-29)"}
+{"instruction": "De quoi Pierre et Jean guérirent-ils l'homme à la porte du temple appelée Belle ?", "context": "", "response": "Boiterie (Act 3:2)"}
+{"instruction": "Quelle région était spécialement connue pour son baume ?", "context": "", "response": "Galaad (Jér 46:11)"}
+{"instruction": "Que les Thessaloniciens devaient-ils faire avec les frères qui « n'obéissent pas à la parole de l'épître » ?", "context": "", "response": "Ne pas les fréquenter pour qu'ils aient honte (2 Th 3:14)"}
+{"instruction": "Pourquoi un père ne devrait-il pas « irriter un enfant » ?", "context": "", "response": "De peur qu'il ne se décourage (Col 3:21)"}
+{"instruction": "Que Dieu fit-il pleuvoir sur l'armée amorite pendant qu'ils passaient par Beth-Horon, tuant plus d'entre eux que l'armée israélite ?", "context": "", "response": "Grêlons (Jos 10:11)"}
+{"instruction": "Pendant que Jean baptisait, que nomma-t-il les pharisiens et sadducéens ?", "context": "", "response": "Race de vipères (Matt 3:7)"}
+{"instruction": "Quel fils d'une veuve Élie ressuscita-t-il ?", "context": "", "response": "La veuve de Sarepta (1 R 17:22)"}
+{"instruction": "Quel groupe de personnes se tint et regarda Jésus monter au ciel ?", "context": "", "response": "Hommes de Galilée (Disciples) (Act 1:11)"}
+{"instruction": "Quel objet Élisée fit-il flotter ?", "context": "", "response": "Tête de hache (2 R 6:5-6)"}
+{"instruction": "Sous quel nom la disciple Tabitha était-elle aussi connue ?", "context": "", "response": "Dorcas (Act 9:36)"}
+{"instruction": "D'où Isaac dit-il à Jacob de ne pas prendre d'épouse ?", "context": "", "response": "Canaan (Gen 28:1)"}
+{"instruction": "Comment Paul décrit-il le mariage en Hébreux ?", "context": "", "response": "Honorable (Héb 13:4)"}
+{"instruction": "À qui Jésus faisait-il référence quand il dit : « Va dire à ce renard, voici que je chasse les démons » ?", "context": "", "response": "Hérode (Luc 13:31-32)"}
+{"instruction": "Quel âge Joseph avait-il quand il commença à servir Pharaon ?", "context": "", "response": "Trente ans (Gen 41:46)"}
+{"instruction": "Que Naboth refusa-t-il de vendre ?", "context": "", "response": "Vigne (1 R 21:2-3)"}
+{"instruction": "Quelles créatures vivantes dans l'eau étaient-elles réputées impures ?", "context": "", "response": "Celles sans nageoires ni écailles (Deut 14:9)"}
+{"instruction": "Que un chrétien doit-il faire pour « gagner son pain » ?", "context": "", "response": "Travailler en silence (2 Th 3:12)"}
+{"instruction": "Quel était le nom du père de Caleb l'espion ?", "context": "", "response": "Jephunné (Nb 13:6)"}
+{"instruction": "Quel apôtre baptisa l'eunuque éthiopien ?", "context": "", "response": "Philippe (Act 8:38)"}
+{"instruction": "Qui promit le « don de pouvoir fouler aux pieds serpents et scorpions » ?", "context": "", "response": "Jésus (Luc 10:19)"}
+{"instruction": "Quel roi fut sauvé de la mort par la prière d'Abraham ?", "context": "", "response": "Abimélek (Gen 20:17)"}
+{"instruction": "Que fit Abram quand il apprit que Lot était fait prisonnier de guerre ?", "context": "", "response": "Combattit pour le sauver (Gen 14:14-16)"}
+{"instruction": "Qui chanta : « Mon âme magnifie le Seigneur » ?", "context": "", "response": "Marie (Luc 1:46)"}
+{"instruction": "À quel endroit les Israélites arrivèrent-ils pour trouver l'eau trop amère à boire, où Dieu la rendit douce ?", "context": "", "response": "Marah (Ex 15:23)"}
+{"instruction": "Quel Psaume décrit comment bien le Seigneur connaît l'homme, commençant par : « Seigneur, tu m'as sondé et connu » ?", "context": "", "response": "Psaume 139 (Ps 139:1)"}
+{"instruction": "Quand Moïse bénit les tribus avant sa mort, à quel animal compara-t-il Gad ?", "context": "", "response": "Lion (Deut 33:20)"}
+{"instruction": "Quand Saül vainquit les Amalécites, il désobéit à Dieu et prit des possessions du pays. Quel était le nom du roi qu'il épargna aussi ?", "context": "", "response": "Agag (1 Sam 15:9)"}
+{"instruction": "Quel était la « marque distinctive » de Paul dans les lettres qu'il écrivait ?", "context": "", "response": "Il écrivait les salutations de sa propre main (2 Th 3:17)"}
+{"instruction": "Quel roi eut un festin en utilisant les vases d'or et d'argent pris du temple de Jérusalem ?", "context": "", "response": "Belsatsar (Dan 5:2)"}
+{"instruction": "« La crainte du Seigneur est le commencement de la science, mais les fous méprisent »... quoi ?", "context": "", "response": "La sagesse et l'instruction (Prov 1:7)"}
+{"instruction": "Comment un « homme joyeux » devrait-il se comporter, selon Jacques ?", "context": "", "response": "Chanter des psaumes (Jac 5:13)"}
+{"instruction": "Quel sacrifice Marie et Joseph offrirent-ils quand les jours de purification furent accomplis après la naissance de Jésus ?", "context": "", "response": "Deux tourterelles ou pigeons (Luc 2:24)"}
+{"instruction": "Qui s'assit sous un genévrier et demanda au Seigneur de lui ôter la vie ?", "context": "", "response": "Élie (1 R 19:4)"}
+{"instruction": "Quel dieu les Philistins sacrifièrent-ils ?", "context": "", "response": "Dagon (Jg 16:23)"}
+{"instruction": "Quel juge voua-t-il involontairement sa fille au Seigneur comme holocauste ?", "context": "", "response": "Jephthé (Jg 11:30-40)"}
+{"instruction": "Dieu apparut à Jacob en route pour l'Égypte en vision à Beer-Shéba, mais que lui dit-il ?", "context": "", "response": "N'aie pas peur d'aller en Égypte, il en ferait une grande nation là-bas (Gen 46:3)"}
+{"instruction": "Que Dieu dit-il aux gens de ne pas manger après le déluge ?", "context": "", "response": "Sang (Gen 9:4)"}
+{"instruction": "Quelle punition fut donnée à Guéhazi pour son avidité ?", "context": "", "response": "Rendu lépreux (2 R 5:25-27)"}
+{"instruction": "Comment Rahab permit-elle aux Israélites envahisseurs d'identifier sa maison ?", "context": "", "response": "Elle attacha un fil écarlate à la fenêtre (Jos 2:18)"}
+{"instruction": "Quel ange dit à Daniel la signification de sa vision du bélier et du bouc ?", "context": "", "response": "Gabriel (Dan 8:16)"}
+{"instruction": "Quel roi aida Salomon dans ses projets de construction ?", "context": "", "response": "Hiram, roi de Tyr (1 R 7:13)"}
+{"instruction": "Combien de voyages missionnaires Paul entreprit-il avant son voyage à Rome ?", "context": "", "response": "Trois (Act 13-21)"}
+{"instruction": "Que Timothée fut-il conseillé de prendre pour aider ses maladies ?", "context": "", "response": "Du vin (1 Tim 5:23)"}
+{"instruction": "Que se passa-t-il au prophète de Juda qui fut mené à désobéir à Dieu quand un prophète de Béthel lui mentit en disant qu'il pouvait revenir et partager un repas avec lui ?", "context": "", "response": "Tué par un lion (1 R 13:24)"}
+{"instruction": "Qui était la déesse des Éphésiens ?", "context": "", "response": "Diane (Artémis) (Act 19:28)"}
+{"instruction": "Combien de soldats volontaires Gédéon avait-il initialement ?", "context": "", "response": "32 000 (Jg 7:3)"}
+{"instruction": "Que Jésus « boira-t-il de nouveau dans le royaume de Dieu » ?", "context": "", "response": "Le fruit de la vigne (Matt 26:29)"}
+{"instruction": "Quels objets Gédéon et son armée utilisèrent-ils pour vaincre les Madianites ?", "context": "", "response": "Trompettes, cruches et lampes (Jg 7:15-22)"}
+{"instruction": "Qui avait un esclave nommé Onésime ?", "context": "", "response": "Philémon (Phil 1:10-11)"}
+{"instruction": "Dans quelle province Thessalonique se trouvait-elle ?", "context": "", "response": "Macédoine (Act 16-18)"}
+{"instruction": "Quel est le Psaume le plus court ?", "context": "", "response": "Psaume 117 (Ps 117)"}
+{"instruction": "Comment les gens de la ville considéraient-ils Ruth ?", "context": "", "response": "Comme une femme vertueuse (digne) (Ruth 3:11)"}
+{"instruction": "En Apocalypse, combien de personnes de chaque tribu furent « scellées » ?", "context": "", "response": "12 000 (Apoc 7:5-8)"}
+{"instruction": "Qui dormit sous un arbre de genévrier après avoir fui pour sa vie ?", "context": "", "response": "Élie (1 R 19:5)"}
+{"instruction": "Qui pensa que le don de Dieu pouvait être acheté avec de l'argent ?", "context": "", "response": "Simon (le sorcier) (Act 8:18)"}
+{"instruction": "Qu'est-ce qui est décrit comme un « arbre de vie pour ceux qui s'en saisissent » ?", "context": "", "response": "La sagesse (Prov 3:18)"}
+{"instruction": "Quelle parenté Jean Marc avait-il avec Barnabas ?", "context": "", "response": "Cousin / Fils de sa sœur (Col 4:10)"}
+{"instruction": "Termine le proverbe : « La verge et le blâme donnent la sagesse, mais un enfant livré à lui-même. »..", "context": "", "response": "...couvre sa mère de honte (Prov 29:15)"}
+{"instruction": "Pourquoi David ne fut-il pas autorisé à construire la maison de Dieu ?", "context": "", "response": "Parce qu'il était un homme de guerre (1 Chr 28:3)"}
+{"instruction": "Quelles parties de son corps Pierre demanda-t-il à Jésus de laver, après qu'on lui eut dit que si Jésus ne lavait pas ses pieds il n'aurait pas part avec lui ?", "context": "", "response": "Pieds, mains et tête (Jean 13:9)"}
+{"instruction": "À quoi ressemblait l'Esprit Saint quand les disciples le reçurent ?", "context": "", "response": "Langues de feu (Act 2:3)"}
+{"instruction": "Quels deux des huit signes, ou miracles, enregistrés en Jean, sont aussi enregistrés dans d'autres récits évangéliques ?", "context": "", "response": "Multiplication des 5 000 et Jésus marche sur l'eau (Jean 6:1 ; 6:16)"}
+{"instruction": "Qui mena le peuple d'Israël en Terre promise ?", "context": "", "response": "Josué (Jos 1:2)"}
+{"instruction": "Avec quel objet Jaël tua-t-elle Sisera ?", "context": "", "response": "Pieu de tente (Jg 4:21)"}
+{"instruction": "« Louez-le, vous toutes ses armées : louez-le, vous tous ses hôtes », est suivi de quelle ligne ?", "context": "", "response": "Louez-le, soleil et lune : louez-le, vous toutes étoiles de lumière (Ps 148:2-3)"}
+{"instruction": "Lequel des fils de Léa lui apporta des mandragores ?", "context": "", "response": "Rubén (Gen 30:14)"}
+{"instruction": "Il est « meilleur d'acquérir la sagesse » que quoi ?", "context": "", "response": "L'or (Prov 16:16)"}
+{"instruction": "Dans quel livre de la Bible lit-on sur David et Goliath ?", "context": "", "response": "1 Samuel (1 Sam 17)"}
+{"instruction": "Beaucoup de principaux sacrificateurs croyaient secrètement en Jésus. Pourquoi ne confessèrent-ils pas cette croyance publiquement ?", "context": "", "response": "Ils craignaient que les pharisiens ne les excommunient (Jean 12:42)"}
+{"instruction": "Quand Jésus quitta Nazareth et commença son ministère à Capernaüm, quel message prêchait-il ?", "context": "", "response": "Repentez-vous : car le royaume des cieux est proche (Matt 4:17)"}
+{"instruction": "Selon Jacques, que devrions-nous faire après « confesser nos fautes les uns aux autres » ?", "context": "", "response": "Prier les uns pour les autres (Jac 5:16)"}
+{"instruction": "Quel âge Josué avait-il quand il mourut ?", "context": "", "response": "110 ans (Jos 24:29)"}
+{"instruction": "Qui était le roi de Judée au moment de la naissance de Jésus ?", "context": "", "response": "Hérode (le Grand) (Matt 2:1)"}
+{"instruction": "À quelle graine la manne ressemblait-elle ?", "context": "", "response": "Coriandre (Nb 11:7)"}
+{"instruction": "Quel disciple amena l'enfant avec cinq pains et deux poissons à Jésus ?", "context": "", "response": "André (Jean 6:8)"}
+{"instruction": "Selon Jacques, que devrions-nous faire quand nous « tombons en tentation » ?", "context": "", "response": "Le compter pour toute joie (Jac 1:2)"}
+{"instruction": "De qui « les jours sont comme l'herbe », selon le psalmiste ?", "context": "", "response": "L'homme (Ps 103:15)"}
+{"instruction": "Quel animal est associé aux quatre premiers des sept sceaux ?", "context": "", "response": "Cheval (Apoc 6)"}
+{"instruction": "Quel genre d'oiseau Jésus dit-il étaient « vendus deux pour un sou » ?", "context": "", "response": "Moineaux (Matt 10:29)"}
+{"instruction": "Qui fut le père d'Abraham ?", "context": "", "response": "Térah (Gen 11:31)"}
+{"instruction": "Comment la famille fut-elle avertie que quelqu'un voulait tuer le bébé Jésus ?", "context": "", "response": "En songe (Matt 2:13)"}
+{"instruction": "Comment les marins découvrirent-ils que Jonas était responsable de la tempête ?", "context": "", "response": "Tirage au sort (Jon 1:7)"}
+{"instruction": "Que le grand prêtre et les pharisiens donnèrent-ils à Judas pour l'aider à arrêter Jésus ?", "context": "", "response": "Une bande d'hommes et d'officiers (Jean 18:3)"}
+{"instruction": "Quel âge Josias avait-il quand il devint roi de Juda ?", "context": "", "response": "Huit ans (2 R 22:1)"}
+{"instruction": "Quel était le nom du premier mari d'Abigaïl ?", "context": "", "response": "Nabal (1 Sam 25:3)"}
+{"instruction": "Pourquoi Jephthé fuit-il au pays de Tob ?", "context": "", "response": "Il était illégitime et ses frères le chassèrent (Jg 11:1-3)"}
+{"instruction": "Où les hypocrites « aiment prier » ?", "context": "", "response": "Debout dans les synagogues et aux coins des rues (Matt 6:5)"}
+{"instruction": "Qui Paul guérit-il à Lystre ?", "context": "", "response": "Un boiteux (Act 14:8)"}
+{"instruction": "À quel animal les dix espions se comparèrent-ils par rapport aux gens du pays de Canaan ?", "context": "", "response": "Sauterelles (Nb 13:33)"}
+{"instruction": "Après que Pilate n'eut trouvé aucune faute en Christ, pour quelle raison les Juifs dirent-ils que Jésus devait mourir ?", "context": "", "response": "Il se prétendait Fils de Dieu (Jean 19:7)"}
+{"instruction": "Dans une parabole contée par Jésus, deux hommes montèrent au temple pour prier, un pharisien et qui d'autre ?", "context": "", "response": "Publicain (collecteur d'impôts) (Luc 18:10)"}
+{"instruction": "Qui furent les deux premiers disciples appelés ?", "context": "", "response": "Simon (Pierre) et André (Matt 4:18-19)"}
+{"instruction": "Combien de fils Gédéon eut-il ?", "context": "", "response": "Soixante-dix (Jg 8:30)"}
+{"instruction": "Le quel jour de la création Dieu créa-t-il les arbres et les plantes ?", "context": "", "response": "Troisième (Gen 1:11-13)"}
+{"instruction": "Sur quelle île Paul prêcha-t-il lors de son premier voyage missionnaire ?", "context": "", "response": "Chypre (Act 13:4)"}
+{"instruction": "Pourquoi les pharisiens se moquèrent-ils de Jésus quand il dit : « Vous ne pouvez servir Dieu et Mammon » ?", "context": "", "response": "Ils étaient avares (aimaient l'argent) (Luc 16:13-14)"}
+{"instruction": "Quelle offre de récompense Samson fit-il si les Philistins pouvaient résoudre son énigme ?", "context": "", "response": "Vêtements (Jg 14:12)"}
+{"instruction": "Combien d'habitants de Ninive ne pouvaient-ils « distinguer leur main gauche de leur main droite » ?", "context": "", "response": "120 000 (Jon 4:11)"}
+{"instruction": "Que l'ange puissant jeta-t-il dans la mer qui représentait la chute de Babylone ?", "context": "", "response": "Une pierre comme une grande meule (Apoc 18:21)"}
+{"instruction": "Dieu nous appelle à une vie de sainteté, mais selon les Thessaloniciens, que faisons-nous si nous ignorons ce conseil ?", "context": "", "response": "Nous méprisons Dieu (1 Th 4:7-8)"}
+{"instruction": "Comment Paul échappa-t-il de Damas ?", "context": "", "response": "Dans un panier le long du mur de la ville (Act 9:23-25)"}
+{"instruction": "Selon le Livre des Proverbes, qu'est-ce qui est « lié dans le cœur d'un enfant » ?", "context": "", "response": "La folie (Prov 22:15)"}
+{"instruction": "Quels hommes assassinèrent la concubine du Lévite ?", "context": "", "response": "Les hommes de Gabaa (Jg 19:15-28)"}
+{"instruction": "Que se passa-t-il quand la troisième fiole de la colère fut versée sur la terre ?", "context": "", "response": "Les fleuves et les fontaines d'eau devinrent du sang (Apoc 16:4)"}
+{"instruction": "Sur quel type de pierre les douze enfants d'Israël devaient-ils avoir leurs noms gravés, comme partie des vêtements du grand prêtre ?", "context": "", "response": "Onyx (Ex 28:9)"}
+{"instruction": "Quel péché Achan commit-il ?", "context": "", "response": "Vol (Jos 7:1)"}
+{"instruction": "Qui fut le père de Saül ?", "context": "", "response": "Kish (1 Sam 14:51)"}
+{"instruction": "Quelles quatre bêtes Daniel vit-il en vision ?", "context": "", "response": "Lion, Ours, Léopard et Bête terrible (Dan 7:3-7)"}
+{"instruction": "La sagesse est « plus précieuse » que quelles gemmes ?", "context": "", "response": "Rubis (Prov 8:11)"}
+{"instruction": "Que les Israélites empruntèrent-ils à leurs voisins égyptiens ?", "context": "", "response": "Bijoux et vêtements (Ex 3:22)"}
+{"instruction": "Qui vint en Galilée prêchant le Royaume de Dieu ?", "context": "", "response": "Jésus (Marc 1:14)"}
+{"instruction": "Que Dieu créa-t-il le cinquième jour ?", "context": "", "response": "Créatures aquatiques et oiseaux (Gen 1:20-23)"}
+{"instruction": "Quel nom égyptien Pharaon donna-t-il à Joseph ?", "context": "", "response": "Tsaphnath-Panéach (Gen 41:45)"}
+{"instruction": "Que Jésus fit-il avant de chasser les changeurs du temple ?", "context": "", "response": "Fit un fouet (Jean 2:14)"}
+{"instruction": "Quelle récompense Jésus dit-il que les douze apôtres recevraient pour avoir tout quitté pour le suivre ?", "context": "", "response": "Vous siégerez sur douze trônes jugeant les douze tribus d'Israël (Matt 19:28)"}
+{"instruction": "Qui dit : « L'Agneau qui a été immolé est digne » ?", "context": "", "response": "Des milliers de milliers d'anges (Apoc 5:11-12)"}
+{"instruction": "Qui donna de l'eau aux chameaux du serviteur d'Abraham, en réponse à sa prière ?", "context": "", "response": "Rebecca (Gen 24:14-19)"}
+{"instruction": "Dans quel évangile Jésus dit-il qu'il est le « Pain de Vie » ?", "context": "", "response": "Jean (Jean 6:48)"}
+{"instruction": "Combien de poissons furent pris dans le miracle de la pêche miraculeuse ?", "context": "", "response": "153 (Jean 21:11)"}
+{"instruction": "Du quel prophète mineur Jésus cite-t-il quand il dit : « Je suis venu mettre la fille contre sa mère » ?", "context": "", "response": "Michée (Mich 7:6)"}
+{"instruction": "Après avoir vu la destruction de Jéricho et d'Aï, les habitants de quelle ville prétendirent être des voyageurs d'une terre lointaine pour faire une alliance de paix avec les Israélites ?", "context": "", "response": "Gabaon (Jos 9:3-6)"}
+{"instruction": "Dans la parabole du Bon Samaritain, qui fut le premier homme à passer près de l'homme blessé ?", "context": "", "response": "Prêtre (Luc 10:31)"}
+{"instruction": "Que Paul fit-il quand il ne put plus supporter d'être séparé des frères de Thessalonique ?", "context": "", "response": "Envoya Timothée les encourager (1 Th 3:1-2)"}
+{"instruction": "Que Jacques et Jean voulurent-ils faire au village samaritain qui ne les accueillit pas ?", "context": "", "response": "Faire descendre du feu du ciel (Luc 9:54)"}
+{"instruction": "Jésus dit de ne pas « jurer par ta tête » parce que tu ne peux pas faire quoi ?", "context": "", "response": "Rendre un cheveu noir ou blanc (Matt 5:36)"}
+{"instruction": "Le quatrième jour Dieu fit le Soleil, la Lune et quoi d'autre ?", "context": "", "response": "Étoiles (Gen 1:14-18)"}
+{"instruction": "Dans la Nouvelle Jérusalem décrite en Apocalypse, de quoi les douze portes sont-elles faites ?", "context": "", "response": "Perles (Apoc 21:21)"}
+{"instruction": "Quel Psaume est intitulé « Prière de Moïse » ?", "context": "", "response": "Psaume 90 (Ps 90:1)"}
+{"instruction": "Le quel jour de la création la terre sèche et les mers furent-elles créées ?", "context": "", "response": "Troisième (Gen 1:9-13)"}
+{"instruction": "Combien de tribus Jéroboam lui fut-il promis qu'il régnerait sur ?", "context": "", "response": "Dix (1 R 11:31)"}
+{"instruction": "Quel frère Joseph emprisonna-t-il pendant que les autres retournaient vers Jacob ?", "context": "", "response": "Siméon (Gen 42:24)"}
+{"instruction": "Combien d'espions Moïse envoya-t-il explorer le pays de Canaan ?", "context": "", "response": "Douze (Nb 13:2-16)"}
+{"instruction": "Quel oiseau Job dit-il manquer de sagesse, parce qu'elle laisse ses œufs par terre ?", "context": "", "response": "Autruche (Job 39:13-17)"}
+{"instruction": "De qui la mère lui trouva-t-elle une femme d'Égypte ?", "context": "", "response": "Ismaël (Gen 21:21)"}
+{"instruction": "Noé fut un « prédicateur » de quoi ?", "context": "", "response": "Justice (2 Pi 2:5)"}
+{"instruction": "Lequel des douze fils de Jacob avait un nom signifiant « louange » ?", "context": "", "response": "Judas (Gen 29:35)"}
+{"instruction": "Quel est le message de la parabole que Jésus raconta à Simon le pharisien ?", "context": "", "response": "Celui à qui beaucoup de dettes sont pardonnées aime plus celui qui les pardonne que celui à qui peu sont pardonnées. (Luc 7:42-43)"}
+{"instruction": "Combien d'hommes et de femmes y avait-il dans le temple pour regarder Samson les divertir ?", "context": "", "response": "3 000 (Jg 16:27)"}
+{"instruction": "Qui escorta l'esclave avec la lettre à Philémon ?", "context": "", "response": "Tychique (Col 4:7-9)"}
+{"instruction": "À qui Paul écrivait-il quand il écrivit « Je vous recevrai et je serai pour vous un Père et vous serez mes fils et filles, dit le Seigneur Tout-Puissant » ?", "context": "", "response": "Corinthiens (2 Cor 6:17-18)"}
+{"instruction": "Quel était le nom du serviteur dont l'oreille fut coupée lors de l'arrestation de Jésus ?", "context": "", "response": "Malchus (Jean 18:10)"}
+{"instruction": "Que Samson porta-t-il au sommet de la colline surplombant Hébron ?", "context": "", "response": "Portes de la ville (Jg 16:3)"}
+{"instruction": "À la maison de qui Paul alla-t-il à Césarée ?", "context": "", "response": "Philippe (Act 21:8)"}
+{"instruction": "Qui s'endormit pendant un sermon de Paul et tomba par la fenêtre ?", "context": "", "response": "Eutychus (Act 20:9)"}
+{"instruction": "Quel prophète de Dieu dit à Naaman de se laver dans le Jourdain pour guérir sa lèpre ?", "context": "", "response": "Élisée (2 R 5:10)"}
+{"instruction": "Quelle occupation Priscille avait-elle ?", "context": "", "response": "Fabricante de tentes (Act 18:2-3)"}
+{"instruction": "Un titre de Dieu est El Shaddaï, qui signifie quoi ?", "context": "", "response": "Dieu Tout-Puissant (Gen 17:1)"}
+{"instruction": "Quel est le septième commandement ?", "context": "", "response": "Tu ne commettras pas d'adultère (Ex 20:14)"}
+{"instruction": "Combien de villes de refuge y avait-il à l'est du Jourdain ?", "context": "", "response": "Trois (Deut 4:41-43)"}
+{"instruction": "Quel était le nom du premier fils de Joseph (fils de Jacob) ?", "context": "", "response": "Manassé (Gen 41:51)"}
+{"instruction": "Selon la Bible, quel genre d'homme était Noé ?", "context": "", "response": "Juste / Pieux / Irrepréhensible (Gen 6:9)"}
+{"instruction": "Combien de tribus héritèrent de terre à l'est du Jourdain ?", "context": "", "response": "Deux et demie (Jos 18:7)"}
+{"instruction": "Quelle parenté Loïs avait-elle avec Timothée ?", "context": "", "response": "Grand-mère (2 Tim 1:5)"}
+{"instruction": "Dans la parabole du Bon Samaritain, qui fut le deuxième homme à passer près de l'homme volé ?", "context": "", "response": "Lévite (Luc 10:30-32)"}
+{"instruction": "Quel était le nom de la ville où Lydie fut convertie ?", "context": "", "response": "Philippi (Act 16:11-14)"}
+{"instruction": "Contre quel ennemi Jephthé mena-t-il Israël ?", "context": "", "response": "Ammonites (Jg 11:9-11)"}
+{"instruction": "Quel était le nom du prophète qui prophétisa que Paul serait lié à Jérusalem ?", "context": "", "response": "Agabus (Act 21:10-11)"}
+{"instruction": "Comment le roi Zimri se suicida-t-il ?", "context": "", "response": "Brûla sa maison avec lui dedans (1 R 16:18)"}
+{"instruction": "Dans la parabole des ouvriers de la vigne, combien chaque personne fut-elle payée pour travailler ?", "context": "", "response": "Un denier (Matt 20:2)"}
+{"instruction": "La femme de qui entra en travail et accoucha en entendant que l'Arche de Dieu était capturée et que son beau-père et mari étaient morts ?", "context": "", "response": "De Pinchas (1 Sam 4:19)"}
+{"instruction": "Dans le récit de Luc des Béatitudes, à qui Jésus dit-il que le Royaume de Dieu appartient ?", "context": "", "response": "Les pauvres (Luc 6:20)"}
+{"instruction": "Pour quelle raison Isaac dit-il aimer Ésaü ?", "context": "", "response": "Isaac mangeait de son gibier (Gen 25:28)"}
+{"instruction": "Dans la purification rituelle d'un lépreux selon la loi de Moïse, quels animaux devaient être offerts le huitième jour ?", "context": "", "response": "Agneaux (Lév 14:10)"}
+{"instruction": "De qui devrais-tu « te retirer », selon les épîtres aux Thessaloniciens ?", "context": "", "response": "Frères oisifs/désordonnés (2 Th 3:6)"}
+{"instruction": "Psaume 91 versets 11 et 12 sont cités dans quel incident du Nouveau Testament ?", "context": "", "response": "La tentation de Jésus (Matt 4:6)"}
+{"instruction": "Comment la terre fut-elle arrosée initialement avant la pluie ?", "context": "", "response": "Une brume monta de la terre (Gen 2:5-6)"}
+{"instruction": "Quelle proportion de ses biens Zachée donna-t-il aux pauvres ?", "context": "", "response": "La moitié (Luc 19:8)"}
+{"instruction": "Quel âge Anna la prophétesse avait-elle quand elle vit Jésus ?", "context": "", "response": "Quatre-vingt-quatre ans (Luc 2:37)"}
+{"instruction": "Que Rachel vola-t-elle à son père Laban quand elle partit de la maison avec son mari Jacob ?", "context": "", "response": "Dieux domestiques / idoles (Gen 31:19)"}
+{"instruction": "L'escargot est mentionné dans quel Psaume ?", "context": "", "response": "Psaume 58 (Ps 58:8)"}
+{"instruction": "Comment Psaume 96 dit-il que nous devrions adorer Dieu ?", "context": "", "response": "Dans la beauté de la sainteté (Ps 96:9)"}
+{"instruction": "Pourquoi les enfants devraient-ils écouter « l'instruction d'un père » ?", "context": "", "response": "Pour acquérir de l'intelligence (Prov 4:1)"}
+{"instruction": "Que les disciples dirent-ils à Jésus avant l'ascension ?", "context": "", "response": "Seigneur, vas-tu en ce temps restaurer le royaume à Israël ? (Act 1:6)"}
+{"instruction": "Que Jésus mangea-t-il pour convaincre les disciples qu'il était ressuscité ?", "context": "", "response": "Poisson et rayon de miel (Luc 24:42)"}
+{"instruction": "Quel âge Joseph avait-il quand il mourut ? Où David naquit-il ?", "context": "", "response": "110 ans (Gen 50:22)"}
+{"instruction": "Où David naquit-il ?", "context": "", "response": "Bethléem (1 Sam 17:58)"}
+{"instruction": "Comment les Thessaloniciens furent-ils instruits de « garder leurs corps » ?", "context": "", "response": "En sanctification et honneur (1 Th 4:4)"}
+{"instruction": "Combien de compagnons les Philistins donnèrent-ils à Samson au festin à Timna ?", "context": "", "response": "Trente (Jg 14:11)"}
+{"instruction": "Combien de fois Noé envoya-t-il la colombe ?", "context": "", "response": "Trois (Gen 8:8-12)"}
+{"instruction": "Quels instruments utilisèrent-ils pour louer Dieu quand la fondation du temple fut reconstruite ?", "context": "", "response": "Trompettes et cymbales (Esd 3:10)"}
+{"instruction": "Combien y a-t-il de « prophètes mineurs » ?", "context": "", "response": "Douze (Os 1:1 - Mal 4:6)"}
+{"instruction": "« Honore ton père et ta mère » est l'un des dix commandements. Lequel ?", "context": "", "response": "Cinquième (Ex 20:12)"}
+{"instruction": "Que Daniel vit-il près du fleuve Hidekel ?", "context": "", "response": "Un homme vêtu de lin (Dan 10:5)"}
+{"instruction": "À l'époque des Juges, la guerre civile éclata contre quelle tribu ?", "context": "", "response": "Benjamin (Jg 20)"}
+{"instruction": "Paul remercie Dieu de ne pas avoir baptisé aucun des Corinthiens, sauf qui ?", "context": "", "response": "Crispus, Gaïus et la maison de Stéphanas (1 Cor 1:14-16)"}
+{"instruction": "Quel pharisien dit que si l'Évangile vient vraiment de Dieu, personne ne pourra l'empêcher de se répandre ?", "context": "", "response": "Gamliël (Act 5:34-39)"}
+{"instruction": "Où Salomon dit-il que les léopards vivent ?", "context": "", "response": "Montagnes (Cant 4:8)"}
+{"instruction": "À quoi ressemblait la Nouvelle Jérusalem dans le livre de l'Apocalypse ?", "context": "", "response": "À une mariée (Apoc 21:2)"}
+{"instruction": "Melchisédech était grand prêtre, mais aussi roi de où ?", "context": "", "response": "Salem (Gen 14:18, Héb 7:1)"}
+{"instruction": "Quel roi eut le règne le plus long sur le royaume d'Israël ?", "context": "", "response": "Jéroboam II (2 R 14:23)"}
+{"instruction": "Le quel jour de la semaine Christ fut-il ressuscité ?", "context": "", "response": "Premier (Jean 20:1)"}
+{"instruction": "Paul et Silas furent emprisonnés pendant le deuxième voyage missionnaire, mais dans quelle ville cela arriva-t-il ?", "context": "", "response": "Philippi (Act 16:12)"}
+{"instruction": "Quel est le livre le plus court de l'Ancien Testament ?", "context": "", "response": "Abdias (Abd 1:1-21)"}
+{"instruction": "Dans le récit de Matthieu du Sermon sur la montagne, quelle fut la première des Béatitudes ?", "context": "", "response": "Bienheureux les pauvres en esprit, car le royaume des cieux est à eux (Matt 5:3)"}
+{"instruction": "Jésus apparut à ses disciples après la résurrection près de quelle mer ?", "context": "", "response": "Mer de Tibériade (Galilée) (Jean 6:1 ; 21:1)"}
+{"instruction": "Combien de mages la Bible dit-elle être venus visiter Jésus ?", "context": "", "response": "Cela n'est pas dit (Matt 2:1-12)"}
+{"instruction": "Où Philippe prêcha-t-il la bonne nouvelle du Royaume de Dieu menant à de nombreux baptêmes ?", "context": "", "response": "Samaria (Act 8:12)"}
+{"instruction": "Que Paul fit-il immédiatement après avoir recouvré la vue ?", "context": "", "response": "Il fut baptisé (Act 9:18)"}
+{"instruction": "Quel était le nom de la ville où Élie ressuscita le fils de la veuve ?", "context": "", "response": "Sarepta (1 R 17:9-23)"}
+{"instruction": "Qui dit : « Obéir vaut mieux que sacrifier » ?", "context": "", "response": "Samuel (1 Sam 15:22)"}
+{"instruction": "Quel était le nom de l'homme à qui fut donné l'Esprit de Dieu pour devenir bon artisan et aider à la construction du tabernacle ?", "context": "", "response": "Betsaléel (Ex 31:2-3)"}
+{"instruction": "Quel prophète dit à Jéroboam qu'il régnerait sur dix tribus ?", "context": "", "response": "Achija (1 R 11:30-31)"}
+{"instruction": "Que Melchisédech donna-t-il à Abram ?", "context": "", "response": "Pain et vin (Gen 14:18)"}
+{"instruction": "Quel argument poussa Jésus à dire à ses disciples qu'ils jugeraient les douze tribus dans le royaume ?", "context": "", "response": "Disputant qui était le plus grand disciple (Luc 22:24-30)"}
+{"instruction": "Qui était roi du royaume du sud quand le royaume du nord d'Israël tomba aux Assyriens ?", "context": "", "response": "Ézéchias (2 R 18:9-12)"}
+{"instruction": "La cinquième trompette en Apocalypse est une plaie qui fut aussi une plaie sur l'Égypte en Exode. Laquelle ?", "context": "", "response": "Sauterelles (Apoc 9:1-4)"}
+{"instruction": "En Zacharie, le prophète a une vision d'un homme montant un cheval roux et se tenant sous quel genre d'arbre ?", "context": "", "response": "Myrte (Zach 1:8)"}
+{"instruction": "Pendant combien de temps Abdôn, fils d'Hillél, jugea-t-il Israël ?", "context": "", "response": "Huit ans (Jg 12:13-14)"}
+{"instruction": "Quand les Israélites arrivèrent à Élim, combien y avait-il de palmiers ?", "context": "", "response": "Soixante-dix (Ex 15:27)"}
+{"instruction": "Combien de rivières le fleuve d'Éden se divisa-t-il en une fois sorti du jardin ?", "context": "", "response": "Quatre (Gen 2:10)"}
+{"instruction": "Quel était le nom du sorcier que Paul rencontra sur l'île de Chypre ?", "context": "", "response": "Élymas (Bar-Jésus) (Act 13:8)"}
+{"instruction": "Combien Ruth gagna-t-elle le premier jour dans le champ de Boaz ?", "context": "", "response": "Un épha d'orge (Ruth 2:17)"}
+{"instruction": "Qui remercia le roi David d'avoir permis à son fils (d'Absalom) de retourner à Jérusalem ?", "context": "", "response": "Joab (2 Sam 14:22)"}
+{"instruction": "Dans la parabole de la lampe, où la chandelle doit-elle être « mise une fois allumée » ?", "context": "", "response": "Sur un chandelier (Luc 11:33)"}
+{"instruction": "Une « langue saine (guérissante) » est décrite comme quoi ?", "context": "", "response": "Un arbre de vie (Prov 15:4)"}
+{"instruction": "Trois des vaillants hommes de David risquèrent leur vie contre les Philistins pour lui obtenir de l'eau d'où ?", "context": "", "response": "Un puits de Bethléem (2 Sam 23:15-16)"}
+{"instruction": "Quelle fête fut instituée quand la reine Esther sauva les Juifs de la destruction ?", "context": "", "response": "Pourim (Est 9:24-26)"}
+{"instruction": "Quel était le nom du champ où Abraham enterra sa femme ?", "context": "", "response": "Macpéla (Gen 23:19)"}
+{"instruction": "D'où Salomon importa-t-il des chevaux ?", "context": "", "response": "Égypte (1 R 10:28)"}
+{"instruction": "Quel miracle Jésus accomplit-il juste avant de guérir Légion de son esprit impur ?", "context": "", "response": "Apaisement de la tempête (Marc 4:39 - 5:2)"}
+{"instruction": "Pourquoi Pharaon donna-t-il à la famille de Joseph la terre de Gossen pour y vivre ?", "context": "", "response": "Pour les garder séparés car bergers, abomination pour les Égyptiens (Gen 46:34)"}
+{"instruction": "Après l'exil, les Israélites revinrent et commencèrent à reconstruire le temple à Jérusalem, mais quel autre prophète avec Zacharie fut envoyé encourager l'achèvement du temple partiellement construit ?", "context": "", "response": "Aggée (Agg 2:4)"}
+{"instruction": "À quel endroit l'écrivain aux Thessaloniciens dit-il avoir été maltraité ?", "context": "", "response": "Philippi (1 Th 2:2)"}
+{"instruction": "Qui fut bien rapporté à Lystre et Iconium ?", "context": "", "response": "Timothée (Act 16:2)"}
+{"instruction": "Dans la première épître de Jean, quels trois choses témoignent et s'accordent sur Jésus ?", "context": "", "response": "L'Esprit, l'eau et le sang (1 Jn 5:8)"}
+{"instruction": "En Proverbes, comment le « ventre de l'homme sera-t-il satisfait » ?", "context": "", "response": "Par le fruit de sa bouche (Prov 18:20)"}
+{"instruction": "Sous quoi Rahab cacha-t-elle les deux espions ?", "context": "", "response": "Tiges de lin (Jos 2:6)"}
+{"instruction": "En années, environ combien de temps Paul passa-t-il à Éphèse ?", "context": "", "response": "Trois ans (Act 20:31)"}
+{"instruction": "Quel évangile enregistre le moins de miracles accomplis par Jésus ?", "context": "", "response": "Jean (Jean 1:1 - 21:25)"}
+{"instruction": "Que Psaume 16 dit-il y avoir « dans la droite du Seigneur » ?", "context": "", "response": "Plaisirs éternels (Ps 16:11)"}
+{"instruction": "Qui marcha pieds nus et nu pendant trois ans sur ordre du Seigneur ?", "context": "", "response": "Ésaïe (És 20:2-3)"}
+{"instruction": "Qui promit de donner ses filles aux Sichemistes s'ils acceptaient la circoncision, pour les tuer trois jours plus tard alors qu'ils étaient encore douloureux ?", "context": "", "response": "Fils de Jacob (Gen 34:13)"}
+{"instruction": "Quel dieu les gens de Lystre pensèrent-ils que Paul était ?", "context": "", "response": "Mercure (Hermès) (Act 14:12)"}
+{"instruction": "Que se passa-t-il au soleil quand le sixième sceau fut ouvert ?", "context": "", "response": "Il devint noir comme un sac de crin (Apoc 6:12)"}
+{"instruction": "Quelles caractéristiques sont attachées à la cuirasse mentionnée aux Thessaloniciens ?", "context": "", "response": "Foi et amour (1 Th 5:8)"}
+{"instruction": "De quel animal les rois d'Israël ne devaient-ils pas en avoir beaucoup ?", "context": "", "response": "Chevaux (Deut 17:14-16)"}
+{"instruction": "En Apocalypse, des esprits impurs sortirent de la bouche du dragon, sous forme de quels animaux ?", "context": "", "response": "Grenouilles (Apoc 16:13)"}
+{"instruction": "Quel âge Noé avait-il quand le déluge vint ?", "context": "", "response": "600 ans (Gen 7:6)"}
+{"instruction": "Quelles peaux d'animaux, teintes en rouge, furent utilisées comme offrande pour aider à faire le tabernacle ?", "context": "", "response": "Béliers (Ex 25:3-5)"}
+{"instruction": "Quel roi contribua des paroles de sagesse en Proverbes chapitre 31 ?", "context": "", "response": "Lémuel (Prov 31:1)"}
+{"instruction": "Dans quel mois juif est la Pâque ?", "context": "", "response": "Abib (Deut 16:1)"}
+{"instruction": "Que Daniel vit-il assis sur un trône dans sa vision des quatre bêtes ?", "context": "", "response": "L'Ancien des jours (Dan 7:9)"}
+{"instruction": "L'eunuque éthiopien occupait quelle charge auprès de Candace, reine des Éthiopiens ?", "context": "", "response": "Trésorier (Act 8:27)"}
+{"instruction": "Comment Psaume 100 dit-il que nous devrions venir devant la présence du Seigneur ?", "context": "", "response": "Avec chants (Ps 100:2)"}
+{"instruction": "Combien de concubines Salomon eut-il ?", "context": "", "response": "300 (1 R 11:3)"}
+{"instruction": "Comment Moïse rendit-il les eaux amères de Marah buvables ?", "context": "", "response": "Jeta un morceau de bois dans l'eau (Ex 15:23-25)"}
+{"instruction": "Comment Adam et Ève se sentaient-ils de leur nudité au début ?", "context": "", "response": "Ils n'en avaient pas honte (Gen 2:25)"}
+{"instruction": "Qui trompa les adorateurs de Baal pour assister à des sacrifices seulement pour les détruire tous une fois arrivés ?", "context": "", "response": "Jéhu (2 R 10:18-28)"}
+{"instruction": "Le chandelier branchu du tabernacle avait ses coupes sculptées à la ressemblance de quelle plante ?", "context": "", "response": "Fleur d'amandier (Ex 25:33)"}
+{"instruction": "Que se passa-t-il aux soldats de Gédéon qui lapèrent l'eau du fleuve avec leur langue comme des chiens ?", "context": "", "response": "Ils furent choisis pour combattre les Madianites (Jg 7:5-7)"}
+{"instruction": "Combien de sections (ou livres) le livre des Psaumes compte-t-il ?", "context": "", "response": "Cinq (Ps 1 ; 43 ; 73 ; 90 ; 107)"}
+{"instruction": "Quel âge avait la première femme d'Abraham quand elle mourut ?", "context": "", "response": "127 ans (Gen 23:1)"}
+{"instruction": "À quoi la prophétie des « soixante-dix semaines » fait-elle référence ?", "context": "", "response": "La venue du Messie (Dan 9:20-27)"}
+{"instruction": "À quelle tribu appartenait Anna la prophétesse ?", "context": "", "response": "Aser (Luc 2:36)"}
+{"instruction": "Quelle partie des vêtements de Paul Agabus utilisa-t-il ?", "context": "", "response": "Ceinture (Act 21:11)"}
+{"instruction": "David dit en Psaumes que « le poison des aspics est sous leurs lèvres ». De qui parle-t-il ?", "context": "", "response": "Méchants (Ps 140:1-3)"}
+{"instruction": "Qui fut le beau-père de Caïphe, grand prêtre au moment de la mort de Jésus ?", "context": "", "response": "Anne (Jean 18:13)"}
+{"instruction": "Qui Paul emmena-t-il lors de son premier voyage missionnaire ?", "context": "", "response": "Barnabé (Act 13:4)"}
+{"instruction": "À quel groupe Jésus envoya-t-il initialement les douze disciples prêcher ?", "context": "", "response": "Maison d'Israël (Matt 10:5-6)"}
+{"instruction": "Où les croyants régneront-ils dans le Royaume de Dieu ?", "context": "", "response": "Sur Terre (Apoc 5:10)"}
+{"instruction": "À qui les frères de Joseph le vendirent-ils ?", "context": "", "response": "Ismaélites (Gen 37:28)"}
+{"instruction": "Qui la « prière de la foi » sauvera-t-elle ?", "context": "", "response": "Le malade (Jac 5:15)"}
+{"instruction": "Où Dalila vivait-elle ?", "context": "", "response": "Vallée de Soreq (Jg 16:4)"}
+{"instruction": "À qui Paul faisait-il référence quand il dit : « Que le Seigneur fasse miséricorde à sa maison, car il m'a souvent rafraîchi et n'a pas rougi de mes chaînes » ?", "context": "", "response": "Onésiphore (2 Tim 1:16)"}
+{"instruction": "Combien d'anciens témoins de l'accord de Boaz avec le parent ?", "context": "", "response": "Dix (Ruth 4:2)"}
+{"instruction": "Selon Job, quelle est l'espérance d'un « arbre abattu » ?", "context": "", "response": "Il repoussera (Job 14:7)"}
+{"instruction": "Que les Israélites ne devaient-ils pas détruire quand ils assiégeaient une ville ?", "context": "", "response": "Arbres fruitiers (Deut 20:19-20)"}
+{"instruction": "Quelle offrande Gédéon présenta-t-il au Seigneur sous le chêne ?", "context": "", "response": "Un chevreau et des pains sans levain (Jg 6:19)"}
+{"instruction": "Sur quelle île Paul fit-il naufrage en route pour Rome ?", "context": "", "response": "Malte (Act 28:1)"}
+{"instruction": "Une « excellente épouse » est une quoi pour son mari ?", "context": "", "response": "Couronne (Prov 12:4)"}
+{"instruction": "À quelle tribu Samson appartenait-il ?", "context": "", "response": "Dan (Jg 13:25)"}
+{"instruction": "Dans quel livre de la Bible trouve-t-on l'histoire de Balaam et son ânesse ?", "context": "", "response": "Nombres (Nb 22:22-35)"}
+{"instruction": "Que sont collectivement les Psaumes 120-134 ?", "context": "", "response": "Chants des degrés (ou montées) (Ps 120-134)"}
+{"instruction": "Quand Joseph était en prison, quel rêve interpréta-t-il correctement comme signifiant qu'il serait restauré à son poste ?", "context": "", "response": "Échanson (Gen 40:32-36)"}
+{"instruction": "Qu'est-ce qui est « sanctifié par la parole de Dieu et la prière » ?", "context": "", "response": "La création de Dieu (1 Tim 4:5)"}
+{"instruction": "Dans la parabole du bon père, si un fils demande un œuf, quoi le bon père ne lui donnerait-il pas ?", "context": "", "response": "Un scorpion (Luc 11:12)"}
+{"instruction": "Peurant que Saül veuille le tuer, quel mensonge David demanda-t-il à Jonathan de dire à son père s'il demandait pourquoi il n'était pas à la table du roi pour la fête de la nouvelle lune ?", "context": "", "response": "Il était allé à Bethléem pour une réunion de famille (1 Sam 20:6)"}
+{"instruction": "Quel était le nom du champ que Jacob demanda pour être enterré dedans ?", "context": "", "response": "Macpéla (Gen 50:12-13)"}
+{"instruction": "Combien de temps Noé vécut-il après le déluge ?", "context": "", "response": "350 ans (Gen 9:28)"}
+{"instruction": "Paul, Timothée et qui d'autre envoyèrent leurs salutations à Thessalonique ?", "context": "", "response": "Silvanus (1 Th 1:1)"}
+{"instruction": "Combien d'années Jacob vécut-il ?", "context": "", "response": "147 (Gen 47:28)"}
+{"instruction": "Quel animal est « meilleur qu'un lion mort » ?", "context": "", "response": "Un chien vivant (Eccl 9:4)"}
+{"instruction": "L'une des dix plaies d'Égypte fut la plaie des ulcères, mais c'était la numéro laquelle ?", "context": "", "response": "Sixième (Ex 9:8)"}
+{"instruction": "Après avoir été laissés à Bérée, dans quelle ville Silas et Timothée rejoignirent-ils Paul ?", "context": "", "response": "Corinthe (Act 18:1-5)"}
+{"instruction": "Qui dit à sa femme de ne pas s'inquiéter d'être stérile et dit : « Ne suis-je pas meilleur pour toi que dix fils » ?", "context": "", "response": "Elkana (1 Sam 1:8)"}
+{"instruction": "Que Job dit-il être « versé comme de l'eau » ?", "context": "", "response": "Ses gémissements (Job 3:24)"}
+{"instruction": "Une parole « bien placée » est comme quoi d'or dans des cadres d'argent ?", "context": "", "response": "Pommes (Prov 25:11)"}
+{"instruction": "À quelle occasion la Bible dit-elle spécifiquement que les croyants chantèrent un hymne ?", "context": "", "response": "Jésus et les disciples célébrant la Pâque (Matt 26:30)"}
+{"instruction": "À quelle ville Samson descendit-il pour tuer trente hommes ?", "context": "", "response": "Asquelon (Jg 14:19)"}
+{"instruction": "Qui était le roi perse quand la reconstruction du temple après l'exil fut enfin achevée ?", "context": "", "response": "Darius (Esd 6:15)"}
+{"instruction": "Quelle partie du corps du roi Asa était malade ?", "context": "", "response": "Pieds (1 R 15:23)"}
+{"instruction": "Quel prêtre oignit Salomon ?", "context": "", "response": "Tsadoq (1 R 1:39)"}
+{"instruction": "Qui Jacques dit-il être la « source de tout don bon et parfait » ?", "context": "", "response": "Père des lumières (Jac 1:17)"}
+{"instruction": "Quel disciple demanda à Jésus de leur montrer le Père ?", "context": "", "response": "Philippe (Jean 14:8)"}
+{"instruction": "Que fit Athalie quand elle vit son fils Achazia mort ?", "context": "", "response": "Détruisit le reste de la famille royale (2 R 11:1)"}
+{"instruction": "Qui avait un lit de 4,1 m de long sur 1,8 m de large ?", "context": "", "response": "Og (Deut 3:11)"}
+{"instruction": "De qui les mouchoirs guérissaient-ils les malades ?", "context": "", "response": "Paul (Act 19:12)"}
+{"instruction": "Comment Daniel réagit-il à la vision près du fleuve Hidekel ?", "context": "", "response": "Il se sentit malade et faible (Dan 10:8)"}
+{"instruction": "Quel prophète de l'Ancien Testament Dieu lui donna-t-il un livre à manger ?", "context": "", "response": "Ézéchiel (Éz 3:2)"}
+{"instruction": "Quel était le nom du centurion qui prit soin de Paul en route pour Rome ?", "context": "", "response": "Julius (Act 27:1)"}
+{"instruction": "Quel livre de la Bible commente que « les mouches mortes font que l'onguent de l'apothicaire exhale une mauvaise odeur » ?", "context": "", "response": "Ecclésiaste (Eccl 10:1)"}
+{"instruction": "« Le pain gagné par la tromperie est doux à un homme », mais de quoi sa bouche sera-t-elle remplie après ?", "context": "", "response": "Gravier (Prov 20:17)"}
+{"instruction": "Que Zacharie vit-il en vision qui détruit les maisons des voleurs et menteurs ?", "context": "", "response": "Un rouleau volant de 9 m (Zach 5:1-4)"}
+{"instruction": "Combien de temps fallut-il à Salomon pour construire sa propre maison ?", "context": "", "response": "Treize ans (1 R 7:1)"}
+{"instruction": "À quelle bataille les Israélites furent-ils vaincus parce que Josué attaqua sans chercher d'abord le conseil de Dieu ?", "context": "", "response": "Aï (Jos 7:5-12)"}
+{"instruction": "Dans la parabole des débiteurs, l'un devait 500 deniers, mais combien l'autre devait-il ?", "context": "", "response": "Cinquante (Luc 7:41)"}
+{"instruction": "Quel était le nom de l'homme paralysé et cloué au lit depuis huit ans ?", "context": "", "response": "Énée (Act 9:33)"}
+{"instruction": "Quel âge Abram avait-il quand il devint père pour la première fois ?", "context": "", "response": "Quatre-vingt-six ans (Gen 16:16)"}
+{"instruction": "Quel âge David avait-il quand il mourut ?", "context": "", "response": "Soixante-dix ans (2 Sam 5:4)"}
+{"instruction": "Quelle était la longueur de l'arche de Noé ?", "context": "", "response": "300 coudées / 137 m (Gen 6:15)"}
+{"instruction": "Pendant le troisième voyage missionnaire de Paul, environ combien de temps ministéra-t-il à l'école de Tyrannus à Éphèse ?", "context": "", "response": "Deux ans (Act 19:10)"}
+{"instruction": "Que Jacques dit-il que « l'envie et la querelle dans votre cœur » apportent ?", "context": "", "response": "Confusion et toute œuvre mauvaise (Jac 3:16)"}
+{"instruction": "Quel honorable conseiller attendait-il le Royaume de Dieu ?", "context": "", "response": "Joseph d'Arimathie (Marc 15:43)"}
+{"instruction": "L'un des Dix Commandements interdit de convoiter les biens du prochain. Lequel ?", "context": "", "response": "Dixième (Ex 20:17)"}
+{"instruction": "Que Dieu commanda-t-il spécifiquement concernant la consommation de l'offrande d'actions de grâces que les Israélites faisaient ?", "context": "", "response": "Ils devaient la manger le jour même de l'offrande. (Lév 7:15 ; 22:30)"}
+{"instruction": "La bénédiction de quelle tribu de Jacob disait qu'elle « habiterait au bord de la mer » ?", "context": "", "response": "Zabulon (Gen 49:13)"}
+{"instruction": "Jésus accusa les pharisiens d'hypocritement payer la dîme sur les herbes et omettre quels points plus importants de la loi ?", "context": "", "response": "Justice, miséricorde et foi (Matt 23:23)"}
+{"instruction": "Quel roi de Heshbon ne laissa pas passer les Israélites par son pays ?", "context": "", "response": "Sihôn (Deut 2:30 ; Jg 11:19-20)"}
+{"instruction": "À quelle occasion David écrivit-il Psaume 105 ?", "context": "", "response": "Rapport de l'arche à Jérusalem (1 Chr 15-16)"}
+{"instruction": "Lequel des Dix Commandements était une instruction de ne pas mentir (faux témoignage) ?", "context": "", "response": "Neuvième (Ex 20:16)"}
+{"instruction": "Quel était le nom du dieu que Barnabas fut appelé à Lystre ?", "context": "", "response": "Jupiter (Zeus) (Act 14:12)"}
+{"instruction": "Combien de cornes le bélier de la vision de Daniel avait-il ?", "context": "", "response": "Deux (Dan 8:3)"}
+{"instruction": "Onésime était un esclave fugitif de quelle ville ?", "context": "", "response": "Colosses (Col 4:9 ; Phil 1:12)"}
+{"instruction": "Le disciple Thomas était aussi connu comme Didyme, mais que signifie ce nom ?", "context": "", "response": "Jumeau (Jean 11:16)"}
+{"instruction": "Quel roi décréta que les Juifs pouvaient retourner dans leur pays pour reconstruire le temple ?", "context": "", "response": "Cyrus (Esd 1:1-3)"}
+{"instruction": "Ésaïe prit un gâteau de quoi pour guérir Ézéchias ?", "context": "", "response": "Figues (2 R 20:7)"}
+{"instruction": "Qui pria : « Ouvre ses yeux pour qu'il voie » ?", "context": "", "response": "Élisée (2 R 6:17)"}
+{"instruction": "Combien de sicles d'argent Jérémie paya-t-il à Hanaméel pour un champ à Anatot ?", "context": "", "response": "Dix-sept (Jér 32:9)"}
+{"instruction": "Dans la poésie d'amour du Cantique des Cantiques, les cheveux de la dame sont décrits comme un troupeau de quels animaux ?", "context": "", "response": "Chèvres (Cant 4:1)"}
+{"instruction": "Quelle est la première offrande faite au Seigneur enregistrée dans la Bible ?", "context": "", "response": "Fruit du sol de Caïn (Gen 4:3)"}
+{"instruction": "En Apocalypse 22, qui a droit à l'arbre de vie ?", "context": "", "response": "Ceux qui gardent les commandements de Dieu (Apoc 22:14)"}
+{"instruction": "En Proverbes, à quel métal la « langue du juste » est-elle comparée ?", "context": "", "response": "Argent (Prov 10:20)"}
+{"instruction": "Quelles trois tribus campaient au côté nord du tabernacle dans le désert ?", "context": "", "response": "Dan, Aser, Nephthali (Nb 2:25-29)"}
+{"instruction": "Où Paul et Silas fuirent-ils après avoir bouleversé les Juifs à Thessalonique ?", "context": "", "response": "Bérée (Act 17:10)"}
+{"instruction": "Combien de pièces d'argent chaque seigneur philistin donnerait-il à Dalila si elle trahissait Samson ?", "context": "", "response": "1 100 (Jg 16:5)"}
+{"instruction": "Dans la parabole sur l'arbre de figuier, quand tu vois « l'arbre bourgeonner », quoi est proche ?", "context": "", "response": "L'été (Matt 24:32)"}
+{"instruction": "Selon les Proverbes, comment ceux « cherchant la mort » acquièrent-ils leur richesse ?", "context": "", "response": "Par mensonge (Prov 21:6)"}
+{"instruction": "Dans la prophétie d'Ésaïe, où un petit enfant jouera-t-il à l'âge du royaume ?", "context": "", "response": "Dans le trou d'un serpent (És 11:8)"}
+{"instruction": "En Genèse, qui fut enterré sous un chêne près de Béthel ?", "context": "", "response": "Débora (nourrice de Rebecca) (Gen 35:8)"}
+{"instruction": "De quelle couleur était la robe du grand prêtre ?", "context": "", "response": "Bleu (Ex 28:31)"}
+{"instruction": "De qui Paul remercie-t-il Dieu parce que leur « foi et amour croissaient excessivement » ?", "context": "", "response": "Les Thessaloniciens (2 Th 1:3)"}
+{"instruction": "Quelle nation Jérémie dit-il habiter en Gad ?", "context": "", "response": "Ammon (Jér 49:1)"}
+{"instruction": "Dans quelle ville Paul et Barnabas furent-ils adorés comme dieux ?", "context": "", "response": "Lystre (Act 14:8-12)"}
+{"instruction": "Que signifie le nom Israël ?", "context": "", "response": "Prévaut avec Dieu (Gen 32:28)"}
+{"instruction": "Que doit un Israélite faire quand « il construit une nouvelle maison » ?", "context": "", "response": "Construire une rambarde autour du toit (Deut 22:8)"}
+{"instruction": "Quel prophète dit : « D'Égypte j'ai appelé mon fils » ?", "context": "", "response": "Osée (Os 11:1)"}
+{"instruction": "« La tromperie est dans le cœur de ceux qui »... font quoi ?", "context": "", "response": "Imaginent le mal (Prov 12:20)"}
+{"instruction": "Jésus cite un texte de l'Ancien Testament en lien avec la parabole du propriétaire de vigne, « La pierre que les bâtisseurs ont rejetée est devenue la tête de l'angle : », mais de quel livre de l'Ancien Testament cela vient-il ?", "context": "", "response": "Psaumes (Marc 12:10 ; Ps 118:22)"}
+{"instruction": "Où Paul laissa-t-il le malade Trophime ?", "context": "", "response": "Milet (2 Tim 4:20)"}
+{"instruction": "Dans une bataille contre les Syriens, quoi tua 27 000 d'entre eux dans la ville d'Aphek ?", "context": "", "response": "Un mur leur tomba dessus (1 R 20:30)"}
+{"instruction": "Quel poids d'or Salomon acquit-il en une année ?", "context": "", "response": "666 talents (1 R 10:14)"}
+{"instruction": "Qui adresse une épître aux « douze tribus dispersées » ?", "context": "", "response": "Jacques (Jac 1:1)"}
+{"instruction": "Qui fut tué par une couverture mouillée ?", "context": "", "response": "Ben-Hadad (2 R 8:15)"}
+{"instruction": "Dans la parabole du fils prodigue, quelle portion le fils aurait-il reçue ?", "context": "", "response": "Un tiers (Deut 21:17 ; Luc 15:12)"}
+{"instruction": "Que Élisée jeta-t-il dans l'approvisionnement en eau de Jéricho pour la « guérir » ?", "context": "", "response": "Sel (2 R 2:21)"}
+{"instruction": "Avec quelle arme inhabituelle Shamgar tua-t-il 600 Philistins ?", "context": "", "response": "Une aiguillon à bœufs (Jg 3:31)"}
+{"instruction": "Dans quelle tribu se trouvait la ville de Ramoth-Galaad ?", "context": "", "response": "Gad (Deut 4:43)"}
+{"instruction": "Pourquoi les vingt-quatre anciens en Apocalypse rendent-ils grâces à Dieu ?", "context": "", "response": "Dieu a pris son pouvoir et commencé son règne (Apoc 11:17)"}
+{"instruction": "David fait référence à la tribu de Juda comme son quoi dans les Psaumes ?", "context": "", "response": "Son législateur (sceptre royal) (Ps 60:7)"}
+{"instruction": "Quand Ésaïe décrit la désolation des derniers jours, un homme jettera « ses idoles d'argent et ses idoles d'or aux taupes » et les quoi ?", "context": "", "response": "Chauves-souris (És 2:20)"}
+{"instruction": "Qui rendit grâces au Seigneur en voyant le bébé Jésus ?", "context": "", "response": "Anne la prophétesse (Luc 2:36-38)"}
+{"instruction": "Les enfants de quelle région d'âge devaient-ils être tués, dans l'espoir que le jeune Jésus le soit aussi ?", "context": "", "response": "Deux ans et moins (Matt 2:16)"}
+{"instruction": "Qui est décrit dans les Psaumes comme « s'étendant comme un laurier vert » ?", "context": "", "response": "Le méchant (Ps 37:35)"}
+{"instruction": "Énée était cloué au lit depuis huit ans souffrant de paralysie, mais dans quelle ville habitait-il ?", "context": "", "response": "Lydda (Act 9:32-33)"}
+{"instruction": "Où Salomon fut-il oint ?", "context": "", "response": "Gihôn (1 R 1:38)"}
+{"instruction": "Christ fut emmené chez quel grand prêtre en premier ?", "context": "", "response": "Anne (Luc 3:2 ; Jean 18:13)"}
+{"instruction": "La mère de qui Paul salue-t-il dans la lettre aux Romains ?", "context": "", "response": "De Rufus (Rom 16:13)"}
+{"instruction": "Quel Psaume Paul cite-t-il dans son exhortation à Antioche ?", "context": "", "response": "Psaume 2 (Act 13:33 ; Ps 2:7)"}
+{"instruction": "« Les jambes du boiteux pendantes » sont comme quoi dans la bouche des fous ?", "context": "", "response": "Une parabole (Prov 26:7)"}
+{"instruction": "Comment Pierre dit-il qu'un mari devrait traiter sa femme ?", "context": "", "response": "Avec honneur (1 Pi 3:7)"}
+{"instruction": "Après que Dieu lui eut dit de rester à Guérar, qui dit aux hommes là-bas quand interrogé que sa femme n'était que sa sœur ?", "context": "", "response": "Isaac (Gen 26:1-7)"}
+{"instruction": "Pourquoi David dit-il « que les filles de Juda se réjouissent » ?", "context": "", "response": "À cause des jugements du Seigneur (Ps 48:11 ; 97:8)"}
+{"instruction": "Pour combien de sicles d'argent Abraham acheta-t-il le champ de Macpéla ?", "context": "", "response": "400 (Gen 23:16)"}
+{"instruction": "Dans la prophétie d'Ézéchiel, qui est dite être la « mère de Jérusalem » ?", "context": "", "response": "Une Hétite (Éz 16:3)"}
+{"instruction": "Qui Jésus dit-il être « non loin du Royaume de Dieu » ?", "context": "", "response": "Un des scribes (Marc 12:28-34)"}
+{"instruction": "Qui succéda à Hérode le Grand après sa mort ?", "context": "", "response": "Archélaüs (Matt 2:22)"}
+{"instruction": "Pendant le voyage de Paul à Rome, à quel endroit rencontra-t-il des frères qu'il remercia Dieu d'avoir vus ?", "context": "", "response": "Forum d'Appius (Act 28:15)"}
+{"instruction": "Les Proverbes décrivent une « belle femme sans discernement » comme un bijou d'or dans quoi ?", "context": "", "response": "Le groin d'un cochon (Prov 11:22)"}
+{"instruction": "Que signifie le nom Abram ?", "context": "", "response": "Père haut / Père des hauteurs (Gen 17:5)"}
+{"instruction": "Combien de fils engendrés de David sont nommés dans la Bible ?", "context": "", "response": "Dix-neuf (1 Chr 3:1-9)"}
+{"instruction": "Dans le récit de Luc du Sermon sur la montagne, à qui Jésus dit-il « Dieu est bienveillant » ?", "context": "", "response": "Les ingrats et les méchants (Luc 6:35)"}
+{"instruction": "Combien de villes les Lévites possédaient-ils ?", "context": "", "response": "Quarante-huit (Jos 21:41)"}
