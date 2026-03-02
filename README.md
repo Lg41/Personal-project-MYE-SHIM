@@ -1,8 +1,6 @@
 # Personal-project-MYE-SHIM
 
-
-Parfait. Voici une version **complète, professionnelle et orientée candidature ML / Data Scientist**, prête à être copiée-collée dans ton `README.md`.
-
+Notre Projet LLM fait par Claude MBIMBIKI et Lyne NENGUEKO
 ---
 
 # 📖 BibleQuizLLM
